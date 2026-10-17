@@ -1,0 +1,315 @@
+{
+ "updated": "2026-12-25T06:01:29.958237+00:00",
+ "items": [
+  {
+   "symbol": "MA",
+   "name": "Mastercard",
+   "market": "US",
+   "price": 685.49,
+   "last_change_pct": 1.8,
+   "rsi14": 65.2,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase",
+    "Schlusskurs auf neuem 52-Wochen-Hoch"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "ALV.DE",
+   "name": "Allianz",
+   "market": "DE",
+   "price": 482.6,
+   "last_change_pct": 1.58,
+   "rsi14": 66.3,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase",
+    "Schlusskurs auf neuem 52-Wochen-Hoch"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "WELL",
+   "name": "Welltower",
+   "market": "US",
+   "price": 266.81,
+   "last_change_pct": 1.52,
+   "rsi14": 73.6,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase",
+    "Schlusskurs auf neuem 52-Wochen-Hoch"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "V",
+   "name": "Visa Inc.",
+   "market": "US",
+   "price": 447.41,
+   "last_change_pct": 1.51,
+   "rsi14": 66.6,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase",
+    "Schlusskurs auf neuem 52-Wochen-Hoch"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "TLX.DE",
+   "name": "Talanx",
+   "market": "DE",
+   "price": 141.3,
+   "last_change_pct": 0.93,
+   "rsi14": 65.4,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase",
+    "Schlusskurs auf neuem 52-Wochen-Hoch"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "CSCO",
+   "name": "Cisco",
+   "market": "US",
+   "price": 133.23,
+   "last_change_pct": 1.63,
+   "rsi14": 76.5,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+38 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "TKO",
+   "name": "TKO Group Holdings",
+   "market": "US",
+   "price": 227.05,
+   "last_change_pct": 1.42,
+   "rsi14": 69.5,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+15 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "FTNT",
+   "name": "Fortinet",
+   "market": "US",
+   "price": 202.14,
+   "last_change_pct": 1.37,
+   "rsi14": 73.0,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+46 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "market": "US",
+   "price": 234.54,
+   "last_change_pct": 1.17,
+   "rsi14": 69.4,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+40 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "SHA0.DE",
+   "name": "Schaeffler AG",
+   "market": "DE",
+   "price": 5.45,
+   "last_change_pct": 2.25,
+   "rsi14": 56.1,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "MBG.DE",
+   "name": "Mercedes-Benz Group",
+   "market": "DE",
+   "price": 39.78,
+   "last_change_pct": 1.96,
+   "rsi14": 61.1,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "INVH",
+   "name": "Invitation Homes",
+   "market": "US",
+   "price": 28.29,
+   "last_change_pct": 1.95,
+   "rsi14": 65.6,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "UDR",
+   "name": "UDR, Inc.",
+   "market": "US",
+   "price": 38.71,
+   "last_change_pct": 1.95,
+   "rsi14": 72.3,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "MAA",
+   "name": "Mid-America Apartment Communities",
+   "market": "US",
+   "price": 123.54,
+   "last_change_pct": 1.78,
+   "rsi14": 68.9,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "DPZ",
+   "name": "Domino's",
+   "market": "US",
+   "price": 378.61,
+   "last_change_pct": 1.74,
+   "rsi14": 69.7,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "VMRK",
+   "name": "Vivmark Residential",
+   "market": "US",
+   "price": 68.72,
+   "last_change_pct": 1.72,
+   "rsi14": 71.3,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "SHL.DE",
+   "name": "Siemens Healthineers",
+   "market": "DE",
+   "price": 46.03,
+   "last_change_pct": 1.66,
+   "rsi14": 69.6,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "SOLV",
+   "name": "Solventum",
+   "market": "US",
+   "price": 90.23,
+   "last_change_pct": 1.64,
+   "rsi14": 61.6,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "CPT",
+   "name": "Camden Property Trust",
+   "market": "US",
+   "price": 101.76,
+   "last_change_pct": 1.58,
+   "rsi14": 64.0,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "DB1.DE",
+   "name": "Deutsche Börse",
+   "market": "DE",
+   "price": 324.7,
+   "last_change_pct": 1.53,
+   "rsi14": 58.9,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "VTR",
+   "name": "Ventas",
+   "market": "US",
+   "price": 93.13,
+   "last_change_pct": 1.5,
+   "rsi14": 67.9,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "PAH3.DE",
+   "name": "Porsche SE",
+   "market": "DE",
+   "price": 24.74,
+   "last_change_pct": 1.44,
+   "rsi14": 59.7,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "ESS",
+   "name": "Essex Property Trust",
+   "market": "US",
+   "price": 282.1,
+   "last_change_pct": 1.38,
+   "rsi14": 64.7,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "DHER.DE",
+   "name": "Delivery Hero",
+   "market": "DE",
+   "price": 39.33,
+   "last_change_pct": 1.37,
+   "rsi14": 73.0,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "BSX",
+   "name": "Boston Scientific",
+   "market": "US",
+   "price": 47.05,
+   "last_change_pct": 1.12,
+   "rsi14": 63.6,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  }
+ ],
+ "hinweis": "Frühwarn-Signale sind Hinweise auf erhöhte Bewegungswahrscheinlichkeit, keine Prognose und keine Kaufempfehlung."
+}

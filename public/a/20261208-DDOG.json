@@ -1,0 +1,139 @@
+{
+ "id": "20261208-DDOG",
+ "symbol": "DDOG",
+ "name": "Datadog, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500",
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-08T15:20:20.000157+00:00",
+ "price": 193.05,
+ "change_pct": 10.54,
+ "rel_vol": 2.42,
+ "score": 72,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 86,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 56,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
+  "source": "24/7 Wall St."
+ },
+ "begruendung": "Datadog, Inc. steigt um +10.5 % bei 2.4-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Sehr hoch bewertet: KGV 267 vs. Branche 28. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+35 %)",
+  "Gewinn wächst stark (+232 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Sehr hoch bewertet: KGV 267 vs. Branche 28"
+ ],
+ "fundamental": {
+  "kgv": 267.2222,
+  "kgv_erwartet": 60.3384,
+  "umsatzwachstum": 0.352,
+  "gewinnwachstum": 2.316,
+  "marge": 0.0612,
+  "verschuldung": 27.72,
+  "marktkap": 69464588288.0,
+  "kursziel_analysten": 268.2364,
+  "analysten": "strong_buy",
+  "sektor": "Technology",
+  "branche": "Software - Application",
+  "waehrung": "USD",
+  "beschreibung": "Datadog, Inc. operates an observability and security platform for cloud applications in the United States and internationally. The company's products comprise infrastructure and application performance monitoring, log management, observability pipelines, synthetics, real user monitoring, product analytics, continuous profiler, database monitoring, data observability, LLM observability, error track",
+  "branche_median": {
+   "kgv": 27.9578,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 193.05,
+  "vortag": 174.64,
+  "rsi": 51.1,
+  "sma50": 224.8369,
+  "sma200": 205.2022,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 300.68,
+  "low52": 98.01,
+  "abstand_high52_pct": -35.8,
+  "rel_volumen": 2.42,
+  "volumen": 1733013.0,
+  "avg_volumen20": 4774100.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-11",
+ "news": [
+  {
+   "title": "George Soros, Cathie Wood and Another Famous Investor Own Datadog. Here’s Who Bought Recently",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/george-soros-cathie-wood-another-153317870.html",
+   "publisher": "TIKR",
+   "time": "2026-12-07T15:33:17+00:00"
+  },
+  {
+   "title": "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-jumping-earnings-30-rally-121714586.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-07T12:17:14+00:00"
+  },
+  {
+   "title": "Workday Stock And Other Cash Rich Software Names If The Fed Pauses",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/workday-stock-other-cash-rich-042331628.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-07T04:23:31+00:00"
+  },
+  {
+   "title": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/priced-perfection-5-high-flying-173736321.html",
+   "publisher": "Insider Monkey",
+   "time": "2026-12-05T17:37:36+00:00"
+  },
+  {
+   "title": "10 Popular Cloud Computing Stocks to Buy Heading into 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/10-popular-cloud-computing-stocks-211031378.html",
+   "publisher": "Insider Monkey",
+   "time": "2026-12-04T21:10:31+00:00"
+  },
+  {
+   "title": "What Datadog Doubters Got Wrong",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-doubters-got-wrong-191407505.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-04T19:14:07+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 193.05,
+  "change_pct": 10.54,
+  "rel_vol": 2.42,
+  "time": "2026-12-08T15:20:20.000157+00:00"
+ },
+ "pushed": true
+}

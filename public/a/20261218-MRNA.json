@@ -1,0 +1,137 @@
+{
+ "id": "20261218-MRNA",
+ "symbol": "MRNA",
+ "name": "Moderna, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500",
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-18T16:45:20.000097+00:00",
+ "price": 244.74,
+ "change_pct": 10.83,
+ "rel_vol": 2.42,
+ "score": 65,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 80,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 38,
+   "label": "ungünstig",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "approval",
+  "label": "Zulassung / Studiendaten",
+  "headline": "RBC Sees 40% Downside for Moderna Stock After Trial Update",
+  "source": "GuruFocus.com"
+ },
+ "begruendung": "Moderna, Inc. steigt um +10.8 % bei 2.4-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Zulassung / Studiendaten („RBC Sees 40% Downside for Moderna Stock After Trial Update“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Unternehmen schreibt Verluste. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+29 %)"
+ ],
+ "risiken": [
+  "Unternehmen schreibt Verluste"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": -58.5715,
+  "umsatzwachstum": 0.292,
+  "gewinnwachstum": null,
+  "marge": -1.1045,
+  "verschuldung": 61.855,
+  "marktkap": 99269705728.0,
+  "kursziel_analysten": 166.0526,
+  "analysten": "hold",
+  "sektor": "Healthcare",
+  "branche": "Biotechnology",
+  "waehrung": "USD",
+  "beschreibung": "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include spikevax, mNEXSPIKE, mRESVIA, COVID, RSV, seasonal influenza, combination, and pandemic influenza vaccine; latent vaccines comprise cytomegalovirus, epstein-barr virus, and human immunodeficiency virus vaccines; enteric viruses inclu",
+  "branche_median": {
+   "kgv": 29.9559,
+   "umsatzwachstum": 0.059,
+   "marge": 0.0878,
+   "verschuldung": 69.168,
+   "n": 76
+  }
+ },
+ "technik": {
+  "kurs": 244.74,
+  "vortag": 220.83,
+  "rsi": 55.8,
+  "sma50": 227.622,
+  "sma200": 116.5707,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 280.8,
+  "low52": 29.06,
+  "abstand_high52_pct": -12.8,
+  "rel_volumen": 2.42,
+  "volumen": 7276900.0,
+  "avg_volumen20": 8660320.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-12",
+ "news": [
+  {
+   "title": "Moderna Skyrocketed in 2026. Here’s My Prediction for 2027.",
+   "url": "https://finance.yahoo.com/healthcare/articles/moderna-skyrocketed-2026-prediction-2027-153502363.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-18T15:35:02+00:00"
+  },
+  {
+   "title": "MRNA & MRK's Intismeran Combo Shows Promise in Bladder Cancer Study",
+   "url": "https://finance.yahoo.com/healthcare/articles/mrna-mrks-intismeran-combo-shows-142700090.html",
+   "publisher": "Zacks",
+   "time": "2026-12-18T14:27:00+00:00"
+  },
+  {
+   "title": "Moderna Stock Climbs 28% as Cancer Vaccine Clears Bladder Hurdle",
+   "url": "https://finance.yahoo.com/healthcare/articles/moderna-stock-climbs-28-cancer-134907832.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-12-18T13:49:07+00:00"
+  },
+  {
+   "title": "RBC Sees 40% Downside for Moderna Stock After Trial Update",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-sees-40-downside-moderna-134804019.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-12-18T13:48:04+00:00"
+  },
+  {
+   "title": "Same Cancer Vaccine: Moderna Up 284%, Merck Up 2%",
+   "url": "https://finance.yahoo.com/healthcare/articles/same-cancer-vaccine-moderna-284-133214332.html",
+   "publisher": "Trefis",
+   "time": "2026-12-18T13:32:14+00:00"
+  },
+  {
+   "title": "What Are Analysts Saying About Moderna's Cancer Vaccine?",
+   "url": "https://finance.yahoo.com/healthcare/articles/analysts-saying-modernas-cancer-vaccine-125652132.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-12-18T12:56:52+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 244.74,
+  "change_pct": 10.83,
+  "rel_vol": 2.42,
+  "time": "2026-12-18T16:45:20.000097+00:00"
+ },
+ "pushed": true
+}

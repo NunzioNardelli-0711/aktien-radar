@@ -1,0 +1,139 @@
+{
+ "id": "20261216-ORCL",
+ "symbol": "ORCL",
+ "name": "Oracle Corporation",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-16T14:45:20.000151+00:00",
+ "price": 114.3,
+ "change_pct": 15.92,
+ "rel_vol": 2.11,
+ "score": 51,
+ "ampel": {
+  "farbe": "gelb",
+  "label": "beobachten",
+  "emoji": "🟡"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 45,
+   "label": "neutral",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 44,
+   "label": "ungünstig",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 66,
+   "label": "chancenreich",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "none",
+  "label": "Kein eindeutiger Grund in den Nachrichten gefunden",
+  "headline": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+  "source": "Yahoo Finance"
+ },
+ "begruendung": "Oracle Corporation steigt um +15.9 % bei 2.1-fachem Handelsvolumen. In den aktuellen Nachrichten findet sich kein klarer Auslöser. Pro: Starkes Umsatzwachstum (+38 %). Contra: Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein. Gesamtbild: gemischt – beobachten statt überstürzt handeln.",
+ "chancen": [
+  "Starkes Umsatzwachstum (+38 %)",
+  "Günstig bewertet: KGV 18 vs. Branche 26",
+  "Hohe Gewinnmarge (23 %)"
+ ],
+ "risiken": [
+  "Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein",
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Gewinn rückläufig (-25 %)",
+  "Hohe Verschuldung (Verschuldungsgrad 2.1×)"
+ ],
+ "fundamental": {
+  "kgv": 17.684,
+  "kgv_erwartet": 10.4862,
+  "umsatzwachstum": 0.376,
+  "gewinnwachstum": -0.248,
+  "marge": 0.228,
+  "verschuldung": 211.283,
+  "marktkap": 355060187136.0,
+  "kursziel_analysten": 208.484,
+  "analysten": "strong_buy",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "USD",
+  "beschreibung": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing ",
+  "branche_median": {
+   "kgv": 26.0117,
+   "umsatzwachstum": 0.188,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 114.3,
+  "vortag": 98.6,
+  "rsi": 54.4,
+  "sma50": 120.4708,
+  "sma200": 149.456,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 250.25,
+  "low52": 92.27,
+  "abstand_high52_pct": -54.3,
+  "rel_volumen": 2.11,
+  "volumen": 10393744.0,
+  "avg_volumen20": 32881345.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-03-11",
+ "news": [
+  {
+   "title": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-16T13:02:25+00:00"
+  },
+  {
+   "title": "Cerebras shares jump 8% as Susquehanna sees 38% upside",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-shares-jump-8-susquehanna-143617499.html",
+   "publisher": "Investing.com",
+   "time": "2026-12-16T14:36:17+00:00"
+  },
+  {
+   "title": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-composite-today-investors-know-141549243.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-16T14:15:49+00:00"
+  },
+  {
+   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-140035487.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-16T14:00:35+00:00"
+  },
+  {
+   "title": "Buy Oracle Under $110: After a 9% Surge, a $638B Backlog Says the 50% Crash Is Over",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-oracle-under-110-9-134544794.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-16T13:45:44+00:00"
+  },
+  {
+   "title": "Bloom Energy Has 1.2 GW Riding on Oracle’s “Fully Funded” AI Build-Out",
+   "url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-1-2-gw-134224283.html",
+   "publisher": "TIKR",
+   "time": "2026-12-16T13:42:24+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 114.3,
+  "change_pct": 15.92,
+  "rel_vol": 2.11,
+  "time": "2026-12-16T14:45:20.000151+00:00"
+ },
+ "pushed": true
+}
