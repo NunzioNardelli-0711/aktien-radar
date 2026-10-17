@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "20261204-YSN.DE",
+   "symbol": "YSN.DE",
+   "name": "secunet Security Networks Aktiengesellschaft",
+   "market": "DE",
+   "time": "2026-12-04T09:10:20.000129+00:00",
+   "price": 230.0,
+   "change_pct": 15.35,
+   "rel_vol": 2.11,
+   "score": 77,
+   "ampel": {
+    "farbe": "gruen",
+    "label": "interessant",
+    "emoji": "🟢"
+   },
+   "grund": "Quartalszahlen / Prognose",
+   "horizonte": {
+    "kurzfristig": 72,
+    "mittelfristig": 94,
+    "langfristig": 64
+   },
+   "live": {
+    "price": 229.0,
+    "change_pct": 14.84,
+    "rel_vol": 0.78,
+    "time": "2026-12-04T16:25:20.000138+00:00"
+   }
+  }
+ ],
+ "updated": "2026-12-04T20:55:20.000123+00:00"
+}

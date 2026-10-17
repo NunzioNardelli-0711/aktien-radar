@@ -1,0 +1,319 @@
+{
+ "updated": "2026-12-04T06:01:11.645151+00:00",
+ "items": [
+  {
+   "symbol": "CCEP",
+   "name": "Coca-Cola Europacific Partners",
+   "market": "US",
+   "price": 121.0,
+   "last_change_pct": 2.15,
+   "rsi14": 64.6,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase",
+    "Schlusskurs auf neuem 52-Wochen-Hoch"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "AWK",
+   "name": "American Water Works",
+   "market": "US",
+   "price": 155.28,
+   "last_change_pct": 1.24,
+   "rsi14": 64.2,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase",
+    "Schlusskurs auf neuem 52-Wochen-Hoch"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "TLX.DE",
+   "name": "Talanx",
+   "market": "DE",
+   "price": 139.0,
+   "last_change_pct": 0.87,
+   "rsi14": 70.5,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase",
+    "Schlusskurs auf neuem 52-Wochen-Hoch"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "PG",
+   "name": "Procter & Gamble",
+   "market": "US",
+   "price": 175.15,
+   "last_change_pct": 0.48,
+   "rsi14": 68.2,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase",
+    "Schlusskurs auf neuem 52-Wochen-Hoch"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "market": "US",
+   "price": 308.25,
+   "last_change_pct": 18.71,
+   "rsi14": 76.9,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+25 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "market": "US",
+   "price": 461.91,
+   "last_change_pct": 14.17,
+   "rsi14": 74.0,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+36 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "CDW",
+   "name": "CDW Corporation",
+   "market": "US",
+   "price": 181.21,
+   "last_change_pct": 4.56,
+   "rsi14": 61.2,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+11 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "GXI.DE",
+   "name": "Gerresheimer",
+   "market": "DE",
+   "price": 35.04,
+   "last_change_pct": 3.12,
+   "rsi14": 66.9,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+12 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "SPG.DE",
+   "name": "Springer Nature",
+   "market": "DE",
+   "price": 24.6,
+   "last_change_pct": 2.93,
+   "rsi14": 77.0,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+14 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "DD",
+   "name": "DuPont",
+   "market": "US",
+   "price": 160.27,
+   "last_change_pct": 2.21,
+   "rsi14": 66.4,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+10 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "SFQ.DE",
+   "name": "SAF-Holland SE",
+   "market": "DE",
+   "price": 23.85,
+   "last_change_pct": 1.71,
+   "rsi14": 63.3,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+18 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "HEN3.DE",
+   "name": "Henkel",
+   "market": "DE",
+   "price": 89.7,
+   "last_change_pct": 1.49,
+   "rsi14": 73.1,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+11 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "RWE.DE",
+   "name": "RWE",
+   "market": "DE",
+   "price": 60.42,
+   "last_change_pct": 2.37,
+   "rsi14": 61.8,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "BF-B",
+   "name": "Brown–Forman",
+   "market": "US",
+   "price": 29.61,
+   "last_change_pct": 1.72,
+   "rsi14": 51.8,
+   "signals": [
+    "Ungewöhnliches Volumen (2.1×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "UTDI.DE",
+   "name": "United Internet",
+   "market": "DE",
+   "price": 25.92,
+   "last_change_pct": 1.49,
+   "rsi14": 64.0,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "EIX",
+   "name": "Edison International",
+   "market": "US",
+   "price": 64.2,
+   "last_change_pct": 1.05,
+   "rsi14": 68.2,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "MSI",
+   "name": "Motorola Solutions",
+   "market": "US",
+   "price": 565.67,
+   "last_change_pct": 0.99,
+   "rsi14": 81.5,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+18 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "CNP",
+   "name": "CenterPoint Energy",
+   "market": "US",
+   "price": 41.79,
+   "last_change_pct": 0.87,
+   "rsi14": 62.1,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "RTX",
+   "name": "RTX Corporation",
+   "market": "US",
+   "price": 205.49,
+   "last_change_pct": 0.85,
+   "rsi14": 63.0,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "DG",
+   "name": "Dollar General",
+   "market": "US",
+   "price": 134.02,
+   "last_change_pct": 0.53,
+   "rsi14": 49.7,
+   "signals": [
+    "Ungewöhnliches Volumen (2.2×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "CBK.DE",
+   "name": "Commerzbank",
+   "market": "DE",
+   "price": 32.56,
+   "last_change_pct": -1.51,
+   "rsi14": 28.9,
+   "signals": [
+    "Ungewöhnliches Volumen (2.6×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "ULTA",
+   "name": "Ulta Beauty",
+   "market": "US",
+   "price": 636.45,
+   "last_change_pct": -1.96,
+   "rsi14": 50.8,
+   "signals": [
+    "Ungewöhnliches Volumen (2.3×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "FFIV",
+   "name": "F5, Inc.",
+   "market": "US",
+   "price": 391.9,
+   "last_change_pct": 18.14,
+   "rsi14": 66.0,
+   "signals": [
+    "Starkes relatives Momentum (+23 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "market": "US",
+   "price": 271.62,
+   "last_change_pct": 13.53,
+   "rsi14": 65.3,
+   "signals": [
+    "Starkes relatives Momentum (+16 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "FTNT",
+   "name": "Fortinet",
+   "market": "US",
+   "price": 164.58,
+   "last_change_pct": 11.32,
+   "rsi14": 67.3,
+   "signals": [
+    "Starkes relatives Momentum (+31 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  }
+ ],
+ "hinweis": "Frühwarn-Signale sind Hinweise auf erhöhte Bewegungswahrscheinlichkeit, keine Prognose und keine Kaufempfehlung."
+}
