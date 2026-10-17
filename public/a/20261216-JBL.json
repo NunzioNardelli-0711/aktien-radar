@@ -1,0 +1,140 @@
+{
+ "id": "20261216-JBL",
+ "symbol": "JBL",
+ "name": "Jabil Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-16T14:30:20.000122+00:00",
+ "price": 289.09,
+ "change_pct": 23.82,
+ "rel_vol": 3.22,
+ "score": 65,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 70,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 74,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 48,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Jabil stock surges on strong Q1 beat, raised outlook",
+  "source": "Investing.com"
+ },
+ "begruendung": "Jabil Inc. steigt um +23.8 % bei 3.2-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Jabil stock surges on strong Q1 beat, raised outlook“). Pro: Deutlich erhöhtes Volumen (3.2× normal). Contra: Sehr großer Tagessprung (+24 %). Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Deutlich erhöhtes Volumen (3.2× normal)",
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Starkes Umsatzwachstum (+29 %)",
+  "Gewinn wächst stark (+89 %)"
+ ],
+ "risiken": [
+  "Sehr großer Tagessprung (+24 %)",
+  "Quartalszahlen in 0 Tag(en) – erhöhte Schwankung möglich",
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Hohe Verschuldung (Verschuldungsgrad 2.7×)"
+ ],
+ "fundamental": {
+  "kgv": 29.5867,
+  "kgv_erwartet": 13.2398,
+  "umsatzwachstum": 0.286,
+  "gewinnwachstum": 0.888,
+  "marge": 0.029,
+  "verschuldung": 268.336,
+  "marktkap": 30125355008.0,
+  "kursziel_analysten": 389.4444,
+  "analysten": "strong_buy",
+  "sektor": "Technology",
+  "branche": "Electronic Components",
+  "waehrung": "USD",
+  "beschreibung": "Jabil Inc. provides engineering, manufacturing, and supply chain solutions worldwide. It operates in three segments: Regulated Industries, Intelligent Infrastructure, and Connected Living and Digital Commerce. The company offers electronic hardware, and embedded software design services for analog, digital, radio frequency, power, sensor, and optical component applications; creates, develops, and ",
+  "branche_median": {
+   "kgv": 26.0117,
+   "umsatzwachstum": 0.188,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 289.09,
+  "vortag": 233.47,
+  "rsi": 65.1,
+  "sma50": 263.2152,
+  "sma200": 306.5368,
+  "ueber_sma50": true,
+  "ueber_sma200": false,
+  "high52": 428.93,
+  "low52": 206.76,
+  "abstand_high52_pct": -32.6,
+  "rel_volumen": 3.22,
+  "volumen": 539187.0,
+  "avg_volumen20": 1117055.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2026-12-16",
+ "news": [
+  {
+   "title": "Why Is Jabil Stock Surging Today?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-jabil-stock-surging-today-133522644.html",
+   "publisher": "InvestorsHub",
+   "time": "2026-12-16T13:35:22+00:00"
+  },
+  {
+   "title": "Jabil stock surges on strong Q1 beat, raised outlook",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stock-surges-strong-q1-130856239.html",
+   "publisher": "Investing.com",
+   "time": "2026-12-16T13:08:56+00:00"
+  },
+  {
+   "title": "Wall Street Futures Rise Premarket Wednesday Ahead of Policy-Shaping Economic Data",
+   "url": "https://finance.yahoo.com/economy/policy/articles/wall-street-futures-rise-premarket-115722802.html",
+   "publisher": "MT Newswires",
+   "time": "2026-12-16T11:57:22+00:00"
+  },
+  {
+   "title": "How Will Jabil Stock React To Its Upcoming Earnings?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stock-react-upcoming-earnings-154921934.html",
+   "publisher": "Trefis",
+   "time": "2026-12-15T15:49:21+00:00"
+  },
+  {
+   "title": "Key earnings reports for the week of Dec 14–18, 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-week-dec-211121578.html",
+   "publisher": "Investing.com",
+   "time": "2026-12-14T21:11:21+00:00"
+  },
+  {
+   "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/top-artificial-intelligence-ai-stock-115602132.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-12T11:56:02+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 289.09,
+  "change_pct": 23.82,
+  "rel_vol": 3.22,
+  "time": "2026-12-16T14:30:20.000122+00:00"
+ },
+ "pushed": true
+}

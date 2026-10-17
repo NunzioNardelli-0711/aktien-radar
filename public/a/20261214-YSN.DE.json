@@ -1,0 +1,141 @@
+{
+ "id": "20261214-YSN.DE",
+ "symbol": "YSN.DE",
+ "name": "secunet Security Networks Aktiengesellschaft",
+ "market": "DE",
+ "indices": [
+  "SDAX"
+ ],
+ "time": "2026-12-14T09:50:20.000195+00:00",
+ "price": 283.5,
+ "change_pct": 10.1,
+ "rel_vol": 7.15,
+ "score": 76,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 75,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 94,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 56,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Is ING Groep (ENXTAM:INGA) Still Reasonable on Earnings After Its 219% Run?",
+  "source": "Simply Wall St."
+ },
+ "begruendung": "secunet Security Networks Aktiengesellschaft steigt um +10.1 % bei 7.1-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Is ING Groep (ENXTAM:INGA) Still Reasonable on Earnings After Its 219% Run?“). Pro: Sehr hohes Handelsvolumen (7.1× normal) – breites Interesse. Contra: Überkauft (RSI 78). Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Sehr hohes Handelsvolumen (7.1× normal) – breites Interesse",
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Neues 52-Wochen-Hoch – kein Widerstand durch frühere Höchststände",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+32 %)",
+  "Gewinn wächst stark (+118 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Überkauft (RSI 78)",
+  "Sehr hoch bewertet: KGV 54 vs. Branche 26"
+ ],
+ "fundamental": {
+  "kgv": 53.5917,
+  "kgv_erwartet": 36.7594,
+  "umsatzwachstum": 0.316,
+  "gewinnwachstum": 1.178,
+  "marge": 0.0696,
+  "verschuldung": 19.042,
+  "marktkap": 1834103808.0,
+  "kursziel_analysten": 244.3333,
+  "analysten": "none",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "EUR",
+  "beschreibung": "secunet Security Networks Aktiengesellschaft operates as a cybersecurity company in Germany and internationally. It operates in Public Sector and Business Sector segments. The company provides safety audits and analyses; Biomiddle, a middleware for biometrics and eID applications; Bocoa, a digital ID tool; Easygate, an automated border control system; Easykiosk, a self-service kiosk system; SINA w",
+  "branche_median": {
+   "kgv": 26.0117,
+   "umsatzwachstum": 0.188,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 283.5,
+  "vortag": 257.5,
+  "rsi": 77.8,
+  "sma50": 228.404,
+  "sma200": 198.441,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 268.0,
+  "low52": 152.8,
+  "abstand_high52_pct": 5.8,
+  "rel_volumen": 7.15,
+  "volumen": 17644.0,
+  "avg_volumen20": 11414.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-04-01",
+ "news": [
+  {
+   "title": "AMEA Power secures $326m for two BESS projects in Egypt",
+   "url": "https://finance.yahoo.com/news/amea-power-secures-326m-two-091245667.html",
+   "publisher": "Power Technology",
+   "time": "2026-12-14T09:12:45+00:00"
+  },
+  {
+   "title": "Fitch downgrades South Africa's Sappi to BB− amid mounting refinancing pressures",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fitch-downgrades-south-africas-sappi-073615790.html",
+   "publisher": "IntelliNews",
+   "time": "2026-12-14T07:36:15+00:00"
+  },
+  {
+   "title": "Egyptian private lender CIB signs $43.2mn financing deal with Turkey’s consumer goods group Hayat",
+   "url": "https://finance.yahoo.com/economy/policy/articles/egyptian-private-lender-cib-signs-163613444.html",
+   "publisher": "IntelliNews",
+   "time": "2026-12-13T16:36:13+00:00"
+  },
+  {
+   "title": "NICE (TASE:NICE) Stock Looks Undervalued Despite Fresh AI Customer Service News",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nice-tase-nice-stock-looks-131315220.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-12T13:13:15+00:00"
+  },
+  {
+   "title": "Italmobiliare (BIT:ITM) Stock Seems Reasonably Priced After Its 12% Run",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/italmobiliare-bit-itm-stock-seems-121357232.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-12T12:13:57+00:00"
+  },
+  {
+   "title": "Is Colruyt Group (ENXTBR:COLR) Getting Too Expensive On Cash Flow?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/colruyt-group-enxtbr-colr-getting-111148183.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-12T11:11:48+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 283.5,
+  "change_pct": 10.1,
+  "rel_vol": 7.15,
+  "time": "2026-12-14T09:50:20.000195+00:00"
+ },
+ "pushed": false
+}

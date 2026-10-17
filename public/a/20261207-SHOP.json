@@ -1,0 +1,139 @@
+{
+ "id": "20261207-SHOP",
+ "symbol": "SHOP",
+ "name": "Shopify Inc.",
+ "market": "US",
+ "indices": [
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-07T14:55:20.000118+00:00",
+ "price": 155.93,
+ "change_pct": 10.07,
+ "rel_vol": 2.66,
+ "score": 77,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 94,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 62,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "10 High-Flying Stocks That Can’t Risk an Earnings Miss",
+  "source": "Insider Monkey"
+ },
+ "begruendung": "Shopify Inc. steigt um +10.1 % bei 2.7-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („10 High-Flying Stocks That Can’t Risk an Earnings Miss“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Sehr hoch bewertet: KGV 96 vs. Branche 28. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+32 %)",
+  "Gewinn wächst stark (+80 %)",
+  "Hohe Gewinnmarge (15 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Sehr hoch bewertet: KGV 96 vs. Branche 28"
+ ],
+ "fundamental": {
+  "kgv": 95.5583,
+  "kgv_erwartet": 63.278,
+  "umsatzwachstum": 0.316,
+  "gewinnwachstum": 0.795,
+  "marge": 0.1501,
+  "verschuldung": 1.475,
+  "marktkap": 200388657152.0,
+  "kursziel_analysten": 176.7759,
+  "analysten": "buy",
+  "sektor": "Technology",
+  "branche": "Software - Application",
+  "waehrung": "USD",
+  "beschreibung": "Shopify Inc., a commerce technology company, provides tools to start, scale, market, and run a business of various sizes in Canada, the United States, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. The Company offers Shopify platform that enables merchants to manage products and inventory, process orders and payments, fulfill and ship orders, build customer relationships, so",
+  "branche_median": {
+   "kgv": 27.9578,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 155.93,
+  "vortag": 141.67,
+  "rsi": 59.5,
+  "sma50": 153.6776,
+  "sma200": 131.4866,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 180.88,
+  "low52": 94.0,
+  "abstand_high52_pct": -13.8,
+  "rel_volumen": 2.66,
+  "volumen": 2773287.0,
+  "avg_volumen20": 6939990.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-10",
+ "news": [
+  {
+   "title": "Walmart Says Instant Checkout Converted at “Roughly a Third” the Rate of Its Site. Amazon Was Right to Block Bots",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-says-instant-checkout-converted-230521129.html",
+   "publisher": "TIKR",
+   "time": "2026-12-06T23:05:21+00:00"
+  },
+  {
+   "title": "Shopify Merchants Sold $18.1 Billion Over Black Friday Weekend. Here's Why That Matters for Investors.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-merchants-sold-18-1-103502299.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-06T10:35:02+00:00"
+  },
+  {
+   "title": "What Is Shopify (SHOP) Changing With AI Search Ads And Shipping Tracking?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/shopify-shop-changing-ai-search-080711590.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-06T08:07:11+00:00"
+  },
+  {
+   "title": "10 High-Flying Stocks That Can’t Risk an Earnings Miss",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/10-high-flying-stocks-t-180456363.html",
+   "publisher": "Insider Monkey",
+   "time": "2026-12-05T18:04:56+00:00"
+  },
+  {
+   "title": "Musk Says Grok Bot “Is Great at Finding You the Best Deals.” Shopify Says AI Agents Shaped Black Friday",
+   "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-grok-bot-great-141806666.html",
+   "publisher": "TIKR",
+   "time": "2026-12-05T14:18:06+00:00"
+  },
+  {
+   "title": "10 Popular Cloud Computing Stocks to Buy Heading into 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/10-popular-cloud-computing-stocks-211031378.html",
+   "publisher": "Insider Monkey",
+   "time": "2026-12-04T21:10:31+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 155.93,
+  "change_pct": 10.07,
+  "rel_vol": 2.66,
+  "time": "2026-12-07T14:55:20.000118+00:00"
+ },
+ "pushed": true
+}

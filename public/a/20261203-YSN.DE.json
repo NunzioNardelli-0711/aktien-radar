@@ -1,0 +1,139 @@
+{
+ "id": "20261203-YSN.DE",
+ "symbol": "YSN.DE",
+ "name": "secunet Security Networks Aktiengesellschaft",
+ "market": "DE",
+ "indices": [
+  "SDAX"
+ ],
+ "time": "2026-12-03T09:30:20.000167+00:00",
+ "price": 224.0,
+ "change_pct": 12.45,
+ "rel_vol": 7.08,
+ "score": 75,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 80,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 80,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 64,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "approval",
+  "label": "Zulassung / Studiendaten",
+  "headline": "European shares gain on industrials, tech boost ahead of Huang testimony, economic data",
+  "source": "Reuters"
+ },
+ "begruendung": "secunet Security Networks Aktiengesellschaft steigt um +12.4 % bei 7.1-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Zulassung / Studiendaten („European shares gain on industrials, tech boost ahead of Huang testimony, economic data“). Pro: Sehr hohes Handelsvolumen (7.1× normal) – breites Interesse. Contra: Teurer als die Branche: KGV 41 vs. 26. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Sehr hohes Handelsvolumen (7.1× normal) – breites Interesse",
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+32 %)",
+  "Gewinn wächst stark (+118 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Teurer als die Branche: KGV 41 vs. 26"
+ ],
+ "fundamental": {
+  "kgv": 41.3284,
+  "kgv_erwartet": 29.0445,
+  "umsatzwachstum": 0.316,
+  "gewinnwachstum": 1.178,
+  "marge": 0.0696,
+  "verschuldung": 19.042,
+  "marktkap": 1449168384.0,
+  "kursziel_analysten": 244.3333,
+  "analysten": "none",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "EUR",
+  "beschreibung": "secunet Security Networks Aktiengesellschaft operates as a cybersecurity company in Germany and internationally. It operates in Public Sector and Business Sector segments. The company provides safety audits and analyses; Biomiddle, a middleware for biometrics and eID applications; Bocoa, a digital ID tool; Easygate, an automated border control system; Easykiosk, a self-service kiosk system; SINA w",
+  "branche_median": {
+   "kgv": 25.8173,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1636,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 224.0,
+  "vortag": 199.2,
+  "rsi": 57.7,
+  "sma50": 229.046,
+  "sma200": 196.553,
+  "ueber_sma50": false,
+  "ueber_sma200": true,
+  "high52": 268.0,
+  "low52": 152.8,
+  "abstand_high52_pct": -16.4,
+  "rel_volumen": 7.08,
+  "volumen": 12620.0,
+  "avg_volumen20": 10057.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-04-01",
+ "news": [
+  {
+   "title": "European shares gain on industrials, tech boost ahead of Huang testimony, economic data",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-gain-industrials-tech-082811434.html",
+   "publisher": "Reuters",
+   "time": "2026-12-03T08:28:11+00:00"
+  },
+  {
+   "title": "J.P. Morgan says EU pharma rally needs pipeline wins and deals to extend gains",
+   "url": "https://finance.yahoo.com/healthcare/articles/j-p-morgan-says-eu-064938029.html",
+   "publisher": "Investing.com",
+   "time": "2026-12-03T06:49:38+00:00"
+  },
+  {
+   "title": "EMS Chemie Holding (SWX:EMSN) Stock Could Be 21% Overvalued On Steady Cash Flow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ems-chemie-holding-swx-emsn-221513418.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-02T22:15:13+00:00"
+  },
+  {
+   "title": "Is Flughafen Zürich (SWX:FHZN) Trading At A Premium To Its Cash Flow?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/flughafen-z-rich-swx-fhzn-201437408.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-02T20:14:37+00:00"
+  },
+  {
+   "title": "The Call Orange Polska Bulls Got Right Before A 89% Rally",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/call-orange-polska-bulls-got-191653508.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-02T19:16:53+00:00"
+  },
+  {
+   "title": "Bayer CEO Anderson says AI will not \"overnight revolutionize\" medicine",
+   "url": "https://finance.yahoo.com/healthcare/articles/bayer-ceo-anderson-says-ai-170550792.html",
+   "publisher": "Reuters",
+   "time": "2026-12-02T17:09:04+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 224.0,
+  "change_pct": 12.45,
+  "rel_vol": 7.08,
+  "time": "2026-12-03T09:30:20.000167+00:00"
+ },
+ "pushed": true
+}

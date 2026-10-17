@@ -1,0 +1,137 @@
+{
+ "id": "20261203-OKTA",
+ "symbol": "OKTA",
+ "name": "Okta, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-03T14:55:20.000129+00:00",
+ "price": 234.76,
+ "change_pct": 11.61,
+ "rel_vol": 2.12,
+ "score": 73,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 88,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 56,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Okta (OKTA) Following Q3 Results And New Guidance Looks Fully Valued",
+  "source": "Simply Wall St."
+ },
+ "begruendung": "Okta, Inc. steigt um +11.6 % bei 2.1-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Okta (OKTA) Following Q3 Results And New Guidance Looks Fully Valued“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Sehr hoch bewertet: KGV 142 vs. Branche 26. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Gewinn wächst stark (+179 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Sehr hoch bewertet: KGV 142 vs. Branche 26"
+ ],
+ "fundamental": {
+  "kgv": 141.9247,
+  "kgv_erwartet": 53.7729,
+  "umsatzwachstum": 0.124,
+  "gewinnwachstum": 1.792,
+  "marge": 0.1182,
+  "verschuldung": 0.721,
+  "marktkap": 41220816896.0,
+  "kursziel_analysten": 224.8288,
+  "analysten": "buy",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "USD",
+  "beschreibung": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a risk-based layer of security for an organization's cloud, mobile, and web applications; API Access Management, which enables organizations to secure APIs as systems; Access Gateway, which extends the",
+  "branche_median": {
+   "kgv": 25.8173,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1636,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 234.76,
+  "vortag": 210.34,
+  "rsi": 64.4,
+  "sma50": 202.4813,
+  "sma200": 135.8822,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 235.0,
+  "low52": 62.66,
+  "abstand_high52_pct": -0.1,
+  "rel_volumen": 2.12,
+  "volumen": 1244680.0,
+  "avg_volumen20": 3905455.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-03-03",
+ "news": [
+  {
+   "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-salesforce-snowflake-earnings-movers-nvidia-ceo-jensen-huang-faces-senate-hearing/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-03T13:19:56+00:00"
+  },
+  {
+   "title": "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today’s Market",
+   "url": "https://www.barrons.com/articles/stock-movers-0e348fdd?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-03T12:41:00+00:00"
+  },
+  {
+   "title": "CrowdStrike, Rigetti, IonQ and D-Wave Stocks Soar as Tech Companies Back New Cybersecurity Standards",
+   "url": "https://finance.yahoo.com/technology/articles/crowdstrike-rigetti-ionq-d-wave-110958242.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-12-03T11:09:58+00:00"
+  },
+  {
+   "title": "Okta (OKTA) Following Q3 Results And New Guidance Looks Fully Valued",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/okta-okta-following-q3-results-100733103.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-03T10:07:33+00:00"
+  },
+  {
+   "title": "Company News for Dec 3, 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-3-2026-083100801.html",
+   "publisher": "Zacks",
+   "time": "2026-12-03T08:31:00+00:00"
+  },
+  {
+   "title": "AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ai-cyberattacks-put-okta-stock-043147156.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-03T04:31:47+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 234.76,
+  "change_pct": 11.61,
+  "rel_vol": 2.12,
+  "time": "2026-12-03T14:55:20.000129+00:00"
+ },
+ "pushed": true
+}

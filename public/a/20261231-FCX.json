@@ -1,0 +1,136 @@
+{
+ "id": "20261231-FCX",
+ "symbol": "FCX",
+ "name": "Freeport-McMoRan Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-31T14:35:20.000152+00:00",
+ "price": 57.05,
+ "change_pct": 14.03,
+ "rel_vol": 3.78,
+ "score": 67,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 71,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 62,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 68,
+   "label": "chancenreich",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "capital",
+  "label": "Aktienrückkauf / Dividende",
+  "headline": "These 3 Mining Stocks Pay Dividends and One Is Selling Copper for Nearly 40% More Than a Year Ago",
+  "source": "24/7 Wall St."
+ },
+ "begruendung": "Freeport-McMoRan Inc. steigt um +14.0 % bei 3.8-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Aktienrückkauf / Dividende („These 3 Mining Stocks Pay Dividends and One Is Selling Copper for Nearly 40% More Than a Year Ago“). Pro: Deutlich erhöhtes Volumen (3.8× normal). Contra: Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Deutlich erhöhtes Volumen (3.8× normal)",
+  "Gewinn wächst stark (+76 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie"
+ ],
+ "fundamental": {
+  "kgv": 23.9454,
+  "kgv_erwartet": 14.0189,
+  "umsatzwachstum": 0.082,
+  "gewinnwachstum": 0.761,
+  "marge": 0.1303,
+  "verschuldung": 30.81,
+  "marktkap": 81777008640.0,
+  "kursziel_analysten": 73.6773,
+  "analysten": "none",
+  "sektor": "Basic Materials",
+  "branche": "Copper",
+  "waehrung": "USD",
+  "beschreibung": "Freeport-McMoRan Inc. engages in the mining of mineral properties in North America, South America, and Indonesia. The company primarily explores for copper, gold, molybdenum, silver, and other metals. Its assets include the Grasberg minerals district in Indonesia; Morenci, Bagdad, Safford, Sierrita, and Miami in Arizona; Chino and Tyrone in New Mexico; and Henderson and Climax in Colorado, North A",
+  "branche_median": {
+   "kgv": 21.0995,
+   "umsatzwachstum": 0.096,
+   "marge": 0.091,
+   "verschuldung": 53.371,
+   "n": 31
+  }
+ },
+ "technik": {
+  "kurs": 57.05,
+  "vortag": 50.03,
+  "rsi": 61.2,
+  "sma50": 55.7178,
+  "sma200": 63.3458,
+  "ueber_sma50": true,
+  "ueber_sma200": false,
+  "high52": 80.24,
+  "low52": 45.39,
+  "abstand_high52_pct": -28.9,
+  "rel_volumen": 3.78,
+  "volumen": 6823177.0,
+  "avg_volumen20": 12039910.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-01-21",
+ "news": [
+  {
+   "title": "What's The One Risk Freeport-McMoRan Investors Should Know?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/whats-one-risk-freeport-mcmoran-132512987.html",
+   "publisher": "Trefis",
+   "time": "2026-12-31T13:25:12+00:00"
+  },
+  {
+   "title": "A Calmer Year Can Still Hurt Barrick Holders",
+   "url": "https://finance.yahoo.com/markets/options/articles/calmer-still-hurt-barrick-holders-131009460.html",
+   "publisher": "Trefis",
+   "time": "2026-12-31T13:10:09+00:00"
+  },
+  {
+   "title": "Investors Heavily Search Freeport-McMoRan Inc. (FCX): Here is What You Need to Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-freeport-mcmoran-130005775.html",
+   "publisher": "Zacks",
+   "time": "2026-12-31T13:00:05+00:00"
+  },
+  {
+   "title": "Trump’s Tariff Flipped Copper’s Whole Year in One Night",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/trump-tariff-flipped-copper-whole-123728989.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-31T12:37:28+00:00"
+  },
+  {
+   "title": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/copper-next-tariffs-did-steel-120203808.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-31T12:02:03+00:00"
+  },
+  {
+   "title": "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-treasury-yields-pressure-111524330.html",
+   "publisher": "MT Newswires",
+   "time": "2026-12-31T11:15:24+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 57.05,
+  "change_pct": 14.03,
+  "rel_vol": 3.78,
+  "time": "2026-12-31T14:35:20.000152+00:00"
+ },
+ "pushed": true
+}

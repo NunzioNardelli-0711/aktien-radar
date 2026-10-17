@@ -1,0 +1,135 @@
+{
+ "id": "20261217-NBIS",
+ "symbol": "NBIS",
+ "name": "Nebius Group N.V.",
+ "market": "US",
+ "indices": [
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-17T15:10:20.000164+00:00",
+ "price": 102.77,
+ "change_pct": 10.03,
+ "rel_vol": 2.05,
+ "score": 52,
+ "ampel": {
+  "farbe": "gelb",
+  "label": "beobachten",
+  "emoji": "🟡"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 45,
+   "label": "neutral",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 52,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 60,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "none",
+  "label": "Kein eindeutiger Grund in den Nachrichten gefunden",
+  "headline": "Nebius vs. IREN: A 65% AI-Cloud Wipeout Exposes Who Actually Survives the Compute Crunch",
+  "source": "24/7 Wall St."
+ },
+ "begruendung": "Nebius Group N.V. steigt um +10.0 % bei 2.1-fachem Handelsvolumen. In den aktuellen Nachrichten findet sich kein klarer Auslöser. Pro: Starkes Umsatzwachstum (+571 %). Contra: Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein. Gesamtbild: gemischt – beobachten statt überstürzt handeln.",
+ "chancen": [
+  "Starkes Umsatzwachstum (+571 %)"
+ ],
+ "risiken": [
+  "Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein",
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": -35.3813,
+  "umsatzwachstum": 5.713,
+  "gewinnwachstum": null,
+  "marge": 0.0568,
+  "verschuldung": 130.875,
+  "marktkap": 30119153664.0,
+  "kursziel_analysten": 224.9545,
+  "analysten": "buy",
+  "sektor": "Communication Services",
+  "branche": "Internet Content & Information",
+  "waehrung": "USD",
+  "beschreibung": "Nebius Group N.V., a technology company, engages in building full-stack infrastructure to service the global AI industry in the United States, the United Kingdom, and internationally. It offers Nebius builds full-stack infrastructure for AI, including large-scale GPU clusters, cloud platforms, and tools and services for developers. The company also provides TripleTen, an edtech platform for re-ski",
+  "branche_median": {
+   "kgv": 16.6792,
+   "umsatzwachstum": 0.083,
+   "marge": 0.0919,
+   "verschuldung": 59.88,
+   "n": 34
+  }
+ },
+ "technik": {
+  "kurs": 102.77,
+  "vortag": 93.4,
+  "rsi": 49.2,
+  "sma50": 135.1428,
+  "sma200": 179.5797,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 299.86,
+  "low52": 73.52,
+  "abstand_high52_pct": -65.7,
+  "rel_volumen": 2.05,
+  "volumen": 8745291.0,
+  "avg_volumen20": 28406395.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-11",
+ "news": [
+  {
+   "title": "Nebius vs. IREN: A 65% AI-Cloud Wipeout Exposes Who Actually Survives the Compute Crunch",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nebius-vs-iren-65-ai-135737977.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-17T13:57:37+00:00"
+  },
+  {
+   "title": "Nebius vs. Alphabet: Why David Tepper Chased Neoclouds and Slashed Search",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nebius-vs-alphabet-why-david-134331742.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-17T13:43:31+00:00"
+  },
+  {
+   "title": "“Nebius Will Be a Survivor”: Up 15% in a Year but Down Sharply From Its June High. Time to Buy?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-survivor-15-down-sharply-112418411.html",
+   "publisher": "TIKR",
+   "time": "2026-12-17T11:24:18+00:00"
+  },
+  {
+   "title": "Nebius’ ClickHouse stake is worth ~$6.5B. Here’s why that doesn’t matter yet",
+   "url": "https://finance.yahoo.com/video/nebius-clickhouse-stake-worth-6-030000948.html",
+   "publisher": "Blockspace",
+   "time": "2026-12-17T03:00:00+00:00"
+  },
+  {
+   "title": "Why Baird Just Hit Nebius Stock with a New Downgrade",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-baird-just-hit-nebius-215621982.html",
+   "publisher": "Barchart",
+   "time": "2026-12-16T21:56:21+00:00"
+  },
+  {
+   "title": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-down-42-even-15-205747079.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-16T20:57:47+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 102.77,
+  "change_pct": 10.03,
+  "rel_vol": 2.05,
+  "time": "2026-12-17T15:10:20.000164+00:00"
+ },
+ "pushed": true
+}

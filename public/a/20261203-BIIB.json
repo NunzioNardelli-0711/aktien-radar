@@ -1,0 +1,139 @@
+{
+ "id": "20261203-BIIB",
+ "symbol": "BIIB",
+ "name": "Biogen Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-03T20:45:20.000139+00:00",
+ "price": 307.25,
+ "change_pct": 18.32,
+ "rel_vol": 4.53,
+ "score": 68,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 71,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 80,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 52,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+  "source": "BioPharma Dive"
+ },
+ "begruendung": "Biogen Inc. steigt um +18.3 % bei 4.5-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Biogen’s closely watched lupus drug delivers mixed results in late-stage trials“). Pro: Deutlich erhöhtes Volumen (4.5× normal). Contra: Überkauft (RSI 77). Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Deutlich erhöhtes Volumen (4.5× normal)",
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Neues 52-Wochen-Hoch – kein Widerstand durch frühere Höchststände",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Überkauft (RSI 77)",
+  "Sehr hoch bewertet: KGV 133 vs. Branche 30"
+ ],
+ "fundamental": {
+  "kgv": 132.7727,
+  "kgv_erwartet": 18.8856,
+  "umsatzwachstum": 0.106,
+  "gewinnwachstum": null,
+  "marge": 0.0338,
+  "verschuldung": 41.229,
+  "marktkap": 45337198592.0,
+  "kursziel_analysten": 269.4478,
+  "analysten": "buy",
+  "sektor": "Healthcare",
+  "branche": "Drug Manufacturers - General",
+  "waehrung": "USD",
+  "beschreibung": "Biogen Inc. discovers, develops, manufactures, and delivers therapies in the United States, Europe, Germany, Asia, and internationally. The company provides TECFIDERA, VUMERITY, AVONEX, PLEGRIDY, and TYSABRI for multiple sclerosis (MS); SPINRAZA for spinal muscular atrophy; SKYCLARYS to treat Friedreich's Ataxia; QALSODY for treating amyotrophic lateral sclerosis; FUMADERM to treat plaque psoriasi",
+  "branche_median": {
+   "kgv": 30.3623,
+   "umsatzwachstum": 0.059,
+   "marge": 0.0878,
+   "verschuldung": 69.168,
+   "n": 76
+  }
+ },
+ "technik": {
+  "kurs": 307.25,
+  "vortag": 259.67,
+  "rsi": 77.0,
+  "sma50": 242.808,
+  "sma200": 209.1978,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 269.98,
+  "low52": 160.36,
+  "abstand_high52_pct": 13.8,
+  "rel_volumen": 4.53,
+  "volumen": 4804336.0,
+  "avg_volumen20": 1103005.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-05",
+ "news": [
+  {
+   "title": "Biogen’s Lupus Trial Hits a Snag—Yet the Stock Is Having Its Best Day Since 2022",
+   "url": "https://www.barrons.com/articles/biogen-lupus-drug-stock-price-221074c2?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-03T18:21:00+00:00"
+  },
+  {
+   "title": "Incyte Flies, Falls And Wavers — The News Behind Its Move",
+   "url": "https://www.investors.com/news/technology/incyte-stock-pn-treatment-skin-diseases/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-03T17:38:06+00:00"
+  },
+  {
+   "title": "One Of Biogen's Lupus Studies Missed Its Mark. So, Why Did Shares Fly 16%?",
+   "url": "https://www.investors.com/news/technology/biogen-stock-lupus-treatment/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-03T17:08:48+00:00"
+  },
+  {
+   "title": "Biogen’s Litifilimab Hits Goals in Phase 3 Cutaneous Lupus Erythematosus Study",
+   "url": "https://www.wsj.com/health/pharma/biogens-litifilimab-hits-goals-in-phase-3-cutaneous-lupus-erythematosus-study-29f3c88a?siteid=yhoof2&yptr=yahoo",
+   "publisher": "The Wall Street Journal",
+   "time": "2026-12-03T16:45:00+00:00"
+  },
+  {
+   "title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+   "url": "https://finance.yahoo.com/healthcare/articles/biogen-closely-watched-lupus-drug-155700589.html",
+   "publisher": "BioPharma Dive",
+   "time": "2026-12-03T15:57:00+00:00"
+  },
+  {
+   "title": "Denali Therapeutics (DNLI) Up 3.7% Since Last Earnings Report: Can It Continue?",
+   "url": "https://finance.yahoo.com/healthcare/articles/denali-therapeutics-dnli-3-7-153010316.html",
+   "publisher": "Zacks",
+   "time": "2026-12-03T15:30:10+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 307.25,
+  "change_pct": 18.32,
+  "rel_vol": 4.53,
+  "time": "2026-12-03T20:45:20.000139+00:00"
+ },
+ "pushed": true
+}

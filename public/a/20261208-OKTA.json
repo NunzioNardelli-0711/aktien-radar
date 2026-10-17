@@ -1,0 +1,137 @@
+{
+ "id": "20261208-OKTA",
+ "symbol": "OKTA",
+ "name": "Okta, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-08T15:20:20.000157+00:00",
+ "price": 231.46,
+ "change_pct": 10.88,
+ "rel_vol": 2.14,
+ "score": 73,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 88,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 56,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
+  "source": "Yahoo Finance"
+ },
+ "begruendung": "Okta, Inc. steigt um +10.9 % bei 2.1-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Sehr hoch bewertet: KGV 139 vs. Branche 28. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Gewinn wächst stark (+179 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Sehr hoch bewertet: KGV 139 vs. Branche 28"
+ ],
+ "fundamental": {
+  "kgv": 139.3163,
+  "kgv_erwartet": 52.7846,
+  "umsatzwachstum": 0.124,
+  "gewinnwachstum": 1.792,
+  "marge": 0.1182,
+  "verschuldung": 0.721,
+  "marktkap": 40463220736.0,
+  "kursziel_analysten": 225.305,
+  "analysten": "buy",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "USD",
+  "beschreibung": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a risk-based layer of security for an organization's cloud, mobile, and web applications; API Access Management, which enables organizations to secure APIs as systems; Access Gateway, which extends the",
+  "branche_median": {
+   "kgv": 27.9578,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 231.46,
+  "vortag": 208.74,
+  "rsi": 60.1,
+  "sma50": 203.7239,
+  "sma200": 138.0337,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 244.99,
+  "low52": 62.66,
+  "abstand_high52_pct": -5.5,
+  "rel_volumen": 2.14,
+  "volumen": 1242256.0,
+  "avg_volumen20": 3864380.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-03-03",
+ "news": [
+  {
+   "title": "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
+   "url": "https://finance.yahoo.com/markets/stocks/article/sailpoint-stock-jumps-after-earnings-lifting-cybersecurity-stocks-as-valuations-come-under-fire-151631318.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-08T15:16:31+00:00"
+  },
+  {
+   "title": "Okta (OKTA): New Products, Agentic Security and Sales Momentum Drive the Rally",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/okta-okta-products-agentic-security-144045426.html",
+   "publisher": "Insider Monkey",
+   "time": "2026-12-08T14:40:45+00:00"
+  },
+  {
+   "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-08T13:05:04+00:00"
+  },
+  {
+   "title": "Here is What to Know Beyond Why Okta, Inc. (OKTA) is a Trending Stock",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-okta-inc-130004352.html",
+   "publisher": "Zacks",
+   "time": "2026-12-08T13:00:04+00:00"
+  },
+  {
+   "title": "Zscaler Sinks 7% as CrowdStrike Slides 8% and the Cybersecurity Rally Fades",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-sinks-7-crowdstrike-slides-191615969.html",
+   "publisher": "TIKR",
+   "time": "2026-12-07T19:16:15+00:00"
+  },
+  {
+   "title": "Okta Q3 Earnings Call Details Spending Plans After Record Deals",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/okta-q3-earnings-call-details-160400012.html",
+   "publisher": "Zacks",
+   "time": "2026-12-07T16:04:00+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 231.46,
+  "change_pct": 10.88,
+  "rel_vol": 2.14,
+  "time": "2026-12-08T15:20:20.000157+00:00"
+ },
+ "pushed": true
+}

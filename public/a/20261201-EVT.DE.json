@@ -1,0 +1,135 @@
+{
+ "id": "20261201-EVT.DE",
+ "symbol": "EVT.DE",
+ "name": "Evotec SE",
+ "market": "DE",
+ "indices": [
+  "MDAX",
+  "SDAX"
+ ],
+ "time": "2026-12-01T10:20:20.000115+00:00",
+ "price": 2.81,
+ "change_pct": 10.39,
+ "rel_vol": 2.66,
+ "score": 39,
+ "ampel": {
+  "farbe": "rot",
+  "label": "Finger weg",
+  "emoji": "🔴"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 45,
+   "label": "neutral",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 40,
+   "label": "ungünstig",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 32,
+   "label": "ungünstig",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "none",
+  "label": "Kein eindeutiger Grund in den Nachrichten gefunden",
+  "headline": null,
+  "source": ""
+ },
+ "begruendung": "Evotec SE steigt um +10.4 % bei 2.7-fachem Handelsvolumen. In den aktuellen Nachrichten findet sich kein klarer Auslöser. Contra: Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein. Gesamtbild: die Risiken überwiegen – eher Finger weg.",
+ "chancen": [],
+ "risiken": [
+  "Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein",
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Unternehmen schreibt Verluste"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": -6.1445,
+  "umsatzwachstum": 0.006,
+  "gewinnwachstum": null,
+  "marge": -0.2516,
+  "verschuldung": 75.089,
+  "marktkap": 498610944.0,
+  "kursziel_analysten": 3.75,
+  "analysten": "none",
+  "sektor": "Healthcare",
+  "branche": "Drug Manufacturers - Specialty & Generic",
+  "waehrung": "EUR",
+  "beschreibung": "Evotec SE operates as a drug discovery and development company in the United States, Germany, France, the United Kingdom, Switzerland, and internationally. It operates in two segments, Shared R&D and Just  Evotec Biologics. The company is developing pharmaceutical products in various therapeutic areas, such as oncology, autoimmune, cancer, diabetes, heart failure, immunology, pain and inflammatio",
+  "branche_median": {
+   "kgv": 30.3623,
+   "umsatzwachstum": 0.059,
+   "marge": 0.0878,
+   "verschuldung": 69.168,
+   "n": 76
+  }
+ },
+ "technik": {
+  "kurs": 2.81,
+  "vortag": 2.542,
+  "rsi": 51.3,
+  "sma50": 2.8157,
+  "sma200": 4.0445,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 6.73,
+  "low52": 2.406,
+  "abstand_high52_pct": -58.3,
+  "rel_volumen": 2.66,
+  "volumen": 914483.0,
+  "avg_volumen20": 1250815.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-04-07",
+ "news": [
+  {
+   "title": "Evotec shares rise after second IND acceptance with Bristol Myers",
+   "url": "https://finance.yahoo.com/healthcare/articles/evotec-shares-rise-second-ind-091058828.html",
+   "publisher": "Investing.com",
+   "time": "2026-11-19T09:10:58+00:00"
+  },
+  {
+   "title": "Here's Why Evotec (EVO) Looks Ripe for Bottom Fishing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-evotec-evo-looks-135503670.html",
+   "publisher": "Zacks",
+   "time": "2026-11-18T13:55:03+00:00"
+  },
+  {
+   "title": "Evotec SE (EVOTF) (Q3 2026) Earnings Call Highlights: Near-Breakeven EBITDA, Horizon Savings ...",
+   "url": "https://finance.yahoo.com/healthcare/articles/evotec-se-evotf-q3-2026-011614703.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-11-06T01:16:14+00:00"
+  },
+  {
+   "title": "Evotec SE (EVO) Q3 2026 Earnings Call Transcript",
+   "url": "https://finance.yahoo.com/healthcare/articles/evotec-se-evo-q3-2026-211408420.html",
+   "publisher": "Motley Fool",
+   "time": "2026-11-05T21:14:08+00:00"
+  },
+  {
+   "title": "What Evotec (EVO) Said on Its Q3 Earnings Call",
+   "url": "https://finance.yahoo.com/healthcare/articles/evotec-evo-said-q3-earnings-201442086.html",
+   "publisher": "MarketBeat",
+   "time": "2026-11-05T20:14:42+00:00"
+  },
+  {
+   "title": "Did Evotec’s 60% Drop Catch You Out? What Investors Missed",
+   "url": "https://finance.yahoo.com/healthcare/articles/did-evotec-60-drop-catch-160643347.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-10-25T16:06:43+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 2.81,
+  "change_pct": 10.39,
+  "rel_vol": 2.66,
+  "time": "2026-12-01T10:20:20.000115+00:00"
+ },
+ "pushed": true
+}

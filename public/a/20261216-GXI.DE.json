@@ -1,0 +1,139 @@
+{
+ "id": "20261216-GXI.DE",
+ "symbol": "GXI.DE",
+ "name": "Gerresheimer AG",
+ "market": "DE",
+ "indices": [
+  "MDAX"
+ ],
+ "time": "2026-12-16T08:55:20.000125+00:00",
+ "price": 39.58,
+ "change_pct": 10.01,
+ "rel_vol": 2.73,
+ "score": 42,
+ "ampel": {
+  "farbe": "rot",
+  "label": "Finger weg",
+  "emoji": "🔴"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 58,
+   "label": "neutral",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 48,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 16,
+   "label": "ungünstig",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "takeover",
+  "label": "Übernahme / Fusion",
+  "headline": "Gerresheimer confirms takeover talks as One Rock Capital weighs bid",
+  "source": "Investing.com"
+ },
+ "begruendung": "Gerresheimer AG steigt um +10.0 % bei 2.7-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Übernahme / Fusion („Gerresheimer confirms takeover talks as One Rock Capital weighs bid“). Pro: Neues 52-Wochen-Hoch – kein Widerstand durch frühere Höchststände. Contra: Übernahmefantasie: weiterer Anstieg meist durch den Angebotspreis begrenzt. Gesamtbild: die Risiken überwiegen – eher Finger weg.",
+ "chancen": [
+  "Neues 52-Wochen-Hoch – kein Widerstand durch frühere Höchststände",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)"
+ ],
+ "risiken": [
+  "Übernahmefantasie: weiterer Anstieg meist durch den Angebotspreis begrenzt",
+  "Quartalszahlen in 0 Tag(en) – erhöhte Schwankung möglich",
+  "Umsatz schrumpft (-5 %)",
+  "Unternehmen schreibt Verluste",
+  "Hohe Verschuldung (Verschuldungsgrad 2.5×)"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": 16.0405,
+  "umsatzwachstum": -0.053,
+  "gewinnwachstum": null,
+  "marge": -0.1998,
+  "verschuldung": 251.868,
+  "marktkap": 1367093248.0,
+  "kursziel_analysten": 31.125,
+  "analysten": "hold",
+  "sektor": "Healthcare",
+  "branche": "Medical Instruments & Supplies",
+  "waehrung": "EUR",
+  "beschreibung": "Gerresheimer AG, together with its subsidiaries, provides drug containment solutions in Germany and internationally. The company operates through three divisions: Plastics & Devices, Primary Packaging Glass, and Advanced Technologies. It offers prefillable syringes, plastic and glass packaging solutions, vials, glass cartridges and ampoules, bottles and containers, and containers, bottles, caps, c",
+  "branche_median": {
+   "kgv": 29.9559,
+   "umsatzwachstum": 0.059,
+   "marge": 0.0878,
+   "verschuldung": 69.168,
+   "n": 76
+  }
+ },
+ "technik": {
+  "kurs": 39.58,
+  "vortag": 35.98,
+  "rsi": 74.8,
+  "sma50": 31.82,
+  "sma200": 26.8695,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 37.18,
+  "low52": 14.83,
+  "abstand_high52_pct": 6.5,
+  "rel_volumen": 2.73,
+  "volumen": 82380.0,
+  "avg_volumen20": 201208.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2026-12-16",
+ "news": [
+  {
+   "title": "Gerresheimer confirms takeover talks as One Rock Capital weighs bid",
+   "url": "https://finance.yahoo.com/healthcare/articles/gerresheimer-confirms-takeover-talks-one-125845344.html",
+   "publisher": "Investing.com",
+   "time": "2026-12-15T12:58:45+00:00"
+  },
+  {
+   "title": "Gerresheimer (XTRA:GXI) Stock May Be A Bargain As New CEO Arrives",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gerresheimer-xtra-gxi-stock-may-182250922.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-11T18:22:50+00:00"
+  },
+  {
+   "title": "Gerresheimer (XTRA:GXI) After Falling Sales And Losses While Fair Value Sits Lower",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gerresheimer-xtra-gxi-falling-sales-211108773.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-05T21:11:08+00:00"
+  },
+  {
+   "title": "Gerresheimer closes Centor and primary plastic packaging sale to Apax",
+   "url": "https://finance.yahoo.com/news/gerresheimer-closes-centor-primary-plastic-115618263.html",
+   "publisher": "Packaging Gateway",
+   "time": "2026-12-01T11:56:18+00:00"
+  },
+  {
+   "title": "Gerresheimer shares jump 5% after PPP business sale closes early",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gerresheimer-shares-jump-5-ppp-090452825.html",
+   "publisher": "Investing.com",
+   "time": "2026-12-01T09:04:52+00:00"
+  },
+  {
+   "title": "Gerresheimer (XTRA:GXI) Stock May Be 41% Undervalued On Cash Flow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gerresheimer-xtra-gxi-stock-may-011349850.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-11-25T01:13:49+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 39.58,
+  "change_pct": 10.01,
+  "rel_vol": 2.73,
+  "time": "2026-12-16T08:55:20.000125+00:00"
+ },
+ "pushed": true
+}

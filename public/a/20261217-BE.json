@@ -1,0 +1,136 @@
+{
+ "id": "20261217-BE",
+ "symbol": "BE",
+ "name": "Bloom Energy Corporation",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-17T15:25:20.000138+00:00",
+ "price": 213.88,
+ "change_pct": 11.38,
+ "rel_vol": 2.05,
+ "score": 62,
+ "ampel": {
+  "farbe": "gelb",
+  "label": "beobachten",
+  "emoji": "🟡"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 66,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 46,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "FuelCell Energy Beat Fourth-Quarter Revenue Estimates but Is Down 11% Over the Past Week. Can FCEL Stock Hit $10 by the End of 2027?",
+  "source": "24/7 Wall St."
+ },
+ "begruendung": "Bloom Energy Corporation steigt um +11.4 % bei 2.0-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („FuelCell Energy Beat Fourth-Quarter Revenue Estimates but Is Down 11% Over the Past Week. Can FCEL Stock Hit $10 by the End of 2027?“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie. Gesamtbild: gemischt – beobachten statt überstürzt handeln.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Starkes Umsatzwachstum (+138 %)"
+ ],
+ "risiken": [
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Sehr hoch bewertet: KGV 130 vs. Branche 24"
+ ],
+ "fundamental": {
+  "kgv": 129.503,
+  "kgv_erwartet": 39.9099,
+  "umsatzwachstum": 1.381,
+  "gewinnwachstum": null,
+  "marge": 0.1353,
+  "verschuldung": 141.948,
+  "marktkap": 63175921664.0,
+  "kursziel_analysten": 278.7308,
+  "analysten": "buy",
+  "sektor": "Industrials",
+  "branche": "Electrical Equipment & Parts",
+  "waehrung": "USD",
+  "beschreibung": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process. The company also provide",
+  "branche_median": {
+   "kgv": 24.4575,
+   "umsatzwachstum": 0.1045,
+   "marge": 0.0865,
+   "verschuldung": 63.377,
+   "n": 116
+  }
+ },
+ "technik": {
+  "kurs": 213.88,
+  "vortag": 192.02,
+  "rsi": 56.2,
+  "sma50": 204.3466,
+  "sma200": 226.7624,
+  "ueber_sma50": true,
+  "ueber_sma200": false,
+  "high52": 351.28,
+  "low52": 75.7,
+  "abstand_high52_pct": -39.1,
+  "rel_volumen": 2.05,
+  "volumen": 4978789.0,
+  "avg_volumen20": 16223550.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-04",
+ "news": [
+  {
+   "title": "FuelCell Energy Beat Fourth-Quarter Revenue Estimates but Is Down 11% Over the Past Week. Can FCEL Stock Hit $10 by the End of 2027?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fuelcell-energy-beat-fourth-quarter-145328228.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-17T14:53:28+00:00"
+  },
+  {
+   "title": "Bloom Energy Soars 9%, Vertiv Up 6% as AI Infrastructure Rally Extends Ahead of Micron Earnings",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-soars-9-vertiv-143738832.html",
+   "publisher": "TIKR",
+   "time": "2026-12-17T14:37:38+00:00"
+  },
+  {
+   "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-17T13:12:28+00:00"
+  },
+  {
+   "title": "What Is Behind The Move In Vertiv Stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/behind-move-vertiv-stock-131032550.html",
+   "publisher": "Trefis",
+   "time": "2026-12-17T13:10:32+00:00"
+  },
+  {
+   "title": "What Moved Bloom Energy Stock On Wednesday?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/moved-bloom-energy-stock-wednesday-130826428.html",
+   "publisher": "Trefis",
+   "time": "2026-12-17T13:08:26+00:00"
+  },
+  {
+   "title": "How Anthropic Just Kickstarted Another AI Rally",
+   "url": "https://www.barrons.com/articles/anthropic-stock-sandisk-marvell-ai-rally-2db54935?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-17T11:44:00+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 213.88,
+  "change_pct": 11.38,
+  "rel_vol": 2.05,
+  "time": "2026-12-17T15:25:20.000138+00:00"
+ },
+ "pushed": true
+}

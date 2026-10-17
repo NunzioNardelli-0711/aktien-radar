@@ -1,0 +1,138 @@
+{
+ "id": "20261201-GXI.DE",
+ "symbol": "GXI.DE",
+ "name": "Gerresheimer AG",
+ "market": "DE",
+ "indices": [
+  "MDAX"
+ ],
+ "time": "2026-12-01T15:45:20.000134+00:00",
+ "price": 33.64,
+ "change_pct": 10.73,
+ "rel_vol": 2.56,
+ "score": 41,
+ "ampel": {
+  "farbe": "rot",
+  "label": "Finger weg",
+  "emoji": "🔴"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 45,
+   "label": "neutral",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 58,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 16,
+   "label": "ungünstig",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "none",
+  "label": "Kein eindeutiger Grund in den Nachrichten gefunden",
+  "headline": "Gerresheimer closes Centor and primary plastic packaging sale to Apax",
+  "source": "Packaging Gateway"
+ },
+ "begruendung": "Gerresheimer AG steigt um +10.7 % bei 2.6-fachem Handelsvolumen. In den aktuellen Nachrichten findet sich kein klarer Auslöser. Pro: Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie). Contra: Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein. Gesamtbild: die Risiken überwiegen – eher Finger weg.",
+ "chancen": [
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)"
+ ],
+ "risiken": [
+  "Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein",
+  "Quartalszahlen in 0 Tag(en) – erhöhte Schwankung möglich",
+  "Umsatz schrumpft (-5 %)",
+  "Unternehmen schreibt Verluste",
+  "Hohe Verschuldung (Verschuldungsgrad 2.5×)"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": 13.6332,
+  "umsatzwachstum": -0.053,
+  "gewinnwachstum": null,
+  "marge": -0.1998,
+  "verschuldung": 251.868,
+  "marktkap": 1161925632.0,
+  "kursziel_analysten": 27.5417,
+  "analysten": "hold",
+  "sektor": "Healthcare",
+  "branche": "Medical Instruments & Supplies",
+  "waehrung": "EUR",
+  "beschreibung": "Gerresheimer AG, together with its subsidiaries, provides drug containment solutions in Germany and internationally. The company operates through three divisions: Plastics & Devices, Primary Packaging Glass, and Advanced Technologies. It offers prefillable syringes, plastic and glass packaging solutions, vials, glass cartridges and ampoules, bottles and containers, and containers, bottles, caps, c",
+  "branche_median": {
+   "kgv": 30.3623,
+   "umsatzwachstum": 0.059,
+   "marge": 0.0878,
+   "verschuldung": 69.168,
+   "n": 76
+  }
+ },
+ "technik": {
+  "kurs": 33.64,
+  "vortag": 30.38,
+  "rsi": 59.9,
+  "sma50": 30.3068,
+  "sma200": 25.9984,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 34.2,
+  "low52": 14.83,
+  "abstand_high52_pct": -1.6,
+  "rel_volumen": 2.56,
+  "volumen": 337883.0,
+  "avg_volumen20": 144829.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2026-12-01",
+ "news": [
+  {
+   "title": "Gerresheimer closes Centor and primary plastic packaging sale to Apax",
+   "url": "https://finance.yahoo.com/news/gerresheimer-closes-centor-primary-plastic-115618263.html",
+   "publisher": "Packaging Gateway",
+   "time": "2026-12-01T11:56:18+00:00"
+  },
+  {
+   "title": "Gerresheimer shares jump 5% after PPP business sale closes early",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gerresheimer-shares-jump-5-ppp-090452825.html",
+   "publisher": "Investing.com",
+   "time": "2026-12-01T09:04:52+00:00"
+  },
+  {
+   "title": "Gerresheimer (XTRA:GXI) Stock May Be 41% Undervalued On Cash Flow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gerresheimer-xtra-gxi-stock-may-011349850.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-11-25T01:13:49+00:00"
+  },
+  {
+   "title": "Packaging dealmaking: October 2026",
+   "url": "https://finance.yahoo.com/small-business/articles/packaging-dealmaking-october-2026-150000775.html",
+   "publisher": "Packaging Dive",
+   "time": "2026-11-02T15:00:00+00:00"
+  },
+  {
+   "title": "Gerresheimer AG (GRRMF) (Q3 2026) Earnings Call Highlights: Revenue Growth and ...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gerresheimer-ag-grrmf-q3-2026-110436392.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-11-01T11:04:36+00:00"
+  },
+  {
+   "title": "Gerresheimer Q3 Earnings Call Highlights",
+   "url": "https://finance.yahoo.com/healthcare/articles/gerresheimer-q3-earnings-call-highlights-161512755.html",
+   "publisher": "MarketBeat",
+   "time": "2026-10-30T16:15:12+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 33.64,
+  "change_pct": 10.73,
+  "rel_vol": 2.56,
+  "time": "2026-12-01T15:45:20.000134+00:00"
+ },
+ "pushed": true
+}

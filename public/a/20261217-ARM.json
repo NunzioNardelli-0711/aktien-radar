@@ -1,0 +1,139 @@
+{
+ "id": "20261217-ARM",
+ "symbol": "ARM",
+ "name": "Arm Holdings plc",
+ "market": "US",
+ "indices": [
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-17T14:50:20.000109+00:00",
+ "price": 190.54,
+ "change_pct": 11.57,
+ "rel_vol": 2.14,
+ "score": 61,
+ "ampel": {
+  "farbe": "gelb",
+  "label": "beobachten",
+  "emoji": "🟡"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 50,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 62,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Nvidia Eyes Best Day Since Huang's Return Ahead of Micron Earnings",
+  "source": "Barrons.com"
+ },
+ "begruendung": "Arm Holdings plc steigt um +11.6 % bei 2.1-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Nvidia Eyes Best Day Since Huang's Return Ahead of Micron Earnings“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie. Gesamtbild: gemischt – beobachten statt überstürzt handeln.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Starkes Umsatzwachstum (+27 %)",
+  "Hohe Gewinnmarge (17 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Gewinn rückläufig (-46 %)",
+  "Sehr hoch bewertet: KGV 219 vs. Branche 26"
+ ],
+ "fundamental": {
+  "kgv": 218.7586,
+  "kgv_erwartet": 61.5068,
+  "umsatzwachstum": 0.271,
+  "gewinnwachstum": -0.455,
+  "marge": 0.1713,
+  "verschuldung": 5.502,
+  "marktkap": 203642404864.0,
+  "kursziel_analysten": 267.73,
+  "analysten": "buy",
+  "sektor": "Technology",
+  "branche": "Semiconductors",
+  "waehrung": "USD",
+  "beschreibung": "Arm Holdings plc researches, develops, licenses, and markets central processing unit (CPU) intellectual property (IP), graphics processing unit IP, systems IP, compute subsystems (CSS), and associated software, tools and related services. The company provides a product portfolio, including CPU IP, GPU and neural processing unit (NPU) accelerators, system IP such as interconnects, compute platform ",
+  "branche_median": {
+   "kgv": 26.0117,
+   "umsatzwachstum": 0.188,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 190.54,
+  "vortag": 170.79,
+  "rsi": 54.2,
+  "sma50": 196.6378,
+  "sma200": 237.7763,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 452.7,
+  "low52": 100.02,
+  "abstand_high52_pct": -57.9,
+  "rel_volumen": 2.14,
+  "volumen": 1855409.0,
+  "avg_volumen20": 5791025.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-03",
+ "news": [
+  {
+   "title": "Nvidia Eyes Best Day Since Huang's Return Ahead of Micron Earnings",
+   "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121726/card/nvidia-eyes-best-day-since-huang-s-return-ahead-of-micron-earnings-WXfLznyvc8PQoXyrLHEg?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-17T13:50:52+00:00"
+  },
+  {
+   "title": "Arm Holdings (ARM) Shares Moved, What Is Behind The Attention?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-holdings-arm-shares-moved-211221777.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-16T21:12:21+00:00"
+  },
+  {
+   "title": "Arm Stocks Jump 8.81% as Chip Export Readout Extends Semiconductor Rally",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-stocks-jump-8-81-190132759.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-12-16T19:01:32+00:00"
+  },
+  {
+   "title": "Why Arm Holdings Stock Jumped Today",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-arm-holdings-stock-jumped-164002784.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-16T16:40:02+00:00"
+  },
+  {
+   "title": "European Equities Traded in the US as American Depositary Receipts Decline Wednesday",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-162708940.html",
+   "publisher": "MT Newswires",
+   "time": "2026-12-16T16:27:08+00:00"
+  },
+  {
+   "title": "Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-next-growth-opportunity-could-151720141.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-16T15:17:20+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 190.54,
+  "change_pct": 11.57,
+  "rel_vol": 2.14,
+  "time": "2026-12-17T14:50:20.000109+00:00"
+ },
+ "pushed": true
+}

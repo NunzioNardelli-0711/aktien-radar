@@ -1,0 +1,136 @@
+{
+ "id": "20261214-SKYD",
+ "symbol": "SKYD",
+ "name": "Skydance Corporation",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-14T15:20:20.000130+00:00",
+ "price": 7.8,
+ "change_pct": 10.41,
+ "rel_vol": 3.54,
+ "score": 52,
+ "ampel": {
+  "farbe": "gelb",
+  "label": "beobachten",
+  "emoji": "🟡"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 76,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 48,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 28,
+   "label": "ungünstig",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "contract",
+  "label": "Großauftrag / Partnerschaft",
+  "headline": "Netflix’s World Cup Deal Is an Expensive Way to Fix Its Engagement Problem",
+  "source": "Barrons.com"
+ },
+ "begruendung": "Skydance Corporation steigt um +10.4 % bei 3.5-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Großauftrag / Partnerschaft („Netflix’s World Cup Deal Is an Expensive Way to Fix Its Engagement Problem“). Pro: Deutlich erhöhtes Volumen (3.5× normal). Contra: Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie. Gesamtbild: gemischt – beobachten statt überstürzt handeln.",
+ "chancen": [
+  "Deutlich erhöhtes Volumen (3.5× normal)",
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge"
+ ],
+ "risiken": [
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Unternehmen schreibt Verluste"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": 147.5677,
+  "umsatzwachstum": 0.048,
+  "gewinnwachstum": null,
+  "marge": -0.0099,
+  "verschuldung": 123.335,
+  "marktkap": 39294996480.0,
+  "kursziel_analysten": 8.8639,
+  "analysten": "hold",
+  "sektor": "Communication Services",
+  "branche": "Entertainment",
+  "waehrung": "USD",
+  "beschreibung": "Skydance Corporation operates as a media and entertainment company worldwide. It operates in three segments: Studios, Direct-to-Consumer, and TV Media. The company operates CBS Television Network, a domestic broadcast television network; CBS Stations, a television station; international free-to-air networks comprising Network 10, Channel 5, Telefe, and Chilevisión; and domestic premium and basic c",
+  "branche_median": {
+   "kgv": 16.6792,
+   "umsatzwachstum": 0.083,
+   "marge": 0.0919,
+   "verschuldung": 59.88,
+   "n": 34
+  }
+ },
+ "technik": {
+  "kurs": 7.8,
+  "vortag": 7.06,
+  "rsi": 62.7,
+  "sma50": 7.5456,
+  "sma200": 9.4978,
+  "ueber_sma50": true,
+  "ueber_sma200": false,
+  "high52": 14.24,
+  "low52": 6.17,
+  "abstand_high52_pct": -45.3,
+  "rel_volumen": 3.54,
+  "volumen": 7862112.0,
+  "avg_volumen20": 14817965.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-24",
+ "news": [
+  {
+   "title": "Netflix’s World Cup Deal Is an Expensive Way to Fix Its Engagement Problem",
+   "url": "https://www.barrons.com/articles/netflix-stock-price-world-cup-319ed53e?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-11T20:33:00+00:00"
+  },
+  {
+   "title": "Skydance Stock Was the S&P 500’s Best on a Brutal Day, and an Insider Is Buying",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/skydance-stock-p-500-best-190816287.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-11T19:08:16+00:00"
+  },
+  {
+   "title": "Netflix Stock Is Down 36%. Here Are 5 Reasons 2027 Could Be Better.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-down-36-5-170802759.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-11T17:08:02+00:00"
+  },
+  {
+   "title": "US Stock Market Today: S&P 500 Futures Edge Higher On AI Funding Concerns",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131117486.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-11T13:11:17+00:00"
+  },
+  {
+   "title": "SKYD Stock Heads For A Green Week: Director Adds Shares As Skydance Inks Deal With ‘Avatar’ Fame James Cameron",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/skyd-stock-heads-green-week-065215030.html",
+   "publisher": "Stocktwits",
+   "time": "2026-12-11T06:52:15+00:00"
+  },
+  {
+   "title": "How Skydance Stock Dodged Today’s Market Selloff",
+   "url": "https://www.barrons.com/articles/skydance-stock-dodged-market-selloff-abf2a0d1?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-10T22:00:00+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 7.8,
+  "change_pct": 10.41,
+  "rel_vol": 3.54,
+  "time": "2026-12-14T15:20:20.000130+00:00"
+ },
+ "pushed": true
+}

@@ -1,0 +1,132 @@
+{
+ "id": "20261201-PNE3.DE",
+ "symbol": "PNE3.DE",
+ "name": "PNE AG",
+ "market": "DE",
+ "indices": [
+  "SDAX"
+ ],
+ "time": "2026-12-01T08:45:20.000129+00:00",
+ "price": 4.36,
+ "change_pct": 12.5,
+ "rel_vol": 4.02,
+ "score": 32,
+ "ampel": {
+  "farbe": "rot",
+  "label": "Finger weg",
+  "emoji": "🔴"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 49,
+   "label": "neutral",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 30,
+   "label": "ungünstig",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 16,
+   "label": "ungünstig",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "none",
+  "label": "Kein eindeutiger Grund in den Nachrichten gefunden",
+  "headline": null,
+  "source": ""
+ },
+ "begruendung": "PNE AG steigt um +12.5 % bei 4.0-fachem Handelsvolumen. In den aktuellen Nachrichten findet sich kein klarer Auslöser. Pro: Deutlich erhöhtes Volumen (4.0× normal). Contra: Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein. Gesamtbild: die Risiken überwiegen – eher Finger weg.",
+ "chancen": [
+  "Deutlich erhöhtes Volumen (4.0× normal)"
+ ],
+ "risiken": [
+  "Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein",
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Umsatz schrumpft (-21 %)",
+  "Unternehmen schreibt Verluste",
+  "Hohe Verschuldung (Verschuldungsgrad 5.3×)"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": 29.7607,
+  "umsatzwachstum": -0.211,
+  "gewinnwachstum": null,
+  "marge": -0.129,
+  "verschuldung": 530.763,
+  "marktkap": 334373536.0,
+  "kursziel_analysten": 8.1667,
+  "analysten": "buy",
+  "sektor": "Utilities",
+  "branche": "Utilities - Renewable",
+  "waehrung": "EUR",
+  "beschreibung": "PNE AG engages in the planning, construction, and operation of wind farms and transformer stations in Germany and internationally. The company operates in three segments: Project Development, Power Generation, and Service Products. It is involved in the development and sale of onshore and offshore wind energy; photovoltaics (PV), providing hybrid solutions for wind, PV, battery, and hydrogen stora",
+  "branche_median": {
+   "kgv": 20.1508,
+   "umsatzwachstum": 0.083,
+   "marge": 0.1351,
+   "verschuldung": 162.977,
+   "n": 35
+  }
+ },
+ "technik": {
+  "kurs": 4.36,
+  "vortag": 3.88,
+  "rsi": 38.2,
+  "sma50": 5.771,
+  "sma200": 8.3143,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 11.86,
+  "low52": 3.67,
+  "abstand_high52_pct": -63.2,
+  "rel_volumen": 4.02,
+  "volumen": 68064.0,
+  "avg_volumen20": 112942.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-03-24",
+ "news": [
+  {
+   "title": "PNE AG (XTER:PNE3) (Q2 2026) Earnings Call Highlights: EBITDA Surges to EUR27. ...",
+   "url": "https://finance.yahoo.com/energy/articles/pne-ag-xter-pne3-q2-150132862.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-08-13T15:01:32+00:00"
+  },
+  {
+   "title": "Do These 3 Checks Before Buying PNE AG (ETR:PNE3) For Its Upcoming Dividend",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-checks-buying-pne-ag-062735003.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-05-16T06:27:35+00:00"
+  },
+  {
+   "title": "PNE AG (XTER:PNE3) Q1 2026 Earnings Call Highlights: Strong Project Sales and Growth Amid ...",
+   "url": "https://finance.yahoo.com/news/pne-ag-xter-pne3-q1-150143104.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-05-13T15:01:43+00:00"
+  },
+  {
+   "title": "PNE AG (XTER:PNE3) Q4 2025 Earnings Call Highlights: Record Output Amid Strategic Streamlining",
+   "url": "https://finance.yahoo.com/sectors/energy/articles/pne-ag-xter-pne3-q4-150037484.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-03-26T15:00:37+00:00"
+  },
+  {
+   "title": "European Stocks Priced Below Estimated Value For Savvy Investors",
+   "url": "https://finance.yahoo.com/news/european-stocks-priced-below-estimated-053803738.html",
+   "publisher": "Simply Wall St.",
+   "time": "2025-12-22T05:38:03+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 4.36,
+  "change_pct": 12.5,
+  "rel_vol": 4.02,
+  "time": "2026-12-01T08:45:20.000129+00:00"
+ },
+ "pushed": true
+}

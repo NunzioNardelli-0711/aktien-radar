@@ -1,0 +1,140 @@
+{
+ "id": "20261203-SNDK",
+ "symbol": "SNDK",
+ "name": "Sandisk Corporation",
+ "market": "US",
+ "indices": [
+  "S&P 500",
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-03T16:05:20.000145+00:00",
+ "price": 99.64,
+ "change_pct": 10.63,
+ "rel_vol": 2.14,
+ "score": 75,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 66,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 88,
+   "label": "chancenreich",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter",
+  "source": "Motley Fool"
+ },
+ "begruendung": "Sandisk Corporation steigt um +10.6 % bei 2.1-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Starkes Umsatzwachstum (+378 %)",
+  "Gewinn wächst stark (+6910 %)",
+  "Günstig bewertet: KGV 6 vs. Branche 26",
+  "Hohe Gewinnmarge (67 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie"
+ ],
+ "fundamental": {
+  "kgv": 6.361,
+  "kgv_erwartet": 2.8112,
+  "umsatzwachstum": 3.779,
+  "gewinnwachstum": 69.096,
+  "marge": 0.6704,
+  "verschuldung": 1.108,
+  "marktkap": 113535524864.0,
+  "kursziel_analysten": 236.0,
+  "analysten": "strong_buy",
+  "sektor": "Technology",
+  "branche": "Computer Hardware",
+  "waehrung": "USD",
+  "beschreibung": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portabl",
+  "branche_median": {
+   "kgv": 25.8173,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1636,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 99.64,
+  "vortag": 90.07,
+  "rsi": 43.1,
+  "sma50": 150.9987,
+  "sma200": 161.1113,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 294.2987,
+  "low52": 23.4625,
+  "abstand_high52_pct": -66.1,
+  "rel_volumen": 2.14,
+  "volumen": 64022219.0,
+  "avg_volumen20": 122634335.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-10",
+ "news": [
+  {
+   "title": "BC-Most Active Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153020572.html",
+   "publisher": "Associated Press",
+   "time": "2026-12-03T15:30:20+00:00"
+  },
+  {
+   "title": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-soars-9-goldman-sachs-151817558.html",
+   "publisher": "TIKR",
+   "time": "2026-12-03T15:18:17+00:00"
+  },
+  {
+   "title": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sells-only-nand-micron-150613628.html",
+   "publisher": "TIKR",
+   "time": "2026-12-03T15:06:13+00:00"
+  },
+  {
+   "title": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-03T13:00:03+00:00"
+  },
+  {
+   "title": "Micron Could Be Sitting on One of the Biggest Opportunities in the AI Revolution",
+   "url": "https://finance.yahoo.com/technology/ai/articles/micron-could-sitting-one-biggest-150428997.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-03T15:04:28+00:00"
+  },
+  {
+   "title": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter",
+   "url": "https://finance.yahoo.com/technology/ai/articles/smart-money-billionaire-investor-ray-144201878.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-03T14:42:01+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 99.64,
+  "change_pct": 10.63,
+  "rel_vol": 2.14,
+  "time": "2026-12-03T16:05:20.000145+00:00"
+ },
+ "pushed": true
+}

@@ -1,0 +1,37 @@
+{
+ "errors": [],
+ "version": "1.1.0",
+ "universe_size": 658,
+ "universe_updated": "2027-01-02T14:15:47.691786+00:00",
+ "universe_report": {
+  "S&P 500": 503,
+  "Nasdaq 100": 100,
+  "DAX": 40,
+  "MDAX": 50,
+  "SDAX": 57
+ },
+ "fundamentals_updated": "2027-01-02T14:22:40.335166+00:00",
+ "last_digest": "2027-01-01",
+ "baseline_built": "2027-01-01T06:01:11.649545+00:00",
+ "baseline_count": 654,
+ "baseline_failed": 4,
+ "watchlist_updated": "2027-01-01T06:01:11.649545+00:00",
+ "watchlist_count": 25,
+ "app_url": "https://nunzionardelli-0711.github.io/aktien-radar/",
+ "ok": true,
+ "last_run": "2027-01-01T20:55:20.000137+00:00",
+ "markets_open": [
+  "US"
+ ],
+ "last_scan_result": "Kein Handel heute (Feiertag?) oder noch keine Kurse",
+ "last_scan": "2027-01-01T20:55:20.000137+00:00",
+ "scanned": 516,
+ "quotes": 0,
+ "hits": 0,
+ "new_alerts": 0,
+ "scan_seconds": 18.3,
+ "selfcheck": {
+  "time": "2027-01-01T23:29:28.635162+00:00",
+  "problems": []
+ }
+}

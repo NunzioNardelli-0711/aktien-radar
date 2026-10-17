@@ -1,0 +1,139 @@
+{
+ "id": "20261216-ARM",
+ "symbol": "ARM",
+ "name": "Arm Holdings plc",
+ "market": "US",
+ "indices": [
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-16T15:20:20.000151+00:00",
+ "price": 168.42,
+ "change_pct": 10.88,
+ "rel_vol": 2.07,
+ "score": 61,
+ "ampel": {
+  "farbe": "gelb",
+  "label": "beobachten",
+  "emoji": "🟡"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 50,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 62,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Arm Soars 6% as Oracle Beats and Says Its AI Build-Out Is “Fully Funded”",
+  "source": "TIKR"
+ },
+ "begruendung": "Arm Holdings plc steigt um +10.9 % bei 2.1-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Arm Soars 6% as Oracle Beats and Says Its AI Build-Out Is “Fully Funded”“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie. Gesamtbild: gemischt – beobachten statt überstürzt handeln.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Starkes Umsatzwachstum (+27 %)",
+  "Hohe Gewinnmarge (17 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Gewinn rückläufig (-46 %)",
+  "Sehr hoch bewertet: KGV 194 vs. Branche 26"
+ ],
+ "fundamental": {
+  "kgv": 193.8966,
+  "kgv_erwartet": 54.5165,
+  "umsatzwachstum": 0.271,
+  "gewinnwachstum": -0.455,
+  "marge": 0.1713,
+  "verschuldung": 5.502,
+  "marktkap": 180498300928.0,
+  "kursziel_analysten": 267.73,
+  "analysten": "buy",
+  "sektor": "Technology",
+  "branche": "Semiconductors",
+  "waehrung": "USD",
+  "beschreibung": "Arm Holdings plc researches, develops, licenses, and markets central processing unit (CPU) intellectual property (IP), graphics processing unit IP, systems IP, compute subsystems (CSS), and associated software, tools and related services. The company provides a product portfolio, including CPU IP, GPU and neural processing unit (NPU) accelerators, system IP such as interconnects, compute platform ",
+  "branche_median": {
+   "kgv": 26.0117,
+   "umsatzwachstum": 0.188,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 168.42,
+  "vortag": 151.9,
+  "rsi": 47.5,
+  "sma50": 202.2024,
+  "sma200": 237.3706,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 452.7,
+  "low52": 100.02,
+  "abstand_high52_pct": -62.8,
+  "rel_volumen": 2.07,
+  "volumen": 1787614.0,
+  "avg_volumen20": 5762670.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-03",
+ "news": [
+  {
+   "title": "Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arm-sinks-18-month-ai-123639175.html",
+   "publisher": "TIKR",
+   "time": "2026-12-16T12:36:39+00:00"
+  },
+  {
+   "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-15T21:31:31+00:00"
+  },
+  {
+   "title": "Why Arm Holdings Stock Was Moving Higher Today",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-arm-holdings-stock-moving-175042831.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-15T17:50:42+00:00"
+  },
+  {
+   "title": "Arm Soars 6% as Oracle Beats and Says Its AI Build-Out Is “Fully Funded”",
+   "url": "https://finance.yahoo.com/technology/ai/articles/arm-soars-6-oracle-beats-165106223.html",
+   "publisher": "TIKR",
+   "time": "2026-12-15T16:51:06+00:00"
+  },
+  {
+   "title": "Happy Holidays! Fuel prices are diving — for now",
+   "url": "https://finance.yahoo.com/energy/articles/happy-holidays-fuel-prices-diving-163300513.html",
+   "publisher": "TheStreet",
+   "time": "2026-12-13T16:33:00+00:00"
+  },
+  {
+   "title": "“SoftBank Is Their Own Lehman,” per the RiskReversal Pod. Arm Holders Own the Fallout",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-own-lehman-per-riskreversal-041844318.html",
+   "publisher": "TIKR",
+   "time": "2026-12-12T04:18:44+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 168.42,
+  "change_pct": 10.88,
+  "rel_vol": 2.07,
+  "time": "2026-12-16T15:20:20.000151+00:00"
+ },
+ "pushed": true
+}

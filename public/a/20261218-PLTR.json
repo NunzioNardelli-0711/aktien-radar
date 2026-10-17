@@ -1,0 +1,140 @@
+{
+ "id": "20261218-PLTR",
+ "symbol": "PLTR",
+ "name": "Palantir Technologies Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500",
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-18T15:00:20.000131+00:00",
+ "price": 204.87,
+ "change_pct": 11.98,
+ "rel_vol": 2.25,
+ "score": 77,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 94,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 62,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
+  "source": "Investor's Business Daily"
+ },
+ "begruendung": "Palantir Technologies Inc. steigt um +12.0 % bei 2.2-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Sehr hoch bewertet: KGV 137 vs. Branche 26. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+96 %)",
+  "Gewinn wächst stark (+144 %)",
+  "Hohe Gewinnmarge (50 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Sehr hoch bewertet: KGV 137 vs. Branche 26"
+ ],
+ "fundamental": {
+  "kgv": 137.208,
+  "kgv_erwartet": 80.3332,
+  "umsatzwachstum": 0.959,
+  "gewinnwachstum": 1.444,
+  "marge": 0.5034,
+  "verschuldung": 1.986,
+  "marktkap": 492597706752.0,
+  "kursziel_analysten": 222.5764,
+  "analysten": "buy",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "USD",
+  "beschreibung": "Palantir Technologies Inc. builds and deploys software platforms for the intelligence community to assist in counterterrorism investigations and operations in the United States, the United Kingdom, and internationally. It provides Palantir Gotham integrates with other platforms for defense offerings which enables users to see, understand, and act in the modern battlespace; operations centers to th",
+  "branche_median": {
+   "kgv": 26.0117,
+   "umsatzwachstum": 0.188,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 204.87,
+  "vortag": 182.96,
+  "rsi": 67.6,
+  "sma50": 180.434,
+  "sma200": 157.3901,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 212.94,
+  "low52": 106.37,
+  "abstand_high52_pct": -3.8,
+  "rel_volumen": 2.25,
+  "volumen": 6740360.0,
+  "avg_volumen20": 19999535.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-01",
+ "news": [
+  {
+   "title": "Is Palantir's Slowing Contract Growth a Warning Sign or a Misleading Metric?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/palantirs-slowing-contract-growth-warning-142000524.html",
+   "publisher": "MarketBeat",
+   "time": "2026-12-18T14:20:00+00:00"
+  },
+  {
+   "title": "Cathie Wood sends wake-up call to Nvidia stock investors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sends-wake-call-134925253.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-12-18T13:49:25+00:00"
+  },
+  {
+   "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-18T13:04:25+00:00"
+  },
+  {
+   "title": "This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ai-stock-billionaire-money-managers-122402115.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-18T12:24:02+00:00"
+  },
+  {
+   "title": "Is Fastly (FSLY) Priced For Too Much Future Cash Flow?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fastly-fsly-priced-too-much-110843792.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-18T11:08:43+00:00"
+  },
+  {
+   "title": "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sell-palantir-stock-michael-burrys-071201646.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-18T07:12:01+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 204.87,
+  "change_pct": 11.98,
+  "rel_vol": 2.25,
+  "time": "2026-12-18T15:00:20.000131+00:00"
+ },
+ "pushed": true
+}

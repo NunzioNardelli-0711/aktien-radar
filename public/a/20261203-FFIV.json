@@ -1,0 +1,139 @@
+{
+ "id": "20261203-FFIV",
+ "symbol": "FFIV",
+ "name": "F5, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-03T17:25:20.000155+00:00",
+ "price": 397.75,
+ "change_pct": 19.91,
+ "rel_vol": 4.13,
+ "score": 73,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 76,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 70,
+   "label": "chancenreich",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Why Is Toast (TOST) Down 0.8% Since Last Earnings Report?",
+  "source": "Zacks"
+ },
+ "begruendung": "F5, Inc. steigt um +19.9 % bei 4.1-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Why Is Toast (TOST) Down 0.8% Since Last Earnings Report?“). Pro: Deutlich erhöhtes Volumen (4.1× normal). Contra: Gewinn rückläufig (-1 %). Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Deutlich erhöhtes Volumen (4.1× normal)",
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Hohe Gewinnmarge (21 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Gewinn rückläufig (-1 %)",
+  "Teurer als die Branche: KGV 32 vs. 26"
+ ],
+ "fundamental": {
+  "kgv": 31.8155,
+  "kgv_erwartet": 19.9396,
+  "umsatzwachstum": 0.133,
+  "gewinnwachstum": -0.01,
+  "marge": 0.2114,
+  "verschuldung": 6.132,
+  "marktkap": 22679351296.0,
+  "kursziel_analysten": 436.3333,
+  "analysten": "hold",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "USD",
+  "beschreibung": "F5, Inc. provides multi-cloud application security and delivery solutions in the United States, Europe, the Middle East, Africa, and the Asia Pacific region. The company's distributed cloud services enable its customers to deploy, secure, and operate applications in architecture, from on-premises to the public cloud. It also offers unified, security, networking, and application management solution",
+  "branche_median": {
+   "kgv": 25.8173,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1636,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 397.75,
+  "vortag": 331.72,
+  "rsi": 66.9,
+  "sma50": 389.5716,
+  "sma200": 368.3184,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 483.3,
+  "low52": 236.33,
+  "abstand_high52_pct": -17.7,
+  "rel_volumen": 4.13,
+  "volumen": 1516423.0,
+  "avg_volumen20": 816385.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-01-26",
+ "news": [
+  {
+   "title": "Why Is Toast (TOST) Down 0.8% Since Last Earnings Report?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-toast-tost-down-0-153021634.html",
+   "publisher": "Zacks",
+   "time": "2026-12-03T15:30:21+00:00"
+  },
+  {
+   "title": "CRWD Stock Rises 32% in 6 Months: Should You Buy, Sell or Hold?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crwd-stock-rises-32-6-132700740.html",
+   "publisher": "Zacks",
+   "time": "2026-12-03T13:27:00+00:00"
+  },
+  {
+   "title": "Quantum Computing Risk Is Putting Cloudflare Stock And Cybersecurity Shares On The Radar",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/quantum-computing-risk-putting-cloudflare-121539069.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-03T12:15:39+00:00"
+  },
+  {
+   "title": "Palo Alto Networks Surges 20% in 3 Months: Hold or Fold the Stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-surges-20-140100201.html",
+   "publisher": "Zacks",
+   "time": "2026-12-02T14:01:00+00:00"
+  },
+  {
+   "title": "Cloudflare Surges 21% in 3 Months: Should You Hold or Fold the Stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-surges-21-3-months-124500456.html",
+   "publisher": "Zacks",
+   "time": "2026-12-01T12:45:00+00:00"
+  },
+  {
+   "title": "F5 (FFIV) Down 13.3% Since Last Earnings Report: Can It Rebound?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-down-13-3-153011355.html",
+   "publisher": "Zacks",
+   "time": "2026-11-26T15:30:11+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 397.75,
+  "change_pct": 19.91,
+  "rel_vol": 4.13,
+  "time": "2026-12-03T17:25:20.000155+00:00"
+ },
+ "pushed": true
+}

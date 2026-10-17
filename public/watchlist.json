@@ -1,0 +1,308 @@
+{
+ "updated": "2027-01-01T06:01:11.649545+00:00",
+ "items": [
+  {
+   "symbol": "YSN.DE",
+   "name": "Secunet Security Networks",
+   "market": "DE",
+   "price": 311.0,
+   "last_change_pct": 2.13,
+   "rsi14": 74.0,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+55 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "ADN1.DE",
+   "name": "Adesso SE",
+   "market": "DE",
+   "price": 100.2,
+   "last_change_pct": 1.73,
+   "rsi14": 77.9,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+18 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "SAP.DE",
+   "name": "SAP",
+   "market": "DE",
+   "price": 195.5,
+   "last_change_pct": 1.21,
+   "rsi14": 56.3,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "NWSA",
+   "name": "News Corp (Class A)",
+   "market": "US",
+   "price": 26.12,
+   "last_change_pct": -0.99,
+   "rsi14": 44.7,
+   "signals": [
+    "Ungewöhnliches Volumen (3.0×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "FOX",
+   "name": "Fox Corporation (Class B)",
+   "market": "US",
+   "price": 65.56,
+   "last_change_pct": -1.07,
+   "rsi14": 63.1,
+   "signals": [
+    "Ungewöhnliches Volumen (2.6×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "NWS",
+   "name": "News Corp (Class B)",
+   "market": "US",
+   "price": 29.61,
+   "last_change_pct": -1.33,
+   "rsi14": 47.9,
+   "signals": [
+    "Ungewöhnliches Volumen (3.1×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "OMC",
+   "name": "Omnicom Group",
+   "market": "US",
+   "price": 89.82,
+   "last_change_pct": -1.92,
+   "rsi14": 51.6,
+   "signals": [
+    "Ungewöhnliches Volumen (2.8×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "STM.DE",
+   "name": "Stabilus",
+   "market": "DE",
+   "price": 15.24,
+   "last_change_pct": 2.14,
+   "rsi14": 61.9,
+   "signals": [
+    "Starkes relatives Momentum (+18 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "SPCX",
+   "name": "SpaceX",
+   "market": "US",
+   "price": 152.34,
+   "last_change_pct": 0.89,
+   "rsi14": 57.6,
+   "signals": [
+    "Starkes relatives Momentum (+11 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "CPRT",
+   "name": "Copart",
+   "market": "US",
+   "price": 33.93,
+   "last_change_pct": 0.8,
+   "rsi14": 62.6,
+   "signals": [
+    "Starkes relatives Momentum (+16 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "EVT.DE",
+   "name": "Evotec",
+   "market": "DE",
+   "price": 3.138,
+   "last_change_pct": 0.38,
+   "rsi14": 66.4,
+   "signals": [
+    "Starkes relatives Momentum (+17 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "SFQ.DE",
+   "name": "SAF-Holland SE",
+   "market": "DE",
+   "price": 26.5,
+   "last_change_pct": 0.19,
+   "rsi14": 76.4,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "FFIV",
+   "name": "F5, Inc.",
+   "market": "US",
+   "price": 466.28,
+   "last_change_pct": 0.1,
+   "rsi14": 73.4,
+   "signals": [
+    "Starkes relatives Momentum (+42 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "HAG.DE",
+   "name": "Hensoldt",
+   "market": "DE",
+   "price": 98.78,
+   "last_change_pct": 0.06,
+   "rsi14": 70.2,
+   "signals": [
+    "Starkes relatives Momentum (+13 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "FLEX",
+   "name": "Flex Ltd.",
+   "market": "US",
+   "price": 85.97,
+   "last_change_pct": -0.02,
+   "rsi14": 57.2,
+   "signals": [
+    "Starkes relatives Momentum (+11 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "GXI.DE",
+   "name": "Gerresheimer",
+   "market": "DE",
+   "price": 38.54,
+   "last_change_pct": -0.1,
+   "rsi14": 66.7,
+   "signals": [
+    "Starkes relatives Momentum (+22 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "UHS",
+   "name": "Universal Health Services",
+   "market": "US",
+   "price": 194.96,
+   "last_change_pct": -0.14,
+   "rsi14": 60.7,
+   "signals": [
+    "Starkes relatives Momentum (+13 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "ENR.DE",
+   "name": "Siemens Energy",
+   "market": "DE",
+   "price": 139.96,
+   "last_change_pct": -0.27,
+   "rsi14": 63.6,
+   "signals": [
+    "Starkes relatives Momentum (+11 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "market": "US",
+   "price": 703.13,
+   "last_change_pct": -0.29,
+   "rsi14": 56.3,
+   "signals": [
+    "Starkes relatives Momentum (+11 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "GM",
+   "name": "General Motors",
+   "market": "US",
+   "price": 90.31,
+   "last_change_pct": -0.35,
+   "rsi14": 59.7,
+   "signals": [
+    "Starkes relatives Momentum (+12 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "market": "US",
+   "price": 493.24,
+   "last_change_pct": -0.38,
+   "rsi14": 68.0,
+   "signals": [
+    "Starkes relatives Momentum (+19 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "CASY",
+   "name": "Casey's",
+   "market": "US",
+   "price": 766.6,
+   "last_change_pct": -0.54,
+   "rsi14": 58.0,
+   "signals": [
+    "Starkes relatives Momentum (+11 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "FTNT",
+   "name": "Fortinet",
+   "market": "US",
+   "price": 213.67,
+   "last_change_pct": -0.54,
+   "rsi14": 76.3,
+   "signals": [
+    "Starkes relatives Momentum (+46 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "BIIB",
+   "name": "Biogen",
+   "market": "US",
+   "price": 302.69,
+   "last_change_pct": -0.56,
+   "rsi14": 63.3,
+   "signals": [
+    "Starkes relatives Momentum (+18 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "DEZ.DE",
+   "name": "Deutz AG",
+   "market": "DE",
+   "price": 9.755,
+   "last_change_pct": -0.61,
+   "rsi14": 66.9,
+   "signals": [
+    "Starkes relatives Momentum (+12 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  }
+ ],
+ "hinweis": "Frühwarn-Signale sind Hinweise auf erhöhte Bewegungswahrscheinlichkeit, keine Prognose und keine Kaufempfehlung."
+}

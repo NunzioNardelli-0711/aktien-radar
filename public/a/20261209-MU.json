@@ -1,0 +1,139 @@
+{
+ "id": "20261209-MU",
+ "symbol": "MU",
+ "name": "Micron Technology, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500",
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-09T15:50:20.000157+00:00",
+ "price": 734.73,
+ "change_pct": 10.46,
+ "rel_vol": 2.54,
+ "score": 82,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 86,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 88,
+   "label": "chancenreich",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+  "source": "Yahoo Finance Video"
+ },
+ "begruendung": "Micron Technology, Inc. steigt um +10.5 % bei 2.5-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+379 %)",
+  "Gewinn wächst stark (+1060 %)",
+  "Günstig bewertet: KGV 10 vs. Branche 28",
+  "Hohe Gewinnmarge (64 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [],
+ "fundamental": {
+  "kgv": 10.0703,
+  "kgv_erwartet": 3.5892,
+  "umsatzwachstum": 3.793,
+  "gewinnwachstum": 10.595,
+  "marge": 0.638,
+  "verschuldung": 3.743,
+  "marktkap": 833293713408.0,
+  "kursziel_analysten": 1450.5778,
+  "analysten": "strong_buy",
+  "sektor": "Technology",
+  "branche": "Semiconductors",
+  "waehrung": "USD",
+  "beschreibung": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments. The company provides dynamic ",
+  "branche_median": {
+   "kgv": 27.9578,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 734.73,
+  "vortag": 665.15,
+  "rsi": 49.6,
+  "sma50": 839.4324,
+  "sma200": 787.963,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 1255.0,
+  "low52": 221.69,
+  "abstand_high52_pct": -41.5,
+  "rel_volumen": 2.54,
+  "volumen": 18639844.0,
+  "avg_volumen20": 35589200.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2026-12-17",
+ "news": [
+  {
+   "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+   "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html",
+   "publisher": "Yahoo Finance Video",
+   "time": "2026-12-09T15:40:05+00:00"
+  },
+  {
+   "title": "A Retired Couple Can Take Up to $111,400 of Micron Gains in 2026 and Owe $0 Federal Tax",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/retired-couple-111-400-micron-154434514.html",
+   "publisher": "TIKR",
+   "time": "2026-12-09T15:44:34+00:00"
+  },
+  {
+   "title": "Why Micron Stock Suddenly Popped Today",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-micron-stock-suddenly-popped-154015181.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-09T15:40:15+00:00"
+  },
+  {
+   "title": "Micron Soars 9% as RBC Sees DRAM Upcycle Running “Another 4-5 Quarters”",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-soars-9-rbc-sees-153144310.html",
+   "publisher": "TIKR",
+   "time": "2026-12-09T15:31:44+00:00"
+  },
+  {
+   "title": "Synopsys Stock Is Still 31% Below Its Record After a Blowout Quarter. Is It a Buy?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-stock-still-31-below-150841794.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-09T15:08:41+00:00"
+  },
+  {
+   "title": "Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron",
+   "url": "https://finance.yahoo.com/video/investors-brace-for-market-whipsaw-and-breaking-down-comparisons-of-nvidia-and-enron-150828100.html",
+   "publisher": "Yahoo Finance Video",
+   "time": "2026-12-09T15:08:28+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 734.73,
+  "change_pct": 10.46,
+  "rel_vol": 2.54,
+  "time": "2026-12-09T15:50:20.000157+00:00"
+ },
+ "pushed": true
+}
