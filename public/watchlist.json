@@ -1,0 +1,309 @@
+{
+ "updated": "2026-12-11T21:58:46.566738+00:00",
+ "items": [
+  {
+   "symbol": "LHA.DE",
+   "name": "Lufthansa",
+   "market": "DE",
+   "price": 9.298,
+   "last_change_pct": 4.47,
+   "rsi14": 72.6,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase",
+    "Starkes relatives Momentum (+10 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "GYC.DE",
+   "name": "Grand City Properties S.A.",
+   "market": "DE",
+   "price": 8.98,
+   "last_change_pct": 0.11,
+   "rsi14": 68.8,
+   "signals": [
+    "Ungewöhnliches Volumen (2.0×) ohne große Kursbewegung",
+    "Starkes relatives Momentum (+23 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "SFQ.DE",
+   "name": "SAF-Holland SE",
+   "market": "DE",
+   "price": 25.1,
+   "last_change_pct": 1.01,
+   "rsi14": 71.0,
+   "signals": [
+    "Schlusskurs auf neuem 52-Wochen-Hoch",
+    "Starkes relatives Momentum (+14 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 4
+  },
+  {
+   "symbol": "FER",
+   "name": "Ferrovial",
+   "market": "US",
+   "price": 60.77,
+   "last_change_pct": 2.95,
+   "rsi14": 54.3,
+   "signals": [
+    "Ungewöhnliches Volumen (10.2×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "FDXF",
+   "name": "FedEx Freight",
+   "market": "US",
+   "price": 121.21,
+   "last_change_pct": 2.81,
+   "rsi14": 46.6,
+   "signals": [
+    "Ungewöhnliches Volumen (2.0×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "RCL",
+   "name": "Royal Caribbean Group",
+   "market": "US",
+   "price": 330.94,
+   "last_change_pct": 1.37,
+   "rsi14": 56.6,
+   "signals": [
+    "Ungewöhnliches Volumen (5.3×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "PNE3.DE",
+   "name": "PNE AG",
+   "market": "DE",
+   "price": 4.56,
+   "last_change_pct": 0.44,
+   "rsi14": 45.7,
+   "signals": [
+    "Ungewöhnliches Volumen (4.7×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "NXPI",
+   "name": "NXP Semiconductors",
+   "market": "US",
+   "price": 252.0,
+   "last_change_pct": 0.29,
+   "rsi14": 48.3,
+   "signals": [
+    "Ungewöhnliches Volumen (2.5×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "BC8.DE",
+   "name": "Bechtle",
+   "market": "DE",
+   "price": 32.2,
+   "last_change_pct": 0.19,
+   "rsi14": 40.7,
+   "signals": [
+    "Ungewöhnliches Volumen (3.3×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "AZO",
+   "name": "AutoZone",
+   "market": "US",
+   "price": 3165.5901,
+   "last_change_pct": 0.11,
+   "rsi14": 47.9,
+   "signals": [
+    "Ungewöhnliches Volumen (2.6×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "GL",
+   "name": "Globe Life",
+   "market": "US",
+   "price": 147.35,
+   "last_change_pct": -0.32,
+   "rsi14": 31.7,
+   "signals": [
+    "Ungewöhnliches Volumen (2.1×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "SBS.DE",
+   "name": "Stratec SE",
+   "market": "DE",
+   "price": 28.95,
+   "last_change_pct": -0.52,
+   "rsi14": 56.7,
+   "signals": [
+    "Ungewöhnliches Volumen (12.5×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "HONA",
+   "name": "Honeywell Aerospace",
+   "market": "US",
+   "price": 162.01,
+   "last_change_pct": -0.98,
+   "rsi14": 48.9,
+   "signals": [
+    "Ungewöhnliches Volumen (5.0×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "SYY",
+   "name": "Sysco",
+   "market": "US",
+   "price": 78.15,
+   "last_change_pct": -1.26,
+   "rsi14": 42.6,
+   "signals": [
+    "Ungewöhnliches Volumen (2.0×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "CWC.DE",
+   "name": "Cewe Stiftung & Co. KGaA",
+   "market": "DE",
+   "price": 107.8,
+   "last_change_pct": -1.28,
+   "rsi14": 41.7,
+   "signals": [
+    "Ungewöhnliches Volumen (9.5×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "CARR",
+   "name": "Carrier Global",
+   "market": "US",
+   "price": 50.17,
+   "last_change_pct": -2.01,
+   "rsi14": 37.8,
+   "signals": [
+    "Ungewöhnliches Volumen (3.0×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "MPC",
+   "name": "Marathon Petroleum",
+   "market": "US",
+   "price": 347.71,
+   "last_change_pct": -2.94,
+   "rsi14": 34.0,
+   "signals": [
+    "Ungewöhnliches Volumen (4.9×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "SHOP",
+   "name": "Shopify",
+   "market": "US",
+   "price": 161.28,
+   "last_change_pct": 10.31,
+   "rsi14": 61.0,
+   "signals": [
+    "Starkes relatives Momentum (+17 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "COHR",
+   "name": "Coherent Corp.",
+   "market": "US",
+   "price": 255.83,
+   "last_change_pct": 6.96,
+   "rsi14": 56.1,
+   "signals": [
+    "Starkes relatives Momentum (+17 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "market": "US",
+   "price": 687.34,
+   "last_change_pct": 5.85,
+   "rsi14": 62.5,
+   "signals": [
+    "Starkes relatives Momentum (+17 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "HWM",
+   "name": "Howmet Aerospace",
+   "market": "US",
+   "price": 234.27,
+   "last_change_pct": 5.52,
+   "rsi14": 58.7,
+   "signals": [
+    "Starkes relatives Momentum (+12 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "CVNA",
+   "name": "Carvana",
+   "market": "US",
+   "price": 77.97,
+   "last_change_pct": 4.98,
+   "rsi14": 61.7,
+   "signals": [
+    "Starkes relatives Momentum (+17 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "PDD",
+   "name": "Pinduoduo",
+   "market": "US",
+   "price": 91.52,
+   "last_change_pct": 4.64,
+   "rsi14": 64.6,
+   "signals": [
+    "Starkes relatives Momentum (+25 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "SPCX",
+   "name": "SpaceX",
+   "market": "US",
+   "price": 144.76,
+   "last_change_pct": 3.98,
+   "rsi14": 56.3,
+   "signals": [
+    "Starkes relatives Momentum (+10 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "GE",
+   "name": "GE Aerospace",
+   "market": "US",
+   "price": 346.19,
+   "last_change_pct": 3.34,
+   "rsi14": 60.3,
+   "signals": [
+    "Starkes relatives Momentum (+12 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  }
+ ],
+ "hinweis": "Frühwarn-Signale sind Hinweise auf erhöhte Bewegungswahrscheinlichkeit, keine Prognose und keine Kaufempfehlung."
+}

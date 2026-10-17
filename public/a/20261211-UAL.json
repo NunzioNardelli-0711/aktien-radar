@@ -1,0 +1,134 @@
+{
+ "id": "20261211-UAL",
+ "symbol": "UAL",
+ "name": "United Airlines Holdings, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-11T15:30:20.000143+00:00",
+ "price": 112.82,
+ "change_pct": 10.45,
+ "rel_vol": 2.6,
+ "score": 73,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 76,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "One Router, 9,000 Cancellations: FAA Meltdown Could Hammer Airline Profits by $345M",
+  "source": "Benzinga"
+ },
+ "begruendung": "United Airlines Holdings, Inc. steigt um +10.4 % bei 2.6-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („One Router, 9,000 Cancellations: FAA Meltdown Could Hammer Airline Profits by $345M“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Starkes Umsatzwachstum (+17 %)",
+  "Günstig bewertet: KGV 10 vs. Branche 26"
+ ],
+ "risiken": [],
+ "fundamental": {
+  "kgv": 10.3379,
+  "kgv_erwartet": 9.1809,
+  "umsatzwachstum": 0.174,
+  "gewinnwachstum": 0.083,
+  "marge": 0.0546,
+  "verschuldung": 193.162,
+  "marktkap": 36677324800.0,
+  "kursziel_analysten": 151.5217,
+  "analysten": "strong_buy",
+  "sektor": "Industrials",
+  "branche": "Airlines",
+  "waehrung": "USD",
+  "beschreibung": "United Airlines Holdings, Inc., through its subsidiaries, provides air transportation services in the United States, Canada, Atlantic, the Pacific, and Latin America. It transports people and cargo through its mainline and regional fleets. The company also offers ground handling, flight academy, frequent flyer award non-travel redemptions, and maintenance services for third parties. In addition, i",
+  "branche_median": {
+   "kgv": 25.545,
+   "umsatzwachstum": 0.1045,
+   "marge": 0.0865,
+   "verschuldung": 63.377,
+   "n": 116
+  }
+ },
+ "technik": {
+  "kurs": 112.82,
+  "vortag": 102.15,
+  "rsi": 56.6,
+  "sma50": 106.653,
+  "sma200": 107.8163,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 138.77,
+  "low52": 84.64,
+  "abstand_high52_pct": -18.7,
+  "rel_volumen": 2.6,
+  "volumen": 1759555.0,
+  "avg_volumen20": 4376565.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-01-26",
+ "news": [
+  {
+   "title": "US Airline Shares Rise as Brent and WTI Crude Prices Fall More Than 5% Amid Middle East Developments",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-airline-shares-rise-brent-132636482.html",
+   "publisher": "InvestorsHub",
+   "time": "2026-12-11T13:26:36+00:00"
+  },
+  {
+   "title": "Airline stocks rise as oil prices slide on easing Middle East tensions",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/airline-stocks-rise-oil-prices-125524544.html",
+   "publisher": "Investing.com",
+   "time": "2026-12-11T12:55:24+00:00"
+  },
+  {
+   "title": "United Airlines (UAL) Declines More Than Market: Some Information for Investors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-declines-more-220003208.html",
+   "publisher": "Zacks",
+   "time": "2026-12-10T22:00:03+00:00"
+  },
+  {
+   "title": "Why Did United Airlines Stock Jump?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-united-airlines-stock-154333875.html",
+   "publisher": "Trefis",
+   "time": "2026-12-10T15:43:33+00:00"
+  },
+  {
+   "title": "One Router, 9,000 Cancellations: FAA Meltdown Could Hammer Airline Profits by $345M",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/one-router-9-000-cancellations-130005932.html",
+   "publisher": "Benzinga",
+   "time": "2026-12-10T13:00:05+00:00"
+  },
+  {
+   "title": "How Low Can American Airlines Stock Go?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/low-american-airlines-stock-121556929.html",
+   "publisher": "Trefis",
+   "time": "2026-12-10T12:15:56+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 112.82,
+  "change_pct": 10.45,
+  "rel_vol": 2.6,
+  "time": "2026-12-11T15:30:20.000143+00:00"
+ },
+ "pushed": true
+}

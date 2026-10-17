@@ -1,0 +1,143 @@
+{
+ "updated": "2026-12-11T20:55:20.000133+00:00",
+ "markets": [
+  "US"
+ ],
+ "items": [
+  {
+   "symbol": "UAL",
+   "name": "United Airlines Holdings",
+   "market": "US",
+   "price": 113.2,
+   "change_pct": 10.82,
+   "rel_vol": 1.46,
+   "alarm": false
+  },
+  {
+   "symbol": "SHOP",
+   "name": "Shopify",
+   "market": "US",
+   "price": 161.06,
+   "change_pct": 10.16,
+   "rel_vol": 2.55,
+   "alarm": true
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "market": "US",
+   "price": 351.47,
+   "change_pct": 8.93,
+   "rel_vol": 1.32,
+   "alarm": false
+  },
+  {
+   "symbol": "LUV",
+   "name": "Southwest Airlines",
+   "market": "US",
+   "price": 43.93,
+   "change_pct": 7.3,
+   "rel_vol": 1.2,
+   "alarm": false
+  },
+  {
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "market": "US",
+   "price": 760.18,
+   "change_pct": 7.1,
+   "rel_vol": 1.05,
+   "alarm": false
+  },
+  {
+   "symbol": "TER",
+   "name": "Teradyne",
+   "market": "US",
+   "price": 226.25,
+   "change_pct": 7.0,
+   "rel_vol": 0.63,
+   "alarm": false
+  },
+  {
+   "symbol": "FLEX",
+   "name": "Flex Ltd.",
+   "market": "US",
+   "price": 71.28,
+   "change_pct": 6.98,
+   "rel_vol": 0.93,
+   "alarm": false
+  },
+  {
+   "symbol": "COHR",
+   "name": "Coherent Corp.",
+   "market": "US",
+   "price": 255.5,
+   "change_pct": 6.82,
+   "rel_vol": 0.75,
+   "alarm": false
+  },
+  {
+   "symbol": "DAL",
+   "name": "Delta Air Lines",
+   "market": "US",
+   "price": 85.53,
+   "change_pct": 6.7,
+   "rel_vol": 1.53,
+   "alarm": false
+  },
+  {
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "market": "US",
+   "price": 687.16,
+   "change_pct": 5.82,
+   "rel_vol": 1.1,
+   "alarm": false
+  },
+  {
+   "symbol": "ASML",
+   "name": "ASML Holding",
+   "market": "US",
+   "price": 1315.92,
+   "change_pct": 5.53,
+   "rel_vol": 0.78,
+   "alarm": false
+  },
+  {
+   "symbol": "MPWR",
+   "name": "Monolithic Power Systems",
+   "market": "US",
+   "price": 1360.61,
+   "change_pct": 5.52,
+   "rel_vol": 0.5,
+   "alarm": false
+  },
+  {
+   "symbol": "HWM",
+   "name": "Howmet Aerospace",
+   "market": "US",
+   "price": 233.69,
+   "change_pct": 5.26,
+   "rel_vol": 0.7,
+   "alarm": false
+  },
+  {
+   "symbol": "CVNA",
+   "name": "Carvana",
+   "market": "US",
+   "price": 78.0,
+   "change_pct": 5.02,
+   "rel_vol": 0.84,
+   "alarm": false
+  },
+  {
+   "symbol": "AMAT",
+   "name": "Applied Materials",
+   "market": "US",
+   "price": 310.9,
+   "change_pct": 4.72,
+   "rel_vol": 0.53,
+   "alarm": false
+  }
+ ]
+}

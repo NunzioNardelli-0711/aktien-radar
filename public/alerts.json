@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "id": "20261211-SHOP",
+   "symbol": "SHOP",
+   "name": "Shopify Inc.",
+   "market": "US",
+   "time": "2026-12-11T20:55:20.000133+00:00",
+   "price": 161.06,
+   "change_pct": 10.16,
+   "rel_vol": 2.55,
+   "score": 73,
+   "ampel": {
+    "farbe": "gruen",
+    "label": "interessant",
+    "emoji": "🟢"
+   },
+   "grund": "Analysten-Hochstufung",
+   "horizonte": {
+    "kurzfristig": 67,
+    "mittelfristig": 88,
+    "langfristig": 62
+   },
+   "live": {
+    "price": 161.06,
+    "change_pct": 10.16,
+    "rel_vol": 2.55,
+    "time": "2026-12-11T20:55:20.000133+00:00"
+   }
+  },
+  {
+   "id": "20261211-UAL",
+   "symbol": "UAL",
+   "name": "United Airlines Holdings, Inc.",
+   "market": "US",
+   "time": "2026-12-11T15:30:20.000143+00:00",
+   "price": 112.82,
+   "change_pct": 10.45,
+   "rel_vol": 2.6,
+   "score": 73,
+   "ampel": {
+    "farbe": "gruen",
+    "label": "interessant",
+    "emoji": "🟢"
+   },
+   "grund": "Quartalszahlen / Prognose",
+   "horizonte": {
+    "kurzfristig": 72,
+    "mittelfristig": 76,
+    "langfristig": 72
+   },
+   "live": {
+    "price": 113.2,
+    "change_pct": 10.82,
+    "rel_vol": 1.46,
+    "time": "2026-12-11T20:55:20.000133+00:00"
+   }
+  }
+ ],
+ "updated": "2026-12-11T20:55:20.000133+00:00"
+}

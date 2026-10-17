@@ -1,0 +1,138 @@
+{
+ "id": "20261204-YSN.DE",
+ "symbol": "YSN.DE",
+ "name": "secunet Security Networks Aktiengesellschaft",
+ "market": "DE",
+ "indices": [
+  "SDAX"
+ ],
+ "time": "2026-12-04T09:10:20.000129+00:00",
+ "price": 230.0,
+ "change_pct": 15.35,
+ "rel_vol": 2.11,
+ "score": 77,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 94,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 64,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Investment AB Latour (OM:LATO B) Stock Looks Overvalued On Earnings",
+  "source": "Simply Wall St."
+ },
+ "begruendung": "secunet Security Networks Aktiengesellschaft steigt um +15.3 % bei 2.1-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Investment AB Latour (OM:LATO B) Stock Looks Overvalued On Earnings“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Teurer als die Branche: KGV 42 vs. 26. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+32 %)",
+  "Gewinn wächst stark (+118 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Teurer als die Branche: KGV 42 vs. 26"
+ ],
+ "fundamental": {
+  "kgv": 42.4354,
+  "kgv_erwartet": 29.8225,
+  "umsatzwachstum": 0.316,
+  "gewinnwachstum": 1.178,
+  "marge": 0.0696,
+  "verschuldung": 19.042,
+  "marktkap": 1487985408.0,
+  "kursziel_analysten": 244.3333,
+  "analysten": "none",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "EUR",
+  "beschreibung": "secunet Security Networks Aktiengesellschaft operates as a cybersecurity company in Germany and internationally. It operates in Public Sector and Business Sector segments. The company provides safety audits and analyses; Biomiddle, a middleware for biometrics and eID applications; Bocoa, a digital ID tool; Easygate, an automated border control system; Easykiosk, a self-service kiosk system; SINA w",
+  "branche_median": {
+   "kgv": 25.8173,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1636,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 230.0,
+  "vortag": 199.4,
+  "rsi": 61.5,
+  "sma50": 228.074,
+  "sma200": 196.565,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 268.0,
+  "low52": 152.8,
+  "abstand_high52_pct": -14.2,
+  "rel_volumen": 2.11,
+  "volumen": 3114.0,
+  "avg_volumen20": 9857.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-04-01",
+ "news": [
+  {
+   "title": "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ftse-100-today-stocks-edge-084042172.html",
+   "publisher": "Investing.com",
+   "time": "2026-12-04T08:40:42+00:00"
+  },
+  {
+   "title": "Is Cembre (BIT:CMB) Trading At A Premium After A 212% Run?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cembre-bit-cmb-trading-premium-081613067.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-04T08:16:13+00:00"
+  },
+  {
+   "title": "Elite Insider Owned Growth Stocks To Own In December 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elite-insider-owned-growth-stocks-011039027.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-04T01:10:39+00:00"
+  },
+  {
+   "title": "Health Care Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/health-care-roundup-market-talk-23fb50d7?siteid=yhoof2&yptr=yahoo",
+   "publisher": "The Wall Street Journal",
+   "time": "2026-12-03T21:57:00+00:00"
+  },
+  {
+   "title": "Investment AB Latour (OM:LATO B) Stock Looks Overvalued On Earnings",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investment-ab-latour-om-lato-201548050.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-03T20:15:48+00:00"
+  },
+  {
+   "title": "Buzzi (BIT:BZU) Stock Could Be 12% Above Fair Value On Cash Flow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buzzi-bit-bzu-stock-could-163551881.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-03T16:35:51+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 230.0,
+  "change_pct": 15.35,
+  "rel_vol": 2.11,
+  "time": "2026-12-04T09:10:20.000129+00:00"
+ },
+ "pushed": true
+}
