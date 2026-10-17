@@ -1,0 +1,137 @@
+{
+ "id": "20261203-CRWD",
+ "symbol": "CRWD",
+ "name": "CrowdStrike Holdings, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500",
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-03T14:40:20.000128+00:00",
+ "price": 270.55,
+ "change_pct": 13.08,
+ "rel_vol": 2.33,
+ "score": 67,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 67,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 80,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 52,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "analyst",
+  "label": "Analysten-Hochstufung",
+  "headline": "Bitcoin Dives, Cryptocurrency Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+  "source": "Investor's Business Daily"
+ },
+ "begruendung": "CrowdStrike Holdings, Inc. steigt um +13.1 % bei 2.3-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Analysten-Hochstufung („Bitcoin Dives, Cryptocurrency Stocks Jump As AI Sparks Rush To Encryption Upgrades“). Pro: Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie). Contra: Sehr hoch bewertet: KGV 2264 vs. Branche 26. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+28 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Sehr hoch bewertet: KGV 2264 vs. Branche 26"
+ ],
+ "fundamental": {
+  "kgv": 2263.8335,
+  "kgv_erwartet": 163.9093,
+  "umsatzwachstum": 0.283,
+  "gewinnwachstum": null,
+  "marge": 0.0168,
+  "verschuldung": 13.834,
+  "marktkap": 279971856384.0,
+  "kursziel_analysten": 250.3062,
+  "analysten": "buy",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "USD",
+  "beschreibung": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, and data through a software as a service (SaaS) subscription-based model. The company offers corporate endpoint and cloud workload security, managed security, security and vulnerability management, IT",
+  "branche_median": {
+   "kgv": 25.8173,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1636,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 270.55,
+  "vortag": 239.25,
+  "rsi": 65.2,
+  "sma50": 244.0808,
+  "sma200": 180.3504,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 286.99,
+  "low52": 85.68,
+  "abstand_high52_pct": -5.7,
+  "rel_volumen": 2.33,
+  "volumen": 4298904.0,
+  "avg_volumen20": 12305715.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-03-02",
+ "news": [
+  {
+   "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+   "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-03T10:25:36+00:00"
+  },
+  {
+   "title": "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-03T14:24:01+00:00"
+  },
+  {
+   "title": "Bitcoin Dives, Cryptocurrency Stocks Jump As AI Sparks Rush To Encryption Upgrades",
+   "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-03T14:05:56+00:00"
+  },
+  {
+   "title": "CRWD Stock Rises 32% in 6 Months: Should You Buy, Sell or Hold?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crwd-stock-rises-32-6-132700740.html",
+   "publisher": "Zacks",
+   "time": "2026-12-03T13:27:00+00:00"
+  },
+  {
+   "title": "Cybersecurity Stocks Rally on Calls to Action Over Encryption Crack",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/cybersecurity-stocks-rally-on-calls-to-action-over-encryption-crack-kzBpEbVIcn1isAXnivNt?siteid=yhoof2&yptr=yahoo",
+   "publisher": "The Wall Street Journal",
+   "time": "2026-12-03T13:14:27+00:00"
+  },
+  {
+   "title": "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today’s Market",
+   "url": "https://www.barrons.com/articles/stock-movers-0e348fdd?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-03T12:41:00+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 270.55,
+  "change_pct": 13.08,
+  "rel_vol": 2.33,
+  "time": "2026-12-03T14:40:20.000128+00:00"
+ },
+ "pushed": true
+}

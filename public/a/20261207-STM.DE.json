@@ -1,0 +1,139 @@
+{
+ "id": "20261207-STM.DE",
+ "symbol": "STM.DE",
+ "name": "Stabilus SE",
+ "market": "DE",
+ "indices": [
+  "MDAX",
+  "SDAX"
+ ],
+ "time": "2026-12-07T13:30:20.000124+00:00",
+ "price": 13.98,
+ "change_pct": 11.66,
+ "rel_vol": 2.11,
+ "score": 59,
+ "ampel": {
+  "farbe": "gelb",
+  "label": "beobachten",
+  "emoji": "🟡"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 44,
+   "label": "ungünstig",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 62,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "What Stabilus (STM) Said on Its Q4 Earnings Call",
+  "source": "MarketBeat"
+ },
+ "begruendung": "Stabilus SE steigt um +11.7 % bei 2.1-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („What Stabilus (STM) Said on Its Q4 Earnings Call“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Quartalszahlen in 0 Tag(en) – erhöhte Schwankung möglich. Gesamtbild: gemischt – beobachten statt überstürzt handeln.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Gewinn wächst stark (+418 %)",
+  "Günstig bewertet: KGV 6 vs. Branche 26"
+ ],
+ "risiken": [
+  "Quartalszahlen in 0 Tag(en) – erhöhte Schwankung möglich",
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Umsatz schrumpft (-5 %)"
+ ],
+ "fundamental": {
+  "kgv": 6.1048,
+  "kgv_erwartet": 5.5543,
+  "umsatzwachstum": -0.052,
+  "gewinnwachstum": 4.175,
+  "marge": 0.0467,
+  "verschuldung": 102.18,
+  "marktkap": 345305984.0,
+  "kursziel_analysten": 19.9167,
+  "analysten": "buy",
+  "sektor": "Industrials",
+  "branche": "Specialty Industrial Machinery",
+  "waehrung": "EUR",
+  "beschreibung": "Stabilus SE, together with its subsidiaries, engages in the development, production, and distribution of gas springs, dampers, electromechanical damper opening systems, vibration isolation products, and industrial components in Germany, other European countries, the Middle East, Africa, North America, South America, the Asia-Pacific, and internationally. The company offers pneumatic and electronic",
+  "branche_median": {
+   "kgv": 25.545,
+   "umsatzwachstum": 0.1045,
+   "marge": 0.0865,
+   "verschuldung": 63.377,
+   "n": 116
+  }
+ },
+ "technik": {
+  "kurs": 13.98,
+  "vortag": 12.52,
+  "rsi": 52.8,
+  "sma50": 14.908,
+  "sma200": 16.2069,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 21.25,
+  "low52": 12.12,
+  "abstand_high52_pct": -34.2,
+  "rel_volumen": 2.11,
+  "volumen": 77483.0,
+  "avg_volumen20": 56790.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2026-12-07",
+ "news": [
+  {
+   "title": "What Stabilus (STM) Said on Its Q4 Earnings Call",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stabilus-stm-said-q4-earnings-121258918.html",
+   "publisher": "MarketBeat",
+   "time": "2026-12-07T12:12:58+00:00"
+  },
+  {
+   "title": "Stabilus SE (SIUAF) (Q4 2026) Earnings Call Highlights: Resilient Industrial Growth Offsets ...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stabilus-se-siuaf-q4-2026-112022635.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-12-07T11:20:22+00:00"
+  },
+  {
+   "title": "Stabilus SE (SIUAF) (Q4 2026) Earnings Call Highlights: Strong Industrial Quarter, EUR67 ...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stabilus-se-siuaf-q4-2026-010753297.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-11-08T01:07:53+00:00"
+  },
+  {
+   "title": "What Stabilus (STM) Said on Its Q4 Earnings Call",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stabilus-stm-said-q4-earnings-091450847.html",
+   "publisher": "MarketBeat",
+   "time": "2026-11-06T09:14:50+00:00"
+  },
+  {
+   "title": "Stabilus SE (WBO:STA2) (Q3 2026) Earnings Call Highlights: Strategic Divestiture and Robotics ...",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stabilus-se-wbo-sta2-q3-010210562.html",
+   "publisher": "GuruFocus.com",
+   "time": "2026-08-11T01:02:10+00:00"
+  },
+  {
+   "title": "How The Stabilus (XTRA:STM) Investment Story Is Shifting With A Lower Fair Value Target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stabilus-xtra-stm-investment-story-231716102.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-05-15T23:17:16+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 13.98,
+  "change_pct": 11.66,
+  "rel_vol": 2.11,
+  "time": "2026-12-07T13:30:20.000124+00:00"
+ },
+ "pushed": true
+}

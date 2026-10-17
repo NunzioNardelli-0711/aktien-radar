@@ -1,0 +1,310 @@
+{
+ "updated": "2026-12-18T06:01:07.369958+00:00",
+ "items": [
+  {
+   "symbol": "GXI.DE",
+   "name": "Gerresheimer",
+   "market": "DE",
+   "price": 38.24,
+   "last_change_pct": 1.92,
+   "rsi14": 71.8,
+   "signals": [
+    "Ungewöhnliches Volumen (2.6×) ohne große Kursbewegung",
+    "Starkes relatives Momentum (+16 %-Punkte ggü. Index in 20 Tagen)",
+    "Quartalszahlen in 0 Tag(en) (18.12.)"
+   ],
+   "points": 7,
+   "earnings": "2026-12-18"
+  },
+  {
+   "symbol": "SHOP",
+   "name": "Shopify",
+   "market": "US",
+   "price": 168.26,
+   "last_change_pct": -0.15,
+   "rsi14": 64.7,
+   "signals": [
+    "Ungewöhnliches Volumen (2.1×) ohne große Kursbewegung",
+    "Starkes relatives Momentum (+20 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 5
+  },
+  {
+   "symbol": "CPAY",
+   "name": "Corpay",
+   "market": "US",
+   "price": 462.51,
+   "last_change_pct": 2.78,
+   "rsi14": 59.1,
+   "signals": [
+    "Ungewöhnliches Volumen (2.1×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "STT",
+   "name": "State Street Corporation",
+   "market": "US",
+   "price": 154.72,
+   "last_change_pct": 2.69,
+   "rsi14": 39.9,
+   "signals": [
+    "Ungewöhnliches Volumen (2.1×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "APD",
+   "name": "Air Products",
+   "market": "US",
+   "price": 288.83,
+   "last_change_pct": 2.46,
+   "rsi14": 37.4,
+   "signals": [
+    "Ungewöhnliches Volumen (2.1×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "DHER.DE",
+   "name": "Delivery Hero",
+   "market": "DE",
+   "price": 37.9,
+   "last_change_pct": 2.13,
+   "rsi14": 60.8,
+   "signals": [
+    "Ausbruch aus einer engen Seitwärtsphase"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "STLD",
+   "name": "Steel Dynamics",
+   "market": "US",
+   "price": 204.81,
+   "last_change_pct": -2.09,
+   "rsi14": 37.5,
+   "signals": [
+    "Ungewöhnliches Volumen (2.0×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "AIR.DE",
+   "name": "Airbus",
+   "market": "DE",
+   "price": 195.48,
+   "last_change_pct": -2.23,
+   "rsi14": 46.2,
+   "signals": [
+    "Ungewöhnliches Volumen (2.2×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "FDS",
+   "name": "FactSet",
+   "market": "US",
+   "price": 295.31,
+   "last_change_pct": -2.38,
+   "rsi14": 39.1,
+   "signals": [
+    "Ungewöhnliches Volumen (2.5×) ohne große Kursbewegung"
+   ],
+   "points": 3
+  },
+  {
+   "symbol": "P",
+   "name": "Everpure",
+   "market": "US",
+   "price": 121.16,
+   "last_change_pct": 11.88,
+   "rsi14": 58.4,
+   "signals": [
+    "Starkes relatives Momentum (+21 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "MPWR",
+   "name": "Monolithic Power Systems",
+   "market": "US",
+   "price": 1539.97,
+   "last_change_pct": 11.38,
+   "rsi14": 61.2,
+   "signals": [
+    "Starkes relatives Momentum (+19 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "STX",
+   "name": "Seagate Technology",
+   "market": "US",
+   "price": 630.78,
+   "last_change_pct": 11.14,
+   "rsi14": 60.1,
+   "signals": [
+    "Starkes relatives Momentum (+24 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "MRVL",
+   "name": "Marvell Technology",
+   "market": "US",
+   "price": 176.69,
+   "last_change_pct": 11.02,
+   "rsi14": 58.6,
+   "signals": [
+    "Starkes relatives Momentum (+23 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "COHR",
+   "name": "Coherent Corp.",
+   "market": "US",
+   "price": 287.37,
+   "last_change_pct": 10.96,
+   "rsi14": 63.8,
+   "signals": [
+    "Starkes relatives Momentum (+37 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "SKYD",
+   "name": "Skydance",
+   "market": "US",
+   "price": 8.45,
+   "last_change_pct": 10.6,
+   "rsi14": 70.1,
+   "signals": [
+    "Starkes relatives Momentum (+29 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "WDC",
+   "name": "Western Digital",
+   "market": "US",
+   "price": 380.03,
+   "last_change_pct": 9.27,
+   "rsi14": 63.9,
+   "signals": [
+    "Starkes relatives Momentum (+34 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "market": "US",
+   "price": 389.05,
+   "last_change_pct": 7.87,
+   "rsi14": 67.0,
+   "signals": [
+    "Starkes relatives Momentum (+12 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "market": "US",
+   "price": 192.02,
+   "last_change_pct": 7.78,
+   "rsi14": 50.0,
+   "signals": [
+    "Starkes relatives Momentum (+12 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "LITE",
+   "name": "Lumentum",
+   "market": "US",
+   "price": 630.44,
+   "last_change_pct": 7.72,
+   "rsi14": 53.7,
+   "signals": [
+    "Starkes relatives Momentum (+14 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "PWR",
+   "name": "Quanta Services",
+   "market": "US",
+   "price": 652.51,
+   "last_change_pct": 7.67,
+   "rsi14": 56.9,
+   "signals": [
+    "Starkes relatives Momentum (+10 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "NTAP",
+   "name": "NetApp",
+   "market": "US",
+   "price": 190.74,
+   "last_change_pct": 7.39,
+   "rsi14": 58.0,
+   "signals": [
+    "Starkes relatives Momentum (+12 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "TER",
+   "name": "Teradyne",
+   "market": "US",
+   "price": 255.2,
+   "last_change_pct": 7.37,
+   "rsi14": 54.2,
+   "signals": [
+    "Starkes relatives Momentum (+10 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "market": "US",
+   "price": 859.81,
+   "last_change_pct": 7.24,
+   "rsi14": 60.2,
+   "signals": [
+    "Starkes relatives Momentum (+24 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "market": "US",
+   "price": 204.11,
+   "last_change_pct": 7.16,
+   "rsi14": 59.3,
+   "signals": [
+    "Starkes relatives Momentum (+11 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  },
+  {
+   "symbol": "JBL",
+   "name": "Jabil",
+   "market": "US",
+   "price": 308.0,
+   "last_change_pct": 7.16,
+   "rsi14": 70.2,
+   "signals": [
+    "Starkes relatives Momentum (+26 %-Punkte ggü. Index in 20 Tagen)"
+   ],
+   "points": 2
+  }
+ ],
+ "hinweis": "Frühwarn-Signale sind Hinweise auf erhöhte Bewegungswahrscheinlichkeit, keine Prognose und keine Kaufempfehlung."
+}

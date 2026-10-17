@@ -1,0 +1,139 @@
+{
+ "id": "20261217-MRNA",
+ "symbol": "MRNA",
+ "name": "Moderna, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500",
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-17T15:25:20.000138+00:00",
+ "price": 272.47,
+ "change_pct": 23.38,
+ "rel_vol": 11.99,
+ "score": 67,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 74,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 86,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 38,
+   "label": "ungünstig",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Moderna stock soars on early bladder cancer shot results",
+  "source": "Yahoo Finance"
+ },
+ "begruendung": "Moderna, Inc. steigt um +23.4 % bei 12.0-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Moderna stock soars on early bladder cancer shot results“). Pro: Sehr hohes Handelsvolumen (12.0× normal) – breites Interesse. Contra: Sehr großer Tagessprung (+23 %). Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Sehr hohes Handelsvolumen (12.0× normal) – breites Interesse",
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+29 %)"
+ ],
+ "risiken": [
+  "Sehr großer Tagessprung (+23 %)",
+  "Unternehmen schreibt Verluste"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": -64.7332,
+  "umsatzwachstum": 0.292,
+  "gewinnwachstum": null,
+  "marge": -1.1045,
+  "verschuldung": 61.855,
+  "marktkap": 109712973824.0,
+  "kursziel_analysten": 166.0526,
+  "analysten": "hold",
+  "sektor": "Healthcare",
+  "branche": "Biotechnology",
+  "waehrung": "USD",
+  "beschreibung": "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include spikevax, mNEXSPIKE, mRESVIA, COVID, RSV, seasonal influenza, combination, and pandemic influenza vaccine; latent vaccines comprise cytomegalovirus, epstein-barr virus, and human immunodeficiency virus vaccines; enteric viruses inclu",
+  "branche_median": {
+   "kgv": 29.9559,
+   "umsatzwachstum": 0.059,
+   "marge": 0.0878,
+   "verschuldung": 69.168,
+   "n": 76
+  }
+ },
+ "technik": {
+  "kurs": 272.47,
+  "vortag": 220.83,
+  "rsi": 63.5,
+  "sma50": 227.622,
+  "sma200": 116.5707,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 280.8,
+  "low52": 29.06,
+  "abstand_high52_pct": -3.0,
+  "rel_volumen": 11.99,
+  "volumen": 15575930.0,
+  "avg_volumen20": 8659685.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-12",
+ "news": [
+  {
+   "title": "Moderna stock soars on early bladder cancer shot results",
+   "url": "https://finance.yahoo.com/healthcare/article/moderna-stock-soars-on-early-bladder-cancer-shot-results-131418080.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-17T13:14:18+00:00"
+  },
+  {
+   "title": "Lutnick faces grilling on chip exports, Moderna surges on cancer vaccine progress",
+   "url": "https://finance.yahoo.com/video/lutnick-faces-grilling-on-chip-exports-moderna-surges-on-cancer-vaccine-progress-141118065.html",
+   "publisher": "Yahoo Finance Video",
+   "time": "2026-12-17T14:11:18+00:00"
+  },
+  {
+   "title": "Moderna stock surges on early cancer vaccine results",
+   "url": "https://finance.yahoo.com/video/moderna-stock-surges-on-early-cancer-vaccine-results-135435120.html",
+   "publisher": "Yahoo Finance Video",
+   "time": "2026-12-17T13:54:35+00:00"
+  },
+  {
+   "title": "Moderna, Merck Cancer Vaccine Meets Interim Efficacy Target in Trial",
+   "url": "https://finance.yahoo.com/healthcare/articles/moderna-merck-cancer-vaccine-meets-144436985.html",
+   "publisher": "MT Newswires",
+   "time": "2026-12-17T14:44:36+00:00"
+  },
+  {
+   "title": "MSD, Moderna’s cancer vaccine shows multi-indication promise on Phase II UC win",
+   "url": "https://finance.yahoo.com/healthcare/articles/msd-moderna-cancer-vaccine-shows-144258838.html",
+   "publisher": "Clinical Trials Arena",
+   "time": "2026-12-17T14:42:58+00:00"
+  },
+  {
+   "title": "Moderna Soars 14% on Vaccine Data: CEO Hails Promise “For the First Time in Another Tumor Type”",
+   "url": "https://finance.yahoo.com/healthcare/articles/moderna-soars-14-vaccine-data-143312726.html",
+   "publisher": "TIKR",
+   "time": "2026-12-17T14:33:12+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 272.47,
+  "change_pct": 23.38,
+  "rel_vol": 11.99,
+  "time": "2026-12-17T15:25:20.000138+00:00"
+ },
+ "pushed": true
+}

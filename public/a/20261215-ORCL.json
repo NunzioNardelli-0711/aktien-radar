@@ -1,0 +1,140 @@
+{
+ "id": "20261215-ORCL",
+ "symbol": "ORCL",
+ "name": "Oracle Corporation",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-15T14:35:20.000161+00:00",
+ "price": 109.16,
+ "change_pct": 10.71,
+ "rel_vol": 3.68,
+ "score": 64,
+ "ampel": {
+  "farbe": "gelb",
+  "label": "beobachten",
+  "emoji": "🟡"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 76,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 50,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 66,
+   "label": "chancenreich",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+  "source": "Yahoo Finance"
+ },
+ "begruendung": "Oracle Corporation steigt um +10.7 % bei 3.7-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Chip stocks attempt comeback as Oracle earnings beat lifts AI trade“). Pro: Deutlich erhöhtes Volumen (3.7× normal). Contra: Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie. Gesamtbild: gemischt – beobachten statt überstürzt handeln.",
+ "chancen": [
+  "Deutlich erhöhtes Volumen (3.7× normal)",
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Starkes Umsatzwachstum (+38 %)",
+  "Günstig bewertet: KGV 19 vs. Branche 26",
+  "Hohe Gewinnmarge (23 %)"
+ ],
+ "risiken": [
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Gewinn rückläufig (-25 %)",
+  "Hohe Verschuldung (Verschuldungsgrad 2.1×)"
+ ],
+ "fundamental": {
+  "kgv": 18.6092,
+  "kgv_erwartet": 9.9914,
+  "umsatzwachstum": 0.376,
+  "gewinnwachstum": -0.249,
+  "marge": 0.228,
+  "verschuldung": 211.283,
+  "marktkap": 339986055168.0,
+  "kursziel_analysten": 212.434,
+  "analysten": "strong_buy",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "USD",
+  "beschreibung": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing ",
+  "branche_median": {
+   "kgv": 26.0117,
+   "umsatzwachstum": 0.188,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 109.16,
+  "vortag": 98.6,
+  "rsi": 50.3,
+  "sma50": 120.4708,
+  "sma200": 149.456,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 250.25,
+  "low52": 92.27,
+  "abstand_high52_pct": -56.4,
+  "rel_volumen": 3.68,
+  "volumen": 18122788.0,
+  "avg_volumen20": 32815315.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-03-11",
+ "news": [
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq gain as Oracle stock rises, bitcoin drops",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-ppi-bitcoin-135520987.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-15T09:30:33+00:00"
+  },
+  {
+   "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-15T14:16:49+00:00"
+  },
+  {
+   "title": "Oracle beats revenue expectations, but debt remains a concern",
+   "url": "https://finance.yahoo.com/video/oracle-beats-revenue-expectations-but-debt-remains-a-concern-135923530.html",
+   "publisher": "Yahoo Finance Video",
+   "time": "2026-12-15T13:59:23+00:00"
+  },
+  {
+   "title": "Oracle stock jumps after beat on earnings and revenue",
+   "url": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-14T21:07:29+00:00"
+  },
+  {
+   "title": "Oracle's AI boom comes with a $24.4 billion cash flow nightmare",
+   "url": "https://finance.yahoo.com/markets/article/oracles-ai-boom-comes-with-a-244-billion-cash-flow-nightmare-105808723.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-15T10:58:08+00:00"
+  },
+  {
+   "title": "US Stocks Set for Higher Open as Oracle Earnings Lift Technology Sector Sentiment: Dow Jones, S&P, Nasdaq, Wall Street Futures",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stocks-set-higher-open-142550725.html",
+   "publisher": "InvestorsHub",
+   "time": "2026-12-15T14:25:50+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 109.16,
+  "change_pct": 10.71,
+  "rel_vol": 3.68,
+  "time": "2026-12-15T14:35:20.000161+00:00"
+ },
+ "pushed": true
+}

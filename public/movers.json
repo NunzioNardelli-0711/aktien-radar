@@ -1,0 +1,143 @@
+{
+ "updated": "2026-12-18T20:55:20.000134+00:00",
+ "markets": [
+  "US"
+ ],
+ "items": [
+  {
+   "symbol": "CRWV",
+   "name": "CoreWeave",
+   "market": "US",
+   "price": 55.81,
+   "change_pct": 18.34,
+   "rel_vol": 0.87,
+   "alarm": false
+  },
+  {
+   "symbol": "ALAB",
+   "name": "Astera Labs",
+   "market": "US",
+   "price": 239.7,
+   "change_pct": 15.57,
+   "rel_vol": 0.56,
+   "alarm": false
+  },
+  {
+   "symbol": "ARM",
+   "name": "ARM Holdings",
+   "market": "US",
+   "price": 195.15,
+   "change_pct": 14.26,
+   "rel_vol": 0.77,
+   "alarm": false
+  },
+  {
+   "symbol": "NBIS",
+   "name": "Nebius Group",
+   "market": "US",
+   "price": 106.29,
+   "change_pct": 13.8,
+   "rel_vol": 0.53,
+   "alarm": false
+  },
+  {
+   "symbol": "HOOD",
+   "name": "Robinhood Markets",
+   "market": "US",
+   "price": 73.17,
+   "change_pct": 13.27,
+   "rel_vol": 0.71,
+   "alarm": false
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir Technologies",
+   "market": "US",
+   "price": 204.05,
+   "change_pct": 11.53,
+   "rel_vol": 1.23,
+   "alarm": false
+  },
+  {
+   "symbol": "BE",
+   "name": "Bloom Energy",
+   "market": "US",
+   "price": 213.91,
+   "change_pct": 11.4,
+   "rel_vol": 0.49,
+   "alarm": false
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "market": "US",
+   "price": 226.98,
+   "change_pct": 11.2,
+   "rel_vol": 1.07,
+   "alarm": false
+  },
+  {
+   "symbol": "P",
+   "name": "Everpure",
+   "market": "US",
+   "price": 134.04,
+   "change_pct": 10.63,
+   "rel_vol": 0.62,
+   "alarm": false
+  },
+  {
+   "symbol": "RDDT",
+   "name": "Reddit",
+   "market": "US",
+   "price": 107.89,
+   "change_pct": 10.27,
+   "rel_vol": 1.58,
+   "alarm": false
+  },
+  {
+   "symbol": "LITE",
+   "name": "Lumentum",
+   "market": "US",
+   "price": 692.51,
+   "change_pct": 9.85,
+   "rel_vol": 0.73,
+   "alarm": false
+  },
+  {
+   "symbol": "APP",
+   "name": "AppLovin",
+   "market": "US",
+   "price": 491.93,
+   "change_pct": 9.75,
+   "rel_vol": 1.21,
+   "alarm": false
+  },
+  {
+   "symbol": "DELL",
+   "name": "Dell Technologies",
+   "market": "US",
+   "price": 353.94,
+   "change_pct": 9.68,
+   "rel_vol": 0.47,
+   "alarm": false
+  },
+  {
+   "symbol": "NCLH",
+   "name": "Norwegian Cruise Line Holdings",
+   "market": "US",
+   "price": 19.53,
+   "change_pct": 9.32,
+   "rel_vol": 1.53,
+   "alarm": false
+  },
+  {
+   "symbol": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "market": "US",
+   "price": 48.4,
+   "change_pct": 9.1,
+   "rel_vol": 0.44,
+   "alarm": false
+  }
+ ]
+}

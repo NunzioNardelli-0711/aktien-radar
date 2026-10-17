@@ -1,0 +1,138 @@
+{
+ "id": "20261209-COIN",
+ "symbol": "COIN",
+ "name": "Coinbase Global, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-09T14:50:20.000154+00:00",
+ "price": 108.71,
+ "change_pct": 10.17,
+ "rel_vol": 2.11,
+ "score": 40,
+ "ampel": {
+  "farbe": "rot",
+  "label": "Finger weg",
+  "emoji": "🔴"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 45,
+   "label": "neutral",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 38,
+   "label": "ungünstig",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 38,
+   "label": "ungünstig",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "none",
+  "label": "Kein eindeutiger Grund in den Nachrichten gefunden",
+  "headline": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+  "source": "Yahoo Finance"
+ },
+ "begruendung": "Coinbase Global, Inc. steigt um +10.2 % bei 2.1-fachem Handelsvolumen. In den aktuellen Nachrichten findet sich kein klarer Auslöser. Pro: Gewinn wächst stark (+67 %). Contra: Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein. Gesamtbild: die Risiken überwiegen – eher Finger weg.",
+ "chancen": [
+  "Gewinn wächst stark (+67 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein",
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Umsatz schrumpft (-34 %)",
+  "Unternehmen schreibt Verluste"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": 43.6863,
+  "umsatzwachstum": -0.342,
+  "gewinnwachstum": 0.674,
+  "marge": -0.1289,
+  "verschuldung": 49.395,
+  "marktkap": 28807583744.0,
+  "kursziel_analysten": 179.2474,
+  "analysten": "buy",
+  "sektor": "Financial Services",
+  "branche": "Financial Data & Stock Exchanges",
+  "waehrung": "USD",
+  "beschreibung": "Coinbase Global, Inc. operates platform for crypto assets in the United States and internationally. It provides the primary financial account in the crypto economy for consumers; a brokerage platform with a pool of liquidity across the crypto marketplace for institutions; and a suite of products granting access to build onchain for developers. The company was founded in 2012 and is based in New Yo",
+  "branche_median": {
+   "kgv": 13.3325,
+   "umsatzwachstum": 0.0805,
+   "marge": 0.2067,
+   "verschuldung": 52.087,
+   "n": 83
+  }
+ },
+ "technik": {
+  "kurs": 108.71,
+  "vortag": 98.67,
+  "rsi": 42.6,
+  "sma50": 144.7284,
+  "sma200": 169.19,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 284.74,
+  "low52": 90.32,
+  "abstand_high52_pct": -61.8,
+  "rel_volumen": 2.11,
+  "volumen": 3225686.0,
+  "avg_volumen20": 10189570.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-11",
+ "news": [
+  {
+   "title": "Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+   "url": "https://finance.yahoo.com/markets/article/bitcoin-races-back-toward-50000-with-strategy-coinbase-and-robinhood-leading-the-stock-market-144229890.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-09T14:42:29+00:00"
+  },
+  {
+   "title": "Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-tokenized-stocks-hit-10-143600367.html",
+   "publisher": "CryptoProwl",
+   "time": "2026-12-09T14:36:00+00:00"
+  },
+  {
+   "title": "Brian Armstrong’s Coinbase Stake Has Lost $4.6 Billion Since Last December. His Votes Slipped Below Half",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/brian-armstrong-coinbase-stake-lost-132120960.html",
+   "publisher": "TIKR",
+   "time": "2026-12-09T13:21:20+00:00"
+  },
+  {
+   "title": "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/binance-0-2-points-overtaking-090524775.html",
+   "publisher": "BeInCrypto",
+   "time": "2026-12-09T09:05:24+00:00"
+  },
+  {
+   "title": "GameStop Dumps Its Entire Bitcoin Treasury, Sells $329M In BTC Nearly 20% Below Purchase Price — Retail Investors Ask Why It Sold At A Loss",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/gamestop-dumps-entire-bitcoin-treasury-075515731.html",
+   "publisher": "Stocktwits",
+   "time": "2026-12-09T07:55:15+00:00"
+  },
+  {
+   "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/cathie-woods-ark-keeps-buying-053314774.html",
+   "publisher": "Stocktwits",
+   "time": "2026-12-09T05:33:14+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 108.71,
+  "change_pct": 10.17,
+  "rel_vol": 2.11,
+  "time": "2026-12-09T14:50:20.000154+00:00"
+ },
+ "pushed": true
+}

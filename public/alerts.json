@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "20261218-MRNA",
+   "symbol": "MRNA",
+   "name": "Moderna, Inc.",
+   "market": "US",
+   "time": "2026-12-18T16:45:20.000097+00:00",
+   "price": 244.74,
+   "change_pct": 10.83,
+   "rel_vol": 2.42,
+   "score": 65,
+   "ampel": {
+    "farbe": "gruen",
+    "label": "interessant",
+    "emoji": "🟢"
+   },
+   "grund": "Zulassung / Studiendaten",
+   "horizonte": {
+    "kurzfristig": 72,
+    "mittelfristig": 80,
+    "langfristig": 38
+   },
+   "live": {
+    "price": 240.05,
+    "change_pct": 8.7,
+    "rel_vol": 1.33,
+    "time": "2026-12-18T20:55:20.000134+00:00"
+   }
+  },
+  {
+   "id": "20261218-CRWD",
+   "symbol": "CRWD",
+   "name": "CrowdStrike Holdings, Inc.",
+   "market": "US",
+   "time": "2026-12-18T15:30:20.000132+00:00",
+   "price": 261.53,
+   "change_pct": 11.23,
+   "rel_vol": 2.02,
+   "score": 71,
+   "ampel": {
+    "farbe": "gruen",
+    "label": "interessant",
+    "emoji": "🟢"
+   },
+   "grund": "Quartalszahlen / Prognose",
+   "horizonte": {
+    "kurzfristig": 72,
+    "mittelfristig": 86,
+    "langfristig": 52
+   },
+   "live": {
+    "price": 255.02,
+    "change_pct": 8.46,
+    "rel_vol": 0.75,
+    "time": "2026-12-18T20:55:20.000134+00:00"
+   }
+  },
+  {
+   "id": "20261218-PLTR",
+   "symbol": "PLTR",
+   "name": "Palantir Technologies Inc.",
+   "market": "US",
+   "time": "2026-12-18T15:00:20.000131+00:00",
+   "price": 204.87,
+   "change_pct": 11.98,
+   "rel_vol": 2.25,
+   "score": 77,
+   "ampel": {
+    "farbe": "gruen",
+    "label": "interessant",
+    "emoji": "🟢"
+   },
+   "grund": "Quartalszahlen / Prognose",
+   "horizonte": {
+    "kurzfristig": 72,
+    "mittelfristig": 94,
+    "langfristig": 62
+   },
+   "live": {
+    "price": 204.05,
+    "change_pct": 11.53,
+    "rel_vol": 1.23,
+    "time": "2026-12-18T20:55:20.000134+00:00"
+   }
+  }
+ ],
+ "updated": "2026-12-18T20:55:20.000134+00:00"
+}

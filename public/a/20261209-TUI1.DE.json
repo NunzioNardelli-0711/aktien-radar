@@ -1,0 +1,139 @@
+{
+ "id": "20261209-TUI1.DE",
+ "symbol": "TUI1.DE",
+ "name": "TUI AG",
+ "market": "DE",
+ "indices": [
+  "MDAX"
+ ],
+ "time": "2026-12-09T08:25:20.000120+00:00",
+ "price": 7.67,
+ "change_pct": 11.35,
+ "rel_vol": 3.41,
+ "score": 65,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 76,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 56,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 62,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "TUI forecasts higher 2027 profit, proposes 80% dividend increase after FY26 result",
+  "source": "Investing.com"
+ },
+ "begruendung": "TUI AG steigt um +11.3 % bei 3.4-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („TUI forecasts higher 2027 profit, proposes 80% dividend increase after FY26 result“). Pro: Deutlich erhöhtes Volumen (3.4× normal). Contra: Quartalszahlen in 0 Tag(en) – erhöhte Schwankung möglich. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Deutlich erhöhtes Volumen (3.4× normal)",
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Günstig bewertet: KGV 7 vs. Branche 20"
+ ],
+ "risiken": [
+  "Quartalszahlen in 0 Tag(en) – erhöhte Schwankung möglich",
+  "Umsatz schrumpft (-6 %)",
+  "Gewinn rückläufig (-56 %)"
+ ],
+ "fundamental": {
+  "kgv": 6.97,
+  "kgv_erwartet": 5.8649,
+  "umsatzwachstum": -0.061,
+  "gewinnwachstum": -0.556,
+  "marge": 0.0253,
+  "verschuldung": 160.575,
+  "marktkap": 3890473728.0,
+  "kursziel_analysten": 9.7962,
+  "analysten": "buy",
+  "sektor": "Consumer Cyclical",
+  "branche": "Travel Services",
+  "waehrung": "EUR",
+  "beschreibung": "TUI AG, together with its subsidiaries, provides tourism services internationally. The company operates hotels and resorts under the Mora, Royalton, Riu, Robinson, TUI Blue, TUI Magic Life, Atlantica, Grupotel, Iberotel, Akra, TUI Suneo, and AQI brands; and cruises under the TUI Cruises, Hapag-Lloyd Cruises, and Marella brands. It also provides an online market for tours and activities, including ",
+  "branche_median": {
+   "kgv": 19.989,
+   "umsatzwachstum": 0.049,
+   "marge": 0.0732,
+   "verschuldung": 113.4945,
+   "n": 74
+  }
+ },
+ "technik": {
+  "kurs": 7.67,
+  "vortag": 6.89,
+  "rsi": 67.0,
+  "sma50": 6.9972,
+  "sma200": 6.9643,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 9.558,
+  "low52": 6.08,
+  "abstand_high52_pct": -19.7,
+  "rel_volumen": 3.41,
+  "volumen": 1269821.0,
+  "avg_volumen20": 2480970.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2026-12-09",
+ "news": [
+  {
+   "title": "TUI forecasts higher 2027 profit, proposes 80% dividend increase after FY26 result",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tui-forecasts-higher-2027-profit-073223442.html",
+   "publisher": "Investing.com",
+   "time": "2026-12-09T07:32:23+00:00"
+  },
+  {
+   "title": "TUI Forecasts Higher Earnings Despite Challenging Geopolitical Landscape",
+   "url": "https://www.wsj.com/business/earnings/tui-forecasts-higher-earnings-despite-challenging-geopolitical-landscape-190ec689?siteid=yhoof2&yptr=yahoo",
+   "publisher": "The Wall Street Journal",
+   "time": "2026-12-09T07:15:00+00:00"
+  },
+  {
+   "title": "TUI (XTRA:TUI1) Stock Could Be Undervalued Based On Current Earnings",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tui-xtra-tui1-stock-could-211603823.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-11-25T21:16:03+00:00"
+  },
+  {
+   "title": "Elite Penny Stocks To Watch In November 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elite-penny-stocks-watch-november-080950304.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-11-09T08:09:50+00:00"
+  },
+  {
+   "title": "TUI (XTRA:TUI1) Stock May Be A Bargain As Earnings Face Questions",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tui-xtra-tui1-stock-may-031626368.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-11-08T03:16:26+00:00"
+  },
+  {
+   "title": "TUI (XTRA:TUI1) Stock Looks Reasonable Despite Its 54% Five Year Fall",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tui-xtra-tui1-stock-looks-201354577.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-10-17T20:13:54+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 7.67,
+  "change_pct": 11.35,
+  "rel_vol": 3.41,
+  "time": "2026-12-09T08:25:20.000120+00:00"
+ },
+ "pushed": true
+}

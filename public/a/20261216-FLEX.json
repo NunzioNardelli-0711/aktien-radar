@@ -1,0 +1,136 @@
+{
+ "id": "20261216-FLEX",
+ "symbol": "FLEX",
+ "name": "Flex Ltd.",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-16T15:15:20.000152+00:00",
+ "price": 79.58,
+ "change_pct": 11.25,
+ "rel_vol": 2.02,
+ "score": 66,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 66,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 60,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "How Will Jabil Stock React To Its Upcoming Earnings?",
+  "source": "Trefis"
+ },
+ "begruendung": "Flex Ltd. steigt um +11.2 % bei 2.0-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („How Will Jabil Stock React To Its Upcoming Earnings?“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Starkes Umsatzwachstum (+25 %)",
+  "Gewinn wächst stark (+35 %)"
+ ],
+ "risiken": [
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie"
+ ],
+ "fundamental": {
+  "kgv": 28.6025,
+  "kgv_erwartet": 9.9545,
+  "umsatzwachstum": 0.248,
+  "gewinnwachstum": 0.346,
+  "marge": 0.0335,
+  "verschuldung": 103.031,
+  "marktkap": 29377675264.0,
+  "kursziel_analysten": 142.4545,
+  "analysten": "strong_buy",
+  "sektor": "Technology",
+  "branche": "Electronic Components",
+  "waehrung": "USD",
+  "beschreibung": "Flex Ltd. provides technology innovation, supply chain, and manufacturing solutions to data center, communications, enterprise, consumer, automotive, healthcare, industrial, and power industries in the Americas, Asia, and Europe. The company operates through three segments: Integrated Technology Solutions (ITS), Regulated Manufacturing Solutions (RMS), and Cloud and Power Infrastructure (CPI). The",
+  "branche_median": {
+   "kgv": 26.0117,
+   "umsatzwachstum": 0.188,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 79.58,
+  "vortag": 71.54,
+  "rsi": 54.2,
+  "sma50": 83.5894,
+  "sma200": 104.5767,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 166.86,
+  "low52": 55.16,
+  "abstand_high52_pct": -52.3,
+  "rel_volumen": 2.02,
+  "volumen": 1504696.0,
+  "avg_volumen20": 4955600.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-01-27",
+ "news": [
+  {
+   "title": "Flex's Acquisition-Led Expansion: Can Growth Outpace Rising Debt?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/flexs-acquisition-led-expansion-growth-121700033.html",
+   "publisher": "Zacks",
+   "time": "2026-12-16T12:17:00+00:00"
+  },
+  {
+   "title": "Airbus Stock Leads A Search For Developed Market Exporters In A Stronger Dollar",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/airbus-stock-leads-search-developed-121154183.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-16T12:11:54+00:00"
+  },
+  {
+   "title": "How Will Jabil Stock React To Its Upcoming Earnings?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stock-react-upcoming-earnings-154921934.html",
+   "publisher": "Trefis",
+   "time": "2026-12-15T15:49:21+00:00"
+  },
+  {
+   "title": "3 Top-Ranked Electronics Miscellaneous Products Stocks to Buy for 2027",
+   "url": "https://finance.yahoo.com/technology/articles/3-top-ranked-electronics-miscellaneous-132200042.html",
+   "publisher": "Zacks",
+   "time": "2026-12-15T13:22:00+00:00"
+  },
+  {
+   "title": "Flex Targets 7% Margin as Axiom Spin-Off Reshapes $21 Billion Business",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/flex-targets-7-margin-axiom-071213899.html",
+   "publisher": "MarketBeat",
+   "time": "2026-12-15T07:12:13+00:00"
+  },
+  {
+   "title": "Buy 3 Top-Ranked AI Infrastructure Giants Despite Recent Turbulence",
+   "url": "https://finance.yahoo.com/technology/ai/articles/buy-3-top-ranked-ai-123000854.html",
+   "publisher": "Zacks",
+   "time": "2026-12-14T12:30:00+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 79.58,
+  "change_pct": 11.25,
+  "rel_vol": 2.02,
+  "time": "2026-12-16T15:15:20.000152+00:00"
+ },
+ "pushed": true
+}

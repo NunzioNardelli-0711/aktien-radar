@@ -1,0 +1,137 @@
+{
+ "id": "20261216-CRWV",
+ "symbol": "CRWV",
+ "name": "CoreWeave, Inc.",
+ "market": "US",
+ "indices": [
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-16T15:15:20.000152+00:00",
+ "price": 45.15,
+ "change_pct": 14.16,
+ "rel_vol": 2.13,
+ "score": 41,
+ "ampel": {
+  "farbe": "rot",
+  "label": "Finger weg",
+  "emoji": "🔴"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 45,
+   "label": "neutral",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 52,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 22,
+   "label": "ungünstig",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "none",
+  "label": "Kein eindeutiger Grund in den Nachrichten gefunden",
+  "headline": "Nebius Pushed Its $7-9 Billion ARR Target to “Perhaps in February or March,” per Ankur Crawford. Neocloud Delays Keep Spreading",
+  "source": "TIKR"
+ },
+ "begruendung": "CoreWeave, Inc. steigt um +14.2 % bei 2.1-fachem Handelsvolumen. In den aktuellen Nachrichten findet sich kein klarer Auslöser. Pro: Starkes Umsatzwachstum (+168 %). Contra: Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein. Gesamtbild: die Risiken überwiegen – eher Finger weg.",
+ "chancen": [
+  "Starkes Umsatzwachstum (+168 %)"
+ ],
+ "risiken": [
+  "Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein",
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie",
+  "Unternehmen schreibt Verluste",
+  "Hohe Verschuldung (Verschuldungsgrad 16.5×)"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": -28.0841,
+  "umsatzwachstum": 1.682,
+  "gewinnwachstum": null,
+  "marge": -0.2556,
+  "verschuldung": 1645.242,
+  "marktkap": 25385707520.0,
+  "kursziel_analysten": 106.3415,
+  "analysten": "buy",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "USD",
+  "beschreibung": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietary software and cloud services that deliver the automation and efficiency needed to manage complex artificial intelligence (AI) infrastructure at scale. It also offers data and storage solutions, such ",
+  "branche_median": {
+   "kgv": 26.0117,
+   "umsatzwachstum": 0.188,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 45.15,
+  "vortag": 39.55,
+  "rsi": 46.0,
+  "sma50": 56.2108,
+  "sma200": 84.4292,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 138.25,
+  "low52": 37.4,
+  "abstand_high52_pct": -67.3,
+  "rel_volumen": 2.13,
+  "volumen": 18668058.0,
+  "avg_volumen20": 58498640.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-25",
+ "news": [
+  {
+   "title": "Nebius Pushed Its $7-9 Billion ARR Target to “Perhaps in February or March,” per Ankur Crawford. Neocloud Delays Keep Spreading",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-pushed-7-9-billion-143709706.html",
+   "publisher": "TIKR",
+   "time": "2026-12-16T14:37:09+00:00"
+  },
+  {
+   "title": "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-gave-back-31-141453200.html",
+   "publisher": "Trefis",
+   "time": "2026-12-16T14:14:53+00:00"
+  },
+  {
+   "title": "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-down-42-2026-dead-094636679.html",
+   "publisher": "TIKR",
+   "time": "2026-12-16T09:46:36+00:00"
+  },
+  {
+   "title": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-dropped-nasdaq-100-heres-035701918.html",
+   "publisher": "Motley Fool",
+   "time": "2026-12-16T03:57:01+00:00"
+  },
+  {
+   "title": "KeyBanc’s $27 Target Says Applied Digital’s Selloff Went Too Far",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/keybanc-27-target-says-applied-011322406.html",
+   "publisher": "TIKR",
+   "time": "2026-12-16T01:13:22+00:00"
+  },
+  {
+   "title": "Stocks to Watch Recap: Oracle, Anthropic, Strategy",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/stocks-to-watch-oracle-astrazeneca-strategy-x8UsdGHsFBkcU5BgvwKR?siteid=yhoof2&yptr=yahoo",
+   "publisher": "The Wall Street Journal",
+   "time": "2026-12-15T22:05:10+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 45.15,
+  "change_pct": 14.16,
+  "rel_vol": 2.13,
+  "time": "2026-12-16T15:15:20.000152+00:00"
+ },
+ "pushed": true
+}

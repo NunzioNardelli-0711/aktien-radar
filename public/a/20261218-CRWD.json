@@ -1,0 +1,138 @@
+{
+ "id": "20261218-CRWD",
+ "symbol": "CRWD",
+ "name": "CrowdStrike Holdings, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500",
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-18T15:30:20.000132+00:00",
+ "price": 261.53,
+ "change_pct": 11.23,
+ "rel_vol": 2.02,
+ "score": 71,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 86,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 52,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "earnings",
+  "label": "Quartalszahlen / Prognose",
+  "headline": "Can BlackBerry Sustain Revenue Growth After Its 15% Q3 Increase?",
+  "source": "Zacks"
+ },
+ "begruendung": "CrowdStrike Holdings, Inc. steigt um +11.2 % bei 2.0-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Quartalszahlen / Prognose („Can BlackBerry Sustain Revenue Growth After Its 15% Q3 Increase?“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Sehr hoch bewertet: KGV 2180 vs. Branche 26. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+28 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Sehr hoch bewertet: KGV 2180 vs. Branche 26"
+ ],
+ "fundamental": {
+  "kgv": 2180.0833,
+  "kgv_erwartet": 157.5888,
+  "umsatzwachstum": 0.283,
+  "gewinnwachstum": null,
+  "marge": 0.0168,
+  "verschuldung": 13.834,
+  "marktkap": 269614350336.0,
+  "kursziel_analysten": 255.6187,
+  "analysten": "buy",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "USD",
+  "beschreibung": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, and data through a software as a service (SaaS) subscription-based model. The company offers corporate endpoint and cloud workload security, managed security, security and vulnerability management, IT",
+  "branche_median": {
+   "kgv": 26.0117,
+   "umsatzwachstum": 0.188,
+   "marge": 0.1599,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 261.53,
+  "vortag": 235.13,
+  "rsi": 58.6,
+  "sma50": 240.0708,
+  "sma200": 187.8166,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 286.99,
+  "low52": 85.68,
+  "abstand_high52_pct": -8.9,
+  "rel_volumen": 2.02,
+  "volumen": 4289168.0,
+  "avg_volumen20": 13739430.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-03-02",
+ "news": [
+  {
+   "title": "Michael Burry Is Shorting 2 Cybersecurity Giants, and 1 of Them Just Jumped 45% in a Month",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorting-2-cybersecurity-144936906.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-18T14:49:36+00:00"
+  },
+  {
+   "title": "Sundar Pichai Unveils Gemini Titanium, a “Frontier Cybersecurity Model.” Palo Alto Has a New Kind of Rival",
+   "url": "https://finance.yahoo.com/technology/ai/articles/sundar-pichai-unveils-gemini-titanium-142033371.html",
+   "publisher": "TIKR",
+   "time": "2026-12-18T14:20:33+00:00"
+  },
+  {
+   "title": "Can BlackBerry Sustain Revenue Growth After Its 15% Q3 Increase?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-sustain-revenue-growth-15-135200902.html",
+   "publisher": "Zacks",
+   "time": "2026-12-18T13:52:00+00:00"
+  },
+  {
+   "title": "Cybersecurity, AI Natives And Vertical Software Could Emerge As 2027 Winners, Says Wells Fargo — CRWD, PANW, ZS Targets Raised",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-ai-natives-vertical-software-121702229.html",
+   "publisher": "Stocktwits",
+   "time": "2026-12-18T12:17:02+00:00"
+  },
+  {
+   "title": "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling",
+   "url": "https://www.barrons.com/articles/microsoft-stock-palo-alto-crowdstrike-ai-selling-7b9b92f7?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-18T12:01:00+00:00"
+  },
+  {
+   "title": "3 Cybersecurity Stocks Investors May Be Searching After The Binance Hack",
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-investors-may-091450274.html",
+   "publisher": "Simply Wall St.",
+   "time": "2026-12-18T09:14:50+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 261.53,
+  "change_pct": 11.23,
+  "rel_vol": 2.02,
+  "time": "2026-12-18T15:30:20.000132+00:00"
+ },
+ "pushed": true
+}

@@ -1,0 +1,136 @@
+{
+ "id": "20261201-BE",
+ "symbol": "BE",
+ "name": "Bloom Energy Corporation",
+ "market": "US",
+ "indices": [
+  "S&P 500"
+ ],
+ "time": "2026-12-01T14:45:20.000140+00:00",
+ "price": 226.55,
+ "change_pct": 17.74,
+ "rel_vol": 4.18,
+ "score": 65,
+ "ampel": {
+  "farbe": "gruen",
+  "label": "interessant",
+  "emoji": "🟢"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 76,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 70,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 46,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "contract",
+  "label": "Großauftrag / Partnerschaft",
+  "headline": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
+  "source": "Investor's Business Daily"
+ },
+ "begruendung": "Bloom Energy Corporation steigt um +17.7 % bei 4.2-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Großauftrag / Partnerschaft („Bloom Energy Rockets On Huge SpaceX AI Data Center Order“). Pro: Deutlich erhöhtes Volumen (4.2× normal). Contra: Sehr hoch bewertet: KGV 139 vs. Branche 25. Gesamtbild: interessant – eine nähere Prüfung lohnt sich.",
+ "chancen": [
+  "Deutlich erhöhtes Volumen (4.2× normal)",
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Starkes Umsatzwachstum (+138 %)"
+ ],
+ "risiken": [
+  "Sehr hoch bewertet: KGV 139 vs. Branche 25"
+ ],
+ "fundamental": {
+  "kgv": 138.8243,
+  "kgv_erwartet": 42.7825,
+  "umsatzwachstum": 1.381,
+  "gewinnwachstum": null,
+  "marge": 0.1353,
+  "verschuldung": 141.948,
+  "marktkap": 67723124736.0,
+  "kursziel_analysten": 279.3077,
+  "analysten": "buy",
+  "sektor": "Industrials",
+  "branche": "Electrical Equipment & Parts",
+  "waehrung": "USD",
+  "beschreibung": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, an energy server platform to convert fuel, such as natural gas, biogas, hydrogen, or a blend of these fuels, into electricity through a non-combustion electrochemical process. The company also provide",
+  "branche_median": {
+   "kgv": 24.5841,
+   "umsatzwachstum": 0.1045,
+   "marge": 0.0865,
+   "verschuldung": 63.377,
+   "n": 116
+  }
+ },
+ "technik": {
+  "kurs": 226.55,
+  "vortag": 192.42,
+  "rsi": 59.5,
+  "sma50": 224.0234,
+  "sma200": 224.3474,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 351.28,
+  "low52": 75.7,
+  "abstand_high52_pct": -35.5,
+  "rel_volumen": 4.18,
+  "volumen": 11582356.0,
+  "avg_volumen20": 18494720.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-04",
+ "news": [
+  {
+   "title": "SpaceX and Bloom Energy are building a 4.3-gigawatt AI power plant",
+   "url": "https://finance.yahoo.com/video/spacex-and-bloom-energy-are-building-a-43-gigawatt-ai-power-plant-144432215.html",
+   "publisher": "Yahoo Finance Video",
+   "time": "2026-12-01T14:44:32+00:00"
+  },
+  {
+   "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
+   "url": "https://www.investors.com/news/bloom-energy-stock-rockets-spacex-ai-data-center-order-sp-500/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-01T14:35:22+00:00"
+  },
+  {
+   "title": "Bloom Energy Soars 13% on SpaceX’s 4.3GW Data Center Plan: Musk Eyes “8 to 10GW”",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-soars-13-spacex-143251353.html",
+   "publisher": "TIKR",
+   "time": "2026-12-01T14:32:51+00:00"
+  },
+  {
+   "title": "Bloom Energy Climbs 7% as Elon Musk’s SpaceX Taps It for 4.3 Gigawatts at Texas AI Campus; FuelCell Energy Rallies 7%, Plug Power Gains 3%",
+   "url": "https://finance.yahoo.com/technology/ai/articles/bloom-energy-climbs-7-elon-140601981.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-01T14:06:01+00:00"
+  },
+  {
+   "title": "Anthropic, Nvidia, Bloom Energy, Marvell, Cerebras, and More Stocks That Explain Today’s Market",
+   "url": "https://www.barrons.com/articles/stock-movers-e0a41580?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-01T13:57:00+00:00"
+  },
+  {
+   "title": "Bloom Energy Will Reach $7B in Annual Sales First—Even as NextEra Energy Holds a ~$127B Size Edge",
+   "url": "https://finance.yahoo.com/energy/articles/bloom-energy-reach-7b-annual-134520344.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-01T13:45:20+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 226.55,
+  "change_pct": 17.74,
+  "rel_vol": 4.18,
+  "time": "2026-12-01T14:45:20.000140+00:00"
+ },
+ "pushed": true
+}

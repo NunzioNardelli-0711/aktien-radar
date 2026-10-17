@@ -1,0 +1,140 @@
+{
+ "id": "20261203-PANW",
+ "symbol": "PANW",
+ "name": "Palo Alto Networks, Inc.",
+ "market": "US",
+ "indices": [
+  "S&P 500",
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-03T14:35:20.000128+00:00",
+ "price": 455.3,
+ "change_pct": 12.54,
+ "rel_vol": 2.13,
+ "score": 64,
+ "ampel": {
+  "farbe": "gelb",
+  "label": "beobachten",
+  "emoji": "🟡"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 51,
+   "label": "neutral",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 88,
+   "label": "chancenreich",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 52,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "none",
+  "label": "Kein eindeutiger Grund in den Nachrichten gefunden",
+  "headline": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+  "source": "Yahoo Finance"
+ },
+ "begruendung": "Palo Alto Networks, Inc. steigt um +12.5 % bei 2.1-fachem Handelsvolumen. In den aktuellen Nachrichten findet sich kein klarer Auslöser. Pro: Neues 52-Wochen-Hoch – kein Widerstand durch frühere Höchststände. Contra: Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein. Gesamtbild: gemischt – beobachten statt überstürzt handeln.",
+ "chancen": [
+  "Neues 52-Wochen-Hoch – kein Widerstand durch frühere Höchststände",
+  "Intakter Aufwärtstrend (50-Tage-Linie über 200-Tage-Linie)",
+  "Starkes Umsatzwachstum (+39 %)",
+  "Gewinn wächst stark (+21 %)",
+  "Geringe Verschuldung"
+ ],
+ "risiken": [
+  "Kein klarer Nachrichtenauslöser – Anstieg könnte spekulativ sein",
+  "Sehr hoch bewertet: KGV 798 vs. Branche 26"
+ ],
+ "fundamental": {
+  "kgv": 798.3859,
+  "kgv_erwartet": 92.4568,
+  "umsatzwachstum": 0.392,
+  "gewinnwachstum": 0.213,
+  "marge": 0.0365,
+  "verschuldung": 9.461,
+  "marktkap": 373620670464.0,
+  "kursziel_analysten": 413.6917,
+  "analysten": "buy",
+  "sektor": "Technology",
+  "branche": "Software - Infrastructure",
+  "waehrung": "USD",
+  "beschreibung": "Palo Alto Networks, Inc. provides cybersecurity solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan. It offers Prisma Access, a secure access service edge solution; Strata Cloud Manager, a network security management solution; and Prisma AIRS to protect customers' entire AI ecosystem. It provides a comprehensive cloud native application protection platform; and ",
+  "branche_median": {
+   "kgv": 25.8173,
+   "umsatzwachstum": 0.193,
+   "marge": 0.1636,
+   "verschuldung": 45.814,
+   "n": 111
+  }
+ },
+ "technik": {
+  "kurs": 455.3,
+  "vortag": 404.58,
+  "rsi": 73.5,
+  "sma50": 367.9372,
+  "sma200": 288.8144,
+  "ueber_sma50": true,
+  "ueber_sma200": true,
+  "high52": 432.33,
+  "low52": 139.57,
+  "abstand_high52_pct": 5.3,
+  "rel_volumen": 2.13,
+  "volumen": 2681649.0,
+  "avg_volumen20": 8388790.0,
+  "trend": "Aufwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-16",
+ "news": [
+  {
+   "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+   "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-03T10:25:36+00:00"
+  },
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq drop, crypto plunges amid encryption fears",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+   "publisher": "Yahoo Finance",
+   "time": "2026-12-03T09:18:40+00:00"
+  },
+  {
+   "title": "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
+   "publisher": "Investor's Business Daily",
+   "time": "2026-12-03T14:24:01+00:00"
+  },
+  {
+   "title": "Cybersecurity Stocks Rally on Calls to Action Over Encryption Crack",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/cybersecurity-stocks-rally-on-calls-to-action-over-encryption-crack-kzBpEbVIcn1isAXnivNt?siteid=yhoof2&yptr=yahoo",
+   "publisher": "The Wall Street Journal",
+   "time": "2026-12-03T13:14:27+00:00"
+  },
+  {
+   "title": "The Stock Market Has a New AI Threat It Can’t Ignore",
+   "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-130ca76a?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-03T12:51:00+00:00"
+  },
+  {
+   "title": "Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today’s Market",
+   "url": "https://www.barrons.com/articles/stock-movers-0e348fdd?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-03T12:41:00+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 455.3,
+  "change_pct": 12.54,
+  "rel_vol": 2.13,
+  "time": "2026-12-03T14:35:20.000128+00:00"
+ },
+ "pushed": true
+}

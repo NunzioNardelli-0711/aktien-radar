@@ -1,0 +1,135 @@
+{
+ "id": "20261201-NBIS",
+ "symbol": "NBIS",
+ "name": "Nebius Group N.V.",
+ "market": "US",
+ "indices": [
+  "Nasdaq 100"
+ ],
+ "time": "2026-12-01T15:35:20.000136+00:00",
+ "price": 104.94,
+ "change_pct": 10.08,
+ "rel_vol": 2.03,
+ "score": 61,
+ "ampel": {
+  "farbe": "gelb",
+  "label": "beobachten",
+  "emoji": "🟡"
+ },
+ "horizonte": {
+  "kurzfristig": {
+   "score": 72,
+   "label": "chancenreich",
+   "zeitraum": "Tage"
+  },
+  "mittelfristig": {
+   "score": 52,
+   "label": "neutral",
+   "zeitraum": "Wochen bis Monate"
+  },
+  "langfristig": {
+   "score": 60,
+   "label": "neutral",
+   "zeitraum": "Jahre"
+  }
+ },
+ "grund": {
+  "key": "contract",
+  "label": "Großauftrag / Partnerschaft",
+  "headline": "Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",
+  "source": "Stocktwits"
+ },
+ "begruendung": "Nebius Group N.V. steigt um +10.1 % bei 2.0-fachem Handelsvolumen. Wahrscheinlicher Auslöser: Großauftrag / Partnerschaft („Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners“). Pro: Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge. Contra: Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie. Gesamtbild: gemischt – beobachten statt überstürzt handeln.",
+ "chancen": [
+  "Fundamentaler Auslöser – solche Anstiege halten öfter als reine Stimmungssprünge",
+  "Starkes Umsatzwachstum (+571 %)"
+ ],
+ "risiken": [
+  "Langfristiger Abwärtstrend – Kurs trotz Sprung unter der 200-Tage-Linie"
+ ],
+ "fundamental": {
+  "kgv": null,
+  "kgv_erwartet": -34.5615,
+  "umsatzwachstum": 5.713,
+  "gewinnwachstum": null,
+  "marge": 0.0568,
+  "verschuldung": 130.875,
+  "marktkap": 30816262144.0,
+  "kursziel_analysten": 231.6,
+  "analysten": "buy",
+  "sektor": "Communication Services",
+  "branche": "Internet Content & Information",
+  "waehrung": "USD",
+  "beschreibung": "Nebius Group N.V., a technology company, engages in building full-stack infrastructure to service the global AI industry in the United States, the United Kingdom, and internationally. It offers Nebius builds full-stack infrastructure for AI, including large-scale GPU clusters, cloud platforms, and tools and services for developers. The company also provides TripleTen, an edtech platform for re-ski",
+  "branche_median": {
+   "kgv": 16.7876,
+   "umsatzwachstum": 0.083,
+   "marge": 0.0919,
+   "verschuldung": 59.88,
+   "n": 34
+  }
+ },
+ "technik": {
+  "kurs": 104.94,
+  "vortag": 95.33,
+  "rsi": 43.3,
+  "sma50": 168.9884,
+  "sma200": 179.7764,
+  "ueber_sma50": false,
+  "ueber_sma200": false,
+  "high52": 299.86,
+  "low52": 73.52,
+  "abstand_high52_pct": -65.0,
+  "rel_volumen": 2.03,
+  "volumen": 11542775.0,
+  "avg_volumen20": 34002225.0,
+  "trend": "Abwärtstrend"
+ },
+ "naechste_zahlen": "2027-02-11",
+ "news": [
+  {
+   "title": "NVIDIA Rises 4% Despite Michael Burry’s Warning on Falling AI Chip Rental Prices; AMD Gains 3%, Broadcom Advances 2%",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rises-4-despite-michael-140910722.html",
+   "publisher": "24/7 Wall St.",
+   "time": "2026-12-01T14:09:10+00:00"
+  },
+  {
+   "title": "Nebius' $7B-Plus ARR Ambition: Is Capacity Expansion on Track?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nebius-7b-plus-arr-ambition-125000146.html",
+   "publisher": "Zacks",
+   "time": "2026-12-01T12:50:00+00:00"
+  },
+  {
+   "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers",
+   "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-011f23e6?siteid=yhoof2&yptr=yahoo",
+   "publisher": "Barrons.com",
+   "time": "2026-12-01T12:34:00+00:00"
+  },
+  {
+   "title": "Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nebius-expands-enterprise-ai-cloud-122013213.html",
+   "publisher": "Stocktwits",
+   "time": "2026-12-01T12:20:13+00:00"
+  },
+  {
+   "title": "5 Stocks That Will Go To The Moon in 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-moon-2027-120251274.html",
+   "publisher": "Insider Monkey",
+   "time": "2026-12-01T12:02:51+00:00"
+  },
+  {
+   "title": "Nebius Expands Global AI Cloud Partner Network to Broaden Enterprise Access to NVIDIA Computing Infrastructure",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nebius-expands-global-ai-cloud-115203969.html",
+   "publisher": "InvestorsHub",
+   "time": "2026-12-01T11:52:03+00:00"
+  }
+ ],
+ "disclaimer": "Automatisch erstellte, regelbasierte Einschätzung auf Basis öffentlicher, ggf. verzögerter Daten. Keine Anlageberatung und keine Kaufempfehlung – die Entscheidung und das Risiko liegen bei dir.",
+ "live": {
+  "price": 104.94,
+  "change_pct": 10.08,
+  "rel_vol": 2.03,
+  "time": "2026-12-01T15:35:20.000136+00:00"
+ },
+ "pushed": true
+}
