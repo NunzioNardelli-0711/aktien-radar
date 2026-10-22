@@ -1,0 +1,22 @@
+{
+ "errors": [],
+ "phase": "closed",
+ "last_cycle": "2027-01-01T20:17:53.520480+00:00",
+ "message": "Heute kein US-Handel (NYSE holiday: New Year's Day)",
+ "ok": true,
+ "date": "2026-12-31",
+ "watch": 25,
+ "entries_triggered": 10,
+ "orb_hits": 135,
+ "orb_last": "2026-12-31T20:20:45.000127+00:00",
+ "setups_date": "2026-12-31",
+ "universe_updated": "2026-12-30T12:36:04.700317+00:00",
+ "universe_size": 5894,
+ "cycle_seconds": 0.0,
+ "app_url": "https://nunzionardelli-0711.github.io/aktien-radar/",
+ "version": "1.0.0",
+ "calendar_years": [
+  2026,
+  2027
+ ]
+}

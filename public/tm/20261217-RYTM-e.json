@@ -1,0 +1,565 @@
+{
+ "created_by": "trader-timemachine",
+ "created_at": "2026-12-17T19:05:45Z",
+ "source": "yahoo",
+ "data": {
+  "symbol": "RYTM",
+  "interval": "5m",
+  "range": "60d",
+  "last_bar": "2026-12-17 14:00 ET",
+  "dropped": {
+   "no_price": 97,
+   "off_grid": 1,
+   "not_complete": 0,
+   "outside_hours": 0
+  },
+  "short_sessions_left_out": [
+   {
+    "date": "2026-09-25",
+    "bars": 76
+   },
+   {
+    "date": "2026-09-30",
+    "bars": 77
+   },
+   {
+    "date": "2026-10-02",
+    "bars": 75
+   },
+   {
+    "date": "2026-10-06",
+    "bars": 77
+   },
+   {
+    "date": "2026-10-07",
+    "bars": 77
+   },
+   {
+    "date": "2026-10-12",
+    "bars": 77
+   },
+   {
+    "date": "2026-10-13",
+    "bars": 73
+   },
+   {
+    "date": "2026-10-14",
+    "bars": 76
+   },
+   {
+    "date": "2026-10-15",
+    "bars": 73
+   },
+   {
+    "date": "2026-10-16",
+    "bars": 70
+   },
+   {
+    "date": "2026-10-19",
+    "bars": 70
+   },
+   {
+    "date": "2026-10-20",
+    "bars": 75
+   },
+   {
+    "date": "2026-10-21",
+    "bars": 72
+   },
+   {
+    "date": "2026-10-22",
+    "bars": 74
+   },
+   {
+    "date": "2026-10-23",
+    "bars": 73
+   },
+   {
+    "date": "2026-10-26",
+    "bars": 73
+   },
+   {
+    "date": "2026-10-27",
+    "bars": 76
+   },
+   {
+    "date": "2026-10-28",
+    "bars": 75
+   },
+   {
+    "date": "2026-10-29",
+    "bars": 77
+   },
+   {
+    "date": "2026-10-30",
+    "bars": 72
+   },
+   {
+    "date": "2026-11-09",
+    "bars": 77
+   },
+   {
+    "date": "2026-11-10",
+    "bars": 74
+   },
+   {
+    "date": "2026-11-11",
+    "bars": 76
+   },
+   {
+    "date": "2026-11-19",
+    "bars": 75
+   },
+   {
+    "date": "2026-11-24",
+    "bars": 77
+   },
+   {
+    "date": "2026-11-27",
+    "bars": 41
+   },
+   {
+    "date": "2026-12-03",
+    "bars": 74
+   },
+   {
+    "date": "2026-12-08",
+    "bars": 77
+   },
+   {
+    "date": "2026-12-09",
+    "bars": 77
+   },
+   {
+    "date": "2026-12-10",
+    "bars": 76
+   },
+   {
+    "date": "2026-12-11",
+    "bars": 75
+   }
+  ]
+ },
+ "plan": {
+  "symbol": "RYTM",
+  "side": "buy",
+  "date": "2026-12-17",
+  "setup": "orb",
+  "entry": 128.12,
+  "entry_time": "2:00 PM",
+  "entry_bar": 53,
+  "stop": 127.6,
+  "target": 128.64,
+  "risk_per_share": 0.52,
+  "target_r": 1.0,
+  "opening_range": {
+   "minutes": 15
+  },
+  "stop_rule": "pct",
+  "interval": "5m",
+  "flat_by": "15:55",
+  "from": "aktien-radar"
+ },
+ "mc": {
+  "replays": 10000,
+  "seed": 19,
+  "window": 2,
+  "bars_left": 23,
+  "p_target": 0.5192,
+  "p_stop": 0.4806,
+  "p_neither": 0.0002,
+  "p_green": 0.5193,
+  "median_close": 128.38,
+  "p5_close": 125.17,
+  "p95_close": 132.32,
+  "avg_R": 0.039,
+  "r_at_target": 1.0,
+  "band_paths": 2000,
+  "bands": [
+   [
+    128.12,
+    128.12,
+    128.12,
+    128.12,
+    128.12
+   ],
+   [
+    127.53,
+    127.99,
+    128.14,
+    128.37,
+    128.86
+   ],
+   [
+    127.29,
+    127.87,
+    128.17,
+    128.47,
+    129.04
+   ],
+   [
+    127.04,
+    127.76,
+    128.16,
+    128.57,
+    129.21
+   ],
+   [
+    126.89,
+    127.7,
+    128.17,
+    128.63,
+    129.35
+   ],
+   [
+    126.85,
+    127.66,
+    128.18,
+    128.71,
+    129.5
+   ],
+   [
+    126.72,
+    127.66,
+    128.21,
+    128.77,
+    129.69
+   ],
+   [
+    126.71,
+    127.61,
+    128.23,
+    128.83,
+    129.85
+   ],
+   [
+    126.6,
+    127.62,
+    128.26,
+    128.89,
+    129.97
+   ],
+   [
+    126.46,
+    127.59,
+    128.26,
+    128.93,
+    130.03
+   ],
+   [
+    126.34,
+    127.48,
+    128.2,
+    128.92,
+    130.04
+   ],
+   [
+    126.22,
+    127.4,
+    128.16,
+    128.92,
+    130.11
+   ],
+   [
+    126.07,
+    127.33,
+    128.17,
+    128.97,
+    130.15
+   ],
+   [
+    126.0,
+    127.29,
+    128.17,
+    129.06,
+    130.31
+   ],
+   [
+    125.9,
+    127.25,
+    128.22,
+    129.13,
+    130.41
+   ],
+   [
+    125.92,
+    127.29,
+    128.27,
+    129.21,
+    130.54
+   ],
+   [
+    125.91,
+    127.32,
+    128.31,
+    129.32,
+    130.73
+   ],
+   [
+    125.83,
+    127.35,
+    128.4,
+    129.41,
+    130.95
+   ],
+   [
+    125.83,
+    127.34,
+    128.41,
+    129.44,
+    131.08
+   ],
+   [
+    125.73,
+    127.29,
+    128.44,
+    129.47,
+    131.19
+   ],
+   [
+    125.78,
+    127.29,
+    128.43,
+    129.52,
+    131.18
+   ],
+   [
+    125.56,
+    127.24,
+    128.38,
+    129.57,
+    131.27
+   ],
+   [
+    125.49,
+    127.18,
+    128.36,
+    129.63,
+    131.5
+   ],
+   [
+    125.32,
+    127.07,
+    128.39,
+    129.74,
+    132.03
+   ]
+  ],
+  "hist": {
+   "lo": 123.85,
+   "hi": 141.83,
+   "bins": [
+    232,
+    333,
+    600,
+    937,
+    1338,
+    1461,
+    1524,
+    1178,
+    850,
+    610,
+    328,
+    191,
+    82,
+    40,
+    23,
+    9,
+    2,
+    3,
+    8,
+    14,
+    10,
+    20,
+    38,
+    37
+   ]
+  },
+  "until": "15:55",
+  "pool_sessions": 28,
+  "pool_from": "2026-09-24",
+  "pool_to": "2026-12-16",
+  "band_times": [
+   "14:00",
+   "14:05",
+   "14:10",
+   "14:15",
+   "14:20",
+   "14:25",
+   "14:30",
+   "14:35",
+   "14:40",
+   "14:45",
+   "14:50",
+   "14:55",
+   "15:00",
+   "15:05",
+   "15:10",
+   "15:15",
+   "15:20",
+   "15:25",
+   "15:30",
+   "15:35",
+   "15:40",
+   "15:45",
+   "15:50",
+   "15:55"
+  ]
+ },
+ "history": {
+  "sessions": 28,
+  "triggered": 12,
+  "target": 6,
+  "stop": 5,
+  "close": 1,
+  "green": 7,
+  "avg_R": 0.106,
+  "rule": {
+   "setup": "orb",
+   "or_minutes": 15,
+   "stop_rule": "pct",
+   "target_r": 1.0,
+   "stop_pct": 0.4059
+  },
+  "trades": [
+   {
+    "date": "2026-09-28",
+    "time": "3:35 PM",
+    "entry": 99.15,
+    "stop": 98.74,
+    "target": 99.56,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-09",
+    "time": "9:55 AM",
+    "entry": 91.99,
+    "stop": 91.61,
+    "target": 92.37,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-03",
+    "time": "3:50 PM",
+    "entry": 88.36,
+    "stop": 88.0,
+    "target": 88.72,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-04",
+    "time": "10:30 AM",
+    "entry": 87.91,
+    "stop": 87.55,
+    "target": 88.27,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-06",
+    "time": "11:00 AM",
+    "entry": 108.0,
+    "stop": 107.56,
+    "target": 108.44,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-13",
+    "time": "11:45 AM",
+    "entry": 111.55,
+    "stop": 111.09,
+    "target": 112.01,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-17",
+    "time": "11:55 AM",
+    "entry": 109.5,
+    "stop": 109.05,
+    "target": 109.95,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-18",
+    "time": "10:00 AM",
+    "entry": 116.99,
+    "stop": 116.51,
+    "target": 117.47,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-25",
+    "time": "1:15 PM",
+    "entry": 118.57,
+    "stop": 118.08,
+    "target": 119.06,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-12-01",
+    "time": "10:40 AM",
+    "entry": 118.47,
+    "stop": 117.98,
+    "target": 118.96,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-12-15",
+    "time": "3:50 PM",
+    "entry": 127.6,
+    "stop": 127.08,
+    "target": 128.12,
+    "outcome": "close",
+    "R": 0.27
+   },
+   {
+    "date": "2026-12-16",
+    "time": "10:25 AM",
+    "entry": 127.91,
+    "stop": 127.39,
+    "target": 128.43,
+    "outcome": "target",
+    "R": 1.0
+   }
+  ]
+ },
+ "verdict": "Close to a coin flip: target first 51.9 % vs stop first 48.1 %.",
+ "verdict_notes": [],
+ "warnings": [],
+ "note": "A simulation built from RYTM's own last 28 full sessions. It is not a prediction: earnings, news and halts can do things those sessions never did. Same seed, same numbers.",
+ "summary": {
+  "id": "20261217-RYTM-e",
+  "p_target": 0.5192,
+  "p_stop": 0.4806,
+  "p_neither": 0.0002,
+  "p_green": 0.5193,
+  "avg_R": 0.039,
+  "median_close": 128.38,
+  "p5_close": 125.17,
+  "p95_close": 132.32,
+  "until": "15:55",
+  "replays": 10000,
+  "pool_sessions": 28,
+  "verdict": "Etwa ein Münzwurf",
+  "verdict_en": "Close to a coin flip: target first 51.9 % vs stop first 48.1 %.",
+  "history": {
+   "sessions": 28,
+   "triggered": 12,
+   "target": 6,
+   "stop": 5,
+   "close": 1,
+   "avg_R": 0.106
+  }
+ },
+ "kind": "e",
+ "disclaimer": "Regelbasierte Signale aus freien, teils verzögerten Daten. Keine Anlageberatung, es wird nichts gekauft. Daytrading verliert bei den meisten Menschen Geld."
+}

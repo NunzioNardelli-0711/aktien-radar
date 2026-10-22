@@ -1,0 +1,1000 @@
+{
+ "date": "2026-12-31",
+ "updated": "2026-12-31T20:41:12.299631+00:00",
+ "items": [
+  {
+   "symbol": "BB",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:55 schloss bei 14,85 $ über dem Spannen-Hoch 14,83 $",
+   "level": 14.83,
+   "opening_range": {
+    "high": 14.83,
+    "low": 14.27
+   },
+   "last": {
+    "bar_start": "09:55",
+    "close": 14.85,
+    "vs_level_pct": 0.17
+   },
+   "checked": "2026-12-31T15:00:45.000208+00:00",
+   "bars": 6,
+   "trigger": {
+    "time_et": "10:00",
+    "time_berlin": "16:00",
+    "bar_start": "09:55",
+    "price": 14.85,
+    "pct_over": 0.17,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 14.85,
+    "stop": 14.55,
+    "target": 15.15,
+    "entry_time": "10:00 AM",
+    "risk_per_share": 0.3,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261231-BB-e",
+    "p_target": 0.48,
+    "p_stop": 0.4174,
+    "p_neither": 0.1026,
+    "p_green": 0.5335,
+    "avg_R": 0.064,
+    "median_close": 14.9,
+    "p5_close": 14.23,
+    "p95_close": 15.63,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 57,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 48.0 % vs stop first 41.7 %.",
+    "history": {
+     "sessions": 57,
+     "triggered": 35,
+     "target": 11,
+     "stop": 13,
+     "close": 11,
+     "avg_R": -0.084
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "BlackBerry Limited",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CRWD",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 276,41 $ über dem Spannen-Hoch 275,88 $",
+   "level": 275.88,
+   "opening_range": {
+    "high": 275.88,
+    "low": 270.38
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 276.41,
+    "vs_level_pct": 0.19
+   },
+   "checked": "2026-12-31T14:50:45.000182+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 276.41,
+    "pct_over": 0.19,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 276.41,
+    "stop": 273.13,
+    "target": 279.69,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 3.28,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261231-CRWD-e",
+    "p_target": 0.5294,
+    "p_stop": 0.4691,
+    "p_neither": 0.0015,
+    "p_green": 0.5298,
+    "avg_R": 0.06,
+    "median_close": 276.31,
+    "p5_close": 263.86,
+    "p95_close": 289.28,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 57,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 52.9 % vs stop first 46.9 %.",
+    "history": {
+     "sessions": 57,
+     "triggered": 29,
+     "target": 12,
+     "stop": 8,
+     "close": 9,
+     "avg_R": 0.079
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "CrowdStrike Holdings, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "FTNT",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 217,10 $ über dem Spannen-Hoch 216,61 $",
+   "level": 216.61,
+   "opening_range": {
+    "high": 216.61,
+    "low": 213.14
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 217.1,
+    "vs_level_pct": 0.23
+   },
+   "checked": "2026-12-31T14:50:45.000182+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 217.1,
+    "pct_over": 0.23,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 217.1,
+    "stop": 214.87,
+    "target": 219.33,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 2.23,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261231-FTNT-e",
+    "p_target": 0.5342,
+    "p_stop": 0.4611,
+    "p_neither": 0.0047,
+    "p_green": 0.5363,
+    "avg_R": 0.073,
+    "median_close": 217.03,
+    "p5_close": 209.3,
+    "p95_close": 225.05,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 57,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 53.4 % vs stop first 46.1 %.",
+    "history": {
+     "sessions": 57,
+     "triggered": 33,
+     "target": 11,
+     "stop": 8,
+     "close": 14,
+     "avg_R": 0.098
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Fortinet, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NET",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 420,72 $ über dem Spannen-Hoch 420,19 $",
+   "level": 420.19,
+   "opening_range": {
+    "high": 420.19,
+    "low": 413.0
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 420.72,
+    "vs_level_pct": 0.13
+   },
+   "checked": "2026-12-31T14:50:45.000182+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 420.72,
+    "pct_over": 0.13,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 420.72,
+    "stop": 416.59,
+    "target": 424.85,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 4.13,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261231-NET-e",
+    "p_target": 0.5069,
+    "p_stop": 0.4931,
+    "p_neither": 0.0,
+    "p_green": 0.5069,
+    "avg_R": 0.014,
+    "median_close": 419.52,
+    "p5_close": 399.41,
+    "p95_close": 441.28,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 57,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 50.7 % vs stop first 49.3 %.",
+    "history": {
+     "sessions": 57,
+     "triggered": 29,
+     "target": 10,
+     "stop": 8,
+     "close": 11,
+     "avg_R": 0.02
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Cloudflare, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "OKTA",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 256,59 $ über dem Spannen-Hoch 255,17 $",
+   "level": 255.17,
+   "opening_range": {
+    "high": 255.17,
+    "low": 250.34
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 256.59,
+    "vs_level_pct": 0.56
+   },
+   "checked": "2026-12-31T14:50:45.000182+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 256.59,
+    "pct_over": 0.56,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 256.59,
+    "stop": 252.75,
+    "target": 260.43,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 3.84,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261231-OKTA-e",
+    "p_target": 0.5569,
+    "p_stop": 0.439,
+    "p_neither": 0.0041,
+    "p_green": 0.5594,
+    "avg_R": 0.118,
+    "median_close": 256.28,
+    "p5_close": 242.75,
+    "p95_close": 270.39,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 57,
+    "verdict": "Tendenz zum Ziel",
+    "verdict_en": "Leans toward the target: target first 55.7 % vs stop first 43.9 %.",
+    "history": {
+     "sessions": 57,
+     "triggered": 30,
+     "target": 13,
+     "stop": 8,
+     "close": 9,
+     "avg_R": 0.186
+    }
+   },
+   "pushed": true,
+   "name": "Okta, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PANW",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 530,41 $ über dem Spannen-Hoch 528,99 $",
+   "level": 528.99,
+   "opening_range": {
+    "high": 528.99,
+    "low": 521.01
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 530.41,
+    "vs_level_pct": 0.27
+   },
+   "checked": "2026-12-31T14:50:45.000182+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 530.41,
+    "pct_over": 0.27,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 530.41,
+    "stop": 525.0,
+    "target": 535.82,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 5.41,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261231-PANW-e",
+    "p_target": 0.5643,
+    "p_stop": 0.435,
+    "p_neither": 0.0007,
+    "p_green": 0.5648,
+    "avg_R": 0.129,
+    "median_close": 530.42,
+    "p5_close": 508.5,
+    "p95_close": 553.01,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 57,
+    "verdict": "Tendenz zum Ziel",
+    "verdict_en": "Leans toward the target: target first 56.4 % vs stop first 43.5 %.",
+    "history": {
+     "sessions": 57,
+     "triggered": 29,
+     "target": 9,
+     "stop": 11,
+     "close": 9,
+     "avg_R": -0.078
+    }
+   },
+   "pushed": true,
+   "name": "Palo Alto Networks, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "RBLX",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 79,15 $ über dem Spannen-Hoch 79,00 $",
+   "level": 79.0,
+   "opening_range": {
+    "high": 79.0,
+    "low": 78.29
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 79.15,
+    "vs_level_pct": 0.19
+   },
+   "checked": "2026-12-31T14:50:45.000182+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 79.15,
+    "pct_over": 0.19,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 79.15,
+    "stop": 78.64,
+    "target": 79.66,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 0.51,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261231-RBLX-e",
+    "p_target": 0.5004,
+    "p_stop": 0.4996,
+    "p_neither": 0.0,
+    "p_green": 0.5004,
+    "avg_R": 0.001,
+    "median_close": 79.37,
+    "p5_close": 75.78,
+    "p95_close": 83.14,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 57,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 50.0 % vs stop first 50.0 %.",
+    "history": {
+     "sessions": 57,
+     "triggered": 35,
+     "target": 16,
+     "stop": 14,
+     "close": 5,
+     "avg_R": 0.11
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Roblox Corporation",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "S",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:55 schloss bei 39,92 $ über dem Spannen-Hoch 39,86 $",
+   "level": 39.86,
+   "opening_range": {
+    "high": 39.86,
+    "low": 38.62
+   },
+   "last": {
+    "bar_start": "09:55",
+    "close": 39.92,
+    "vs_level_pct": 0.14
+   },
+   "checked": "2026-12-31T15:00:45.000208+00:00",
+   "bars": 6,
+   "trigger": {
+    "time_et": "10:00",
+    "time_berlin": "16:00",
+    "bar_start": "09:55",
+    "price": 39.92,
+    "pct_over": 0.14,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 39.92,
+    "stop": 39.24,
+    "target": 40.6,
+    "entry_time": "10:00 AM",
+    "risk_per_share": 0.68,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261231-S-e",
+    "p_target": 0.4892,
+    "p_stop": 0.4316,
+    "p_neither": 0.0792,
+    "p_green": 0.5253,
+    "avg_R": 0.053,
+    "median_close": 39.92,
+    "p5_close": 38.28,
+    "p95_close": 41.61,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 57,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 48.9 % vs stop first 43.2 %.",
+    "history": {
+     "sessions": 57,
+     "triggered": 32,
+     "target": 14,
+     "stop": 11,
+     "close": 7,
+     "avg_R": 0.045
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "SentinelOne, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SNOW",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 313,35 $ über dem Spannen-Hoch 311,93 $",
+   "level": 311.93,
+   "opening_range": {
+    "high": 311.93,
+    "low": 308.26
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 313.35,
+    "vs_level_pct": 0.45
+   },
+   "checked": "2026-12-31T14:50:45.000182+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 313.35,
+    "pct_over": 0.45,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 313.35,
+    "stop": 310.09,
+    "target": 316.61,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 3.26,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261231-SNOW-e",
+    "p_target": 0.4733,
+    "p_stop": 0.5259,
+    "p_neither": 0.0008,
+    "p_green": 0.4738,
+    "avg_R": -0.053,
+    "median_close": 311.92,
+    "p5_close": 299.27,
+    "p95_close": 325.39,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 57,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 47.3 % vs stop first 52.6 %.",
+    "history": {
+     "sessions": 57,
+     "triggered": 32,
+     "target": 9,
+     "stop": 12,
+     "close": 11,
+     "avg_R": -0.131
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Snowflake Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ZS",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 308,99 $ über dem Spannen-Hoch 307,82 $",
+   "level": 307.82,
+   "opening_range": {
+    "high": 307.82,
+    "low": 302.0
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 308.99,
+    "vs_level_pct": 0.38
+   },
+   "checked": "2026-12-31T14:50:45.000182+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 308.99,
+    "pct_over": 0.38,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 308.99,
+    "stop": 304.91,
+    "target": 313.07,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 4.08,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261231-ZS-e",
+    "p_target": 0.4853,
+    "p_stop": 0.5088,
+    "p_neither": 0.0059,
+    "p_green": 0.4879,
+    "avg_R": -0.024,
+    "median_close": 308.86,
+    "p5_close": 294.55,
+    "p95_close": 322.96,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 56,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 48.5 % vs stop first 50.9 %.",
+    "history": {
+     "sessions": 56,
+     "triggered": 30,
+     "target": 10,
+     "stop": 8,
+     "close": 12,
+     "avg_R": 0.042
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Zscaler, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ABT",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 111,35 $ bis 15:30 ET",
+   "level": 111.35,
+   "opening_range": {
+    "high": 111.35,
+    "low": 110.39
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 110.14,
+    "vs_level_pct": -1.09
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Abbott Laboratories",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AKAM",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 125,48 $ bis 15:30 ET",
+   "level": 125.48,
+   "opening_range": {
+    "high": 125.48,
+    "low": 123.15
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 122.8,
+    "vs_level_pct": -2.14
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Akamai Technologies, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BRK.B",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 590,48 $ bis 15:30 ET",
+   "level": 590.48,
+   "opening_range": {
+    "high": 590.48,
+    "low": 588.21
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 586.64,
+    "vs_level_pct": -0.65
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Berkshire Hathaway Inc. New",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CHKP",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 195,83 $ bis 15:30 ET",
+   "level": 195.83,
+   "opening_range": {
+    "high": 195.83,
+    "low": 193.49
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 192.28,
+    "vs_level_pct": -1.81
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Check Point Software Technologies Ltd.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CSCO",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 137,31 $ bis 15:30 ET",
+   "level": 137.31,
+   "opening_range": {
+    "high": 137.31,
+    "low": 136.53
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 134.58,
+    "vs_level_pct": -1.99
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Cisco Systems, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "CVLT",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 203,10 $ bis 15:30 ET",
+   "level": 203.1,
+   "opening_range": {
+    "high": 203.1,
+    "low": 197.97
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 199.39,
+    "vs_level_pct": -1.83
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Commvault Systems, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "DT",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 55,94 $ bis 15:30 ET",
+   "level": 55.94,
+   "opening_range": {
+    "high": 55.94,
+    "low": 55.34
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 54.81,
+    "vs_level_pct": -2.03
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Dynatrace, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "GD",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 382,15 $ bis 15:30 ET",
+   "level": 382.15,
+   "opening_range": {
+    "high": 382.15,
+    "low": 380.11
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 379.47,
+    "vs_level_pct": -0.7
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "General Dynamics Corporation",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "GEN",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 35,13 $ bis 15:30 ET",
+   "level": 35.13,
+   "opening_range": {
+    "high": 35.13,
+    "low": 34.52
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 34.51,
+    "vs_level_pct": -1.79
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Gen Digital Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MRNA",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 262,65 $ bis 15:30 ET",
+   "level": 262.65,
+   "opening_range": {
+    "high": 262.65,
+    "low": 256.34
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 254.79,
+    "vs_level_pct": -2.99
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Moderna, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NTSK",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 45,19 $ bis 15:30 ET",
+   "level": 45.19,
+   "opening_range": {
+    "high": 45.19,
+    "low": 43.63
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 43.79,
+    "vs_level_pct": -3.11
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Netskope, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PLTR",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 215,20 $ bis 15:30 ET",
+   "level": 215.2,
+   "opening_range": {
+    "high": 215.2,
+    "low": 212.66
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 211.02,
+    "vs_level_pct": -1.94
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Palantir Technologies Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "QLYS",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 258,20 $ bis 15:30 ET",
+   "level": 258.2,
+   "opening_range": {
+    "high": 258.2,
+    "low": 253.09
+   },
+   "last": {
+    "bar_start": "15:30",
+    "close": 250.24,
+    "vs_level_pct": -3.08
+   },
+   "checked": "2026-12-31T20:35:45.000157+00:00",
+   "bars": 71,
+   "name": "Qualys, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "RBRK",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 170,59 $ bis 15:30 ET",
+   "level": 170.59,
+   "opening_range": {
+    "high": 170.59,
+    "low": 163.81
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 167.87,
+    "vs_level_pct": -1.6
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Rubrik, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TENB",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 63,04 $ bis 15:30 ET",
+   "level": 63.04,
+   "opening_range": {
+    "high": 63.04,
+    "low": 61.6
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 61.71,
+    "vs_level_pct": -2.11
+   },
+   "checked": "2026-12-31T20:30:45.000130+00:00",
+   "bars": 72,
+   "name": "Tenable Holdings, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  }
+ ],
+ "window": [
+  "09:45",
+  "15:30"
+ ],
+ "plan_rule": "Stop = Mitte der Eröffnungsspanne, Ziel = 1R, glatt bis 15:55 ET",
+ "disclaimer": "Regelbasierte Signale aus freien, teils verzögerten Daten. Keine Anlageberatung, es wird nichts gekauft. Daytrading verliert bei den meisten Menschen Geld."
+}

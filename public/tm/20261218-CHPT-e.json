@@ -1,0 +1,697 @@
+{
+ "created_by": "trader-timemachine",
+ "created_at": "2026-12-18T18:05:45Z",
+ "source": "yahoo",
+ "data": {
+  "symbol": "CHPT",
+  "interval": "5m",
+  "range": "60d",
+  "last_bar": "2026-12-18 13:00 ET",
+  "dropped": {
+   "no_price": 10,
+   "off_grid": 1,
+   "not_complete": 0,
+   "outside_hours": 0
+  },
+  "short_sessions_left_out": [
+   {
+    "date": "2026-10-13",
+    "bars": 77
+   },
+   {
+    "date": "2026-10-19",
+    "bars": 77
+   },
+   {
+    "date": "2026-10-29",
+    "bars": 77
+   },
+   {
+    "date": "2026-11-10",
+    "bars": 77
+   },
+   {
+    "date": "2026-11-11",
+    "bars": 77
+   },
+   {
+    "date": "2026-11-27",
+    "bars": 41
+   },
+   {
+    "date": "2026-11-30",
+    "bars": 77
+   },
+   {
+    "date": "2026-12-16",
+    "bars": 77
+   }
+  ]
+ },
+ "plan": {
+  "symbol": "CHPT",
+  "side": "buy",
+  "date": "2026-12-18",
+  "setup": "orb",
+  "entry": 10.93,
+  "entry_time": "1:05 PM",
+  "entry_bar": 42,
+  "stop": 10.5,
+  "target": 11.36,
+  "risk_per_share": 0.43,
+  "target_r": 1.0,
+  "opening_range": {
+   "minutes": 15
+  },
+  "stop_rule": "or_mid",
+  "interval": "5m",
+  "flat_by": "15:55",
+  "from": "aktien-radar"
+ },
+ "mc": {
+  "replays": 10000,
+  "seed": 19,
+  "window": 2,
+  "bars_left": 34,
+  "p_target": 0.0951,
+  "p_stop": 0.0796,
+  "p_neither": 0.8253,
+  "p_green": 0.4925,
+  "median_close": 10.92,
+  "p5_close": 10.53,
+  "p95_close": 11.36,
+  "avg_R": -0.0,
+  "r_at_target": 1.0,
+  "band_paths": 2000,
+  "bands": [
+   [
+    10.93,
+    10.93,
+    10.93,
+    10.93,
+    10.93
+   ],
+   [
+    10.85,
+    10.9,
+    10.93,
+    10.95,
+    10.99
+   ],
+   [
+    10.83,
+    10.89,
+    10.93,
+    10.96,
+    11.03
+   ],
+   [
+    10.8,
+    10.88,
+    10.92,
+    10.97,
+    11.05
+   ],
+   [
+    10.79,
+    10.87,
+    10.92,
+    10.98,
+    11.07
+   ],
+   [
+    10.78,
+    10.86,
+    10.92,
+    10.98,
+    11.09
+   ],
+   [
+    10.77,
+    10.86,
+    10.93,
+    10.99,
+    11.1
+   ],
+   [
+    10.76,
+    10.86,
+    10.93,
+    11.0,
+    11.13
+   ],
+   [
+    10.74,
+    10.85,
+    10.93,
+    11.01,
+    11.15
+   ],
+   [
+    10.73,
+    10.84,
+    10.93,
+    11.02,
+    11.16
+   ],
+   [
+    10.71,
+    10.83,
+    10.93,
+    11.02,
+    11.18
+   ],
+   [
+    10.7,
+    10.83,
+    10.92,
+    11.02,
+    11.18
+   ],
+   [
+    10.68,
+    10.82,
+    10.92,
+    11.03,
+    11.2
+   ],
+   [
+    10.68,
+    10.82,
+    10.92,
+    11.03,
+    11.21
+   ],
+   [
+    10.67,
+    10.81,
+    10.92,
+    11.03,
+    11.22
+   ],
+   [
+    10.66,
+    10.81,
+    10.92,
+    11.04,
+    11.23
+   ],
+   [
+    10.66,
+    10.81,
+    10.93,
+    11.04,
+    11.22
+   ],
+   [
+    10.65,
+    10.81,
+    10.92,
+    11.05,
+    11.24
+   ],
+   [
+    10.65,
+    10.81,
+    10.93,
+    11.05,
+    11.24
+   ],
+   [
+    10.64,
+    10.81,
+    10.93,
+    11.06,
+    11.25
+   ],
+   [
+    10.63,
+    10.8,
+    10.93,
+    11.06,
+    11.26
+   ],
+   [
+    10.62,
+    10.8,
+    10.93,
+    11.06,
+    11.26
+   ],
+   [
+    10.61,
+    10.8,
+    10.93,
+    11.06,
+    11.26
+   ],
+   [
+    10.61,
+    10.79,
+    10.93,
+    11.06,
+    11.26
+   ],
+   [
+    10.6,
+    10.78,
+    10.93,
+    11.06,
+    11.27
+   ],
+   [
+    10.6,
+    10.79,
+    10.93,
+    11.07,
+    11.27
+   ],
+   [
+    10.59,
+    10.78,
+    10.93,
+    11.07,
+    11.29
+   ],
+   [
+    10.59,
+    10.78,
+    10.93,
+    11.07,
+    11.29
+   ],
+   [
+    10.58,
+    10.78,
+    10.92,
+    11.07,
+    11.3
+   ],
+   [
+    10.57,
+    10.78,
+    10.93,
+    11.08,
+    11.3
+   ],
+   [
+    10.57,
+    10.77,
+    10.93,
+    11.08,
+    11.31
+   ],
+   [
+    10.55,
+    10.77,
+    10.92,
+    11.08,
+    11.31
+   ],
+   [
+    10.55,
+    10.77,
+    10.92,
+    11.08,
+    11.32
+   ],
+   [
+    10.53,
+    10.76,
+    10.93,
+    11.09,
+    11.34
+   ],
+   [
+    10.52,
+    10.76,
+    10.93,
+    11.1,
+    11.35
+   ]
+  ],
+  "hist": {
+   "lo": 10.36,
+   "hi": 11.55,
+   "bins": [
+    123,
+    97,
+    173,
+    228,
+    341,
+    432,
+    484,
+    578,
+    677,
+    723,
+    813,
+    764,
+    759,
+    683,
+    674,
+    543,
+    473,
+    337,
+    293,
+    209,
+    180,
+    115,
+    79,
+    65
+   ]
+  },
+  "until": "15:55",
+  "pool_sessions": 51,
+  "pool_from": "2026-09-25",
+  "pool_to": "2026-12-17",
+  "band_times": [
+   "13:05",
+   "13:10",
+   "13:15",
+   "13:20",
+   "13:25",
+   "13:30",
+   "13:35",
+   "13:40",
+   "13:45",
+   "13:50",
+   "13:55",
+   "14:00",
+   "14:05",
+   "14:10",
+   "14:15",
+   "14:20",
+   "14:25",
+   "14:30",
+   "14:35",
+   "14:40",
+   "14:45",
+   "14:50",
+   "14:55",
+   "15:00",
+   "15:05",
+   "15:10",
+   "15:15",
+   "15:20",
+   "15:25",
+   "15:30",
+   "15:35",
+   "15:40",
+   "15:45",
+   "15:50",
+   "15:55"
+  ]
+ },
+ "history": {
+  "sessions": 51,
+  "triggered": 27,
+  "target": 14,
+  "stop": 9,
+  "close": 4,
+  "green": 16,
+  "avg_R": 0.192,
+  "rule": {
+   "setup": "orb",
+   "or_minutes": 15,
+   "stop_rule": "or_mid",
+   "target_r": 1.0
+  },
+  "trades": [
+   {
+    "date": "2026-09-29",
+    "time": "9:55 AM",
+    "entry": 8.9,
+    "stop": 8.77,
+    "target": 9.03,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-09-30",
+    "time": "10:00 AM",
+    "entry": 10.04,
+    "stop": 9.75,
+    "target": 10.33,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-01",
+    "time": "11:55 AM",
+    "entry": 10.15,
+    "stop": 9.95,
+    "target": 10.35,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-08",
+    "time": "10:10 AM",
+    "entry": 8.25,
+    "stop": 8.09,
+    "target": 8.41,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-15",
+    "time": "10:45 AM",
+    "entry": 6.65,
+    "stop": 6.5,
+    "target": 6.8,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-16",
+    "time": "10:35 AM",
+    "entry": 7.24,
+    "stop": 7.13,
+    "target": 7.35,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-20",
+    "time": "9:55 AM",
+    "entry": 7.19,
+    "stop": 7.07,
+    "target": 7.31,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-21",
+    "time": "11:45 AM",
+    "entry": 8.18,
+    "stop": 8.02,
+    "target": 8.34,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-22",
+    "time": "10:00 AM",
+    "entry": 8.41,
+    "stop": 8.21,
+    "target": 8.61,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-23",
+    "time": "10:05 AM",
+    "entry": 8.29,
+    "stop": 8.13,
+    "target": 8.45,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-26",
+    "time": "10:20 AM",
+    "entry": 8.41,
+    "stop": 8.29,
+    "target": 8.53,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-27",
+    "time": "11:55 AM",
+    "entry": 8.78,
+    "stop": 8.6,
+    "target": 8.96,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-28",
+    "time": "10:45 AM",
+    "entry": 8.88,
+    "stop": 8.81,
+    "target": 8.95,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-30",
+    "time": "11:25 AM",
+    "entry": 9.1,
+    "stop": 8.94,
+    "target": 9.26,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-02",
+    "time": "9:50 AM",
+    "entry": 10.25,
+    "stop": 9.87,
+    "target": 10.63,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-03",
+    "time": "9:50 AM",
+    "entry": 10.29,
+    "stop": 10.11,
+    "target": 10.47,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-06",
+    "time": "10:00 AM",
+    "entry": 11.94,
+    "stop": 11.4,
+    "target": 12.48,
+    "outcome": "close",
+    "R": -0.37
+   },
+   {
+    "date": "2026-11-09",
+    "time": "9:55 AM",
+    "entry": 11.97,
+    "stop": 11.69,
+    "target": 12.25,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-18",
+    "time": "10:00 AM",
+    "entry": 9.89,
+    "stop": 9.68,
+    "target": 10.1,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-25",
+    "time": "12:00 PM",
+    "entry": 8.3,
+    "stop": 8.06,
+    "target": 8.54,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-12-01",
+    "time": "1:50 PM",
+    "entry": 9.33,
+    "stop": 9.07,
+    "target": 9.59,
+    "outcome": "close",
+    "R": 0.54
+   },
+   {
+    "date": "2026-12-02",
+    "time": "9:50 AM",
+    "entry": 10.01,
+    "stop": 9.67,
+    "target": 10.35,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-12-09",
+    "time": "9:50 AM",
+    "entry": 8.07,
+    "stop": 7.73,
+    "target": 8.41,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-12-10",
+    "time": "9:55 AM",
+    "entry": 8.1,
+    "stop": 7.89,
+    "target": 8.31,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-12-11",
+    "time": "3:45 PM",
+    "entry": 8.31,
+    "stop": 8.08,
+    "target": 8.54,
+    "outcome": "close",
+    "R": -0.09
+   },
+   {
+    "date": "2026-12-15",
+    "time": "11:50 AM",
+    "entry": 8.85,
+    "stop": 8.64,
+    "target": 9.06,
+    "outcome": "close",
+    "R": 0.1
+   },
+   {
+    "date": "2026-12-17",
+    "time": "10:20 AM",
+    "entry": 8.86,
+    "stop": 8.56,
+    "target": 9.16,
+    "outcome": "target",
+    "R": 1.0
+   }
+  ]
+ },
+ "verdict": "Close to a coin flip: target first 9.5 % vs stop first 8.0 %.",
+ "verdict_notes": [
+  "82.5 % of the replays hit neither by 3:55 PM; the price at 3:55 PM decides those."
+ ],
+ "warnings": [],
+ "note": "A simulation built from CHPT's own last 51 full sessions. It is not a prediction: earnings, news and halts can do things those sessions never did. Same seed, same numbers.",
+ "summary": {
+  "id": "20261218-CHPT-e",
+  "p_target": 0.0951,
+  "p_stop": 0.0796,
+  "p_neither": 0.8253,
+  "p_green": 0.4925,
+  "avg_R": -0.0,
+  "median_close": 10.92,
+  "p5_close": 10.53,
+  "p95_close": 11.36,
+  "until": "15:55",
+  "replays": 10000,
+  "pool_sessions": 51,
+  "verdict": "Etwa ein Münzwurf",
+  "verdict_en": "Close to a coin flip: target first 9.5 % vs stop first 8.0 %.",
+  "history": {
+   "sessions": 51,
+   "triggered": 27,
+   "target": 14,
+   "stop": 9,
+   "close": 4,
+   "avg_R": 0.192
+  }
+ },
+ "kind": "e",
+ "disclaimer": "Regelbasierte Signale aus freien, teils verzögerten Daten. Keine Anlageberatung, es wird nichts gekauft. Daytrading verliert bei den meisten Menschen Geld."
+}

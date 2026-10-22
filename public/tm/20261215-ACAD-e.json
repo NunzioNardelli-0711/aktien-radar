@@ -1,0 +1,779 @@
+{
+ "created_by": "trader-timemachine",
+ "created_at": "2026-12-15T18:00:45Z",
+ "source": "yahoo",
+ "data": {
+  "symbol": "ACAD",
+  "interval": "5m",
+  "range": "60d",
+  "last_bar": "2026-12-15 12:55 ET",
+  "dropped": {
+   "no_price": 2,
+   "off_grid": 1,
+   "not_complete": 0,
+   "outside_hours": 0
+  },
+  "short_sessions_left_out": [
+   {
+    "date": "2026-11-13",
+    "bars": 77
+   },
+   {
+    "date": "2026-11-27",
+    "bars": 43
+   }
+  ]
+ },
+ "plan": {
+  "symbol": "ACAD",
+  "side": "buy",
+  "date": "2026-12-15",
+  "setup": "orb",
+  "entry": 19.37,
+  "entry_time": "12:55 PM",
+  "entry_bar": 40,
+  "stop": 19.04,
+  "target": 19.7,
+  "risk_per_share": 0.33,
+  "target_r": 1.0,
+  "opening_range": {
+   "minutes": 15
+  },
+  "stop_rule": "or_mid",
+  "interval": "5m",
+  "flat_by": "15:55",
+  "from": "aktien-radar"
+ },
+ "mc": {
+  "replays": 10000,
+  "seed": 19,
+  "window": 2,
+  "bars_left": 36,
+  "p_target": 0.1873,
+  "p_stop": 0.3048,
+  "p_neither": 0.5079,
+  "p_green": 0.4263,
+  "median_close": 19.32,
+  "p5_close": 18.47,
+  "p95_close": 19.8,
+  "avg_R": -0.135,
+  "r_at_target": 1.0,
+  "band_paths": 2000,
+  "bands": [
+   [
+    19.37,
+    19.37,
+    19.37,
+    19.37,
+    19.37
+   ],
+   [
+    19.32,
+    19.35,
+    19.37,
+    19.39,
+    19.43
+   ],
+   [
+    19.28,
+    19.34,
+    19.37,
+    19.4,
+    19.46
+   ],
+   [
+    19.26,
+    19.33,
+    19.37,
+    19.41,
+    19.48
+   ],
+   [
+    19.25,
+    19.32,
+    19.37,
+    19.42,
+    19.49
+   ],
+   [
+    19.23,
+    19.32,
+    19.37,
+    19.42,
+    19.51
+   ],
+   [
+    19.22,
+    19.31,
+    19.37,
+    19.43,
+    19.53
+   ],
+   [
+    19.21,
+    19.31,
+    19.37,
+    19.44,
+    19.55
+   ],
+   [
+    19.2,
+    19.31,
+    19.38,
+    19.44,
+    19.56
+   ],
+   [
+    19.18,
+    19.3,
+    19.38,
+    19.45,
+    19.57
+   ],
+   [
+    19.16,
+    19.3,
+    19.38,
+    19.45,
+    19.59
+   ],
+   [
+    19.16,
+    19.29,
+    19.38,
+    19.45,
+    19.59
+   ],
+   [
+    19.13,
+    19.28,
+    19.37,
+    19.45,
+    19.6
+   ],
+   [
+    19.12,
+    19.27,
+    19.36,
+    19.45,
+    19.6
+   ],
+   [
+    19.1,
+    19.27,
+    19.36,
+    19.45,
+    19.61
+   ],
+   [
+    19.1,
+    19.25,
+    19.36,
+    19.46,
+    19.62
+   ],
+   [
+    19.09,
+    19.25,
+    19.36,
+    19.46,
+    19.62
+   ],
+   [
+    19.07,
+    19.25,
+    19.35,
+    19.46,
+    19.63
+   ],
+   [
+    19.05,
+    19.24,
+    19.36,
+    19.47,
+    19.65
+   ],
+   [
+    19.03,
+    19.24,
+    19.36,
+    19.47,
+    19.66
+   ],
+   [
+    19.01,
+    19.24,
+    19.36,
+    19.48,
+    19.67
+   ],
+   [
+    18.98,
+    19.24,
+    19.36,
+    19.48,
+    19.69
+   ],
+   [
+    18.95,
+    19.23,
+    19.36,
+    19.49,
+    19.69
+   ],
+   [
+    18.95,
+    19.22,
+    19.36,
+    19.49,
+    19.7
+   ],
+   [
+    18.93,
+    19.21,
+    19.36,
+    19.49,
+    19.71
+   ],
+   [
+    18.9,
+    19.2,
+    19.36,
+    19.49,
+    19.72
+   ],
+   [
+    18.89,
+    19.19,
+    19.35,
+    19.49,
+    19.72
+   ],
+   [
+    18.87,
+    19.18,
+    19.35,
+    19.5,
+    19.71
+   ],
+   [
+    18.87,
+    19.17,
+    19.34,
+    19.49,
+    19.72
+   ],
+   [
+    18.85,
+    19.17,
+    19.34,
+    19.49,
+    19.72
+   ],
+   [
+    18.84,
+    19.16,
+    19.34,
+    19.49,
+    19.72
+   ],
+   [
+    18.8,
+    19.15,
+    19.33,
+    19.49,
+    19.73
+   ],
+   [
+    18.76,
+    19.14,
+    19.33,
+    19.49,
+    19.73
+   ],
+   [
+    18.69,
+    19.14,
+    19.32,
+    19.49,
+    19.76
+   ],
+   [
+    18.54,
+    19.13,
+    19.32,
+    19.49,
+    19.76
+   ],
+   [
+    18.43,
+    19.12,
+    19.32,
+    19.5,
+    19.75
+   ],
+   [
+    18.41,
+    19.11,
+    19.31,
+    19.5,
+    19.77
+   ]
+  ],
+  "hist": {
+   "lo": 17.23,
+   "hi": 20.98,
+   "bins": [
+    100,
+    28,
+    18,
+    26,
+    73,
+    79,
+    75,
+    52,
+    68,
+    173,
+    490,
+    1143,
+    1841,
+    2180,
+    1829,
+    1018,
+    426,
+    131,
+    28,
+    8,
+    6,
+    2,
+    19,
+    32
+   ]
+  },
+  "until": "15:55",
+  "pool_sessions": 57,
+  "pool_from": "2026-09-22",
+  "pool_to": "2026-12-14",
+  "band_times": [
+   "12:55",
+   "13:00",
+   "13:05",
+   "13:10",
+   "13:15",
+   "13:20",
+   "13:25",
+   "13:30",
+   "13:35",
+   "13:40",
+   "13:45",
+   "13:50",
+   "13:55",
+   "14:00",
+   "14:05",
+   "14:10",
+   "14:15",
+   "14:20",
+   "14:25",
+   "14:30",
+   "14:35",
+   "14:40",
+   "14:45",
+   "14:50",
+   "14:55",
+   "15:00",
+   "15:05",
+   "15:10",
+   "15:15",
+   "15:20",
+   "15:25",
+   "15:30",
+   "15:35",
+   "15:40",
+   "15:45",
+   "15:50",
+   "15:55"
+  ]
+ },
+ "history": {
+  "sessions": 57,
+  "triggered": 37,
+  "target": 8,
+  "stop": 20,
+  "close": 9,
+  "green": 11,
+  "avg_R": -0.36,
+  "rule": {
+   "setup": "orb",
+   "or_minutes": 15,
+   "stop_rule": "or_mid",
+   "target_r": 1.0
+  },
+  "trades": [
+   {
+    "date": "2026-09-22",
+    "time": "9:55 AM",
+    "entry": 26.81,
+    "stop": 26.55,
+    "target": 27.07,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-09-30",
+    "time": "10:15 AM",
+    "entry": 20.26,
+    "stop": 20.12,
+    "target": 20.4,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-01",
+    "time": "3:25 PM",
+    "entry": 20.11,
+    "stop": 20.0,
+    "target": 20.22,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-02",
+    "time": "10:15 AM",
+    "entry": 20.19,
+    "stop": 20.0,
+    "target": 20.38,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-05",
+    "time": "1:30 PM",
+    "entry": 20.19,
+    "stop": 19.93,
+    "target": 20.45,
+    "outcome": "close",
+    "R": -0.67
+   },
+   {
+    "date": "2026-10-07",
+    "time": "10:00 AM",
+    "entry": 19.71,
+    "stop": 19.6,
+    "target": 19.82,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-08",
+    "time": "9:50 AM",
+    "entry": 19.61,
+    "stop": 19.46,
+    "target": 19.76,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-09",
+    "time": "10:10 AM",
+    "entry": 19.92,
+    "stop": 19.72,
+    "target": 20.12,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-12",
+    "time": "9:55 AM",
+    "entry": 19.85,
+    "stop": 19.75,
+    "target": 19.95,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-14",
+    "time": "9:50 AM",
+    "entry": 18.99,
+    "stop": 18.63,
+    "target": 19.35,
+    "outcome": "close",
+    "R": 0.57
+   },
+   {
+    "date": "2026-10-15",
+    "time": "9:55 AM",
+    "entry": 19.71,
+    "stop": 19.45,
+    "target": 19.97,
+    "outcome": "close",
+    "R": -0.23
+   },
+   {
+    "date": "2026-10-19",
+    "time": "12:40 PM",
+    "entry": 19.54,
+    "stop": 19.32,
+    "target": 19.76,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-20",
+    "time": "9:55 AM",
+    "entry": 20.09,
+    "stop": 19.96,
+    "target": 20.22,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-22",
+    "time": "9:50 AM",
+    "entry": 20.45,
+    "stop": 20.31,
+    "target": 20.59,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-27",
+    "time": "10:15 AM",
+    "entry": 19.9,
+    "stop": 19.7,
+    "target": 20.1,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-28",
+    "time": "11:00 AM",
+    "entry": 20.24,
+    "stop": 20.11,
+    "target": 20.37,
+    "outcome": "close",
+    "R": -0.0
+   },
+   {
+    "date": "2026-10-29",
+    "time": "3:50 PM",
+    "entry": 20.82,
+    "stop": 20.62,
+    "target": 21.02,
+    "outcome": "close",
+    "R": -0.4
+   },
+   {
+    "date": "2026-11-03",
+    "time": "9:55 AM",
+    "entry": 20.78,
+    "stop": 20.6,
+    "target": 20.96,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-04",
+    "time": "2:10 PM",
+    "entry": 21.38,
+    "stop": 21.05,
+    "target": 21.71,
+    "outcome": "close",
+    "R": 0.03
+   },
+   {
+    "date": "2026-11-05",
+    "time": "10:20 AM",
+    "entry": 22.22,
+    "stop": 21.7,
+    "target": 22.74,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-06",
+    "time": "11:55 AM",
+    "entry": 21.11,
+    "stop": 20.83,
+    "target": 21.39,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-09",
+    "time": "10:15 AM",
+    "entry": 21.6,
+    "stop": 21.36,
+    "target": 21.84,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-10",
+    "time": "12:00 PM",
+    "entry": 17.72,
+    "stop": 17.05,
+    "target": 18.39,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-11",
+    "time": "9:55 AM",
+    "entry": 18.2,
+    "stop": 18.03,
+    "target": 18.37,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-12",
+    "time": "9:55 AM",
+    "entry": 18.32,
+    "stop": 18.17,
+    "target": 18.47,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-16",
+    "time": "10:20 AM",
+    "entry": 19.16,
+    "stop": 18.88,
+    "target": 19.44,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-17",
+    "time": "9:50 AM",
+    "entry": 18.73,
+    "stop": 18.44,
+    "target": 19.02,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-23",
+    "time": "9:55 AM",
+    "entry": 17.42,
+    "stop": 17.3,
+    "target": 17.54,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-24",
+    "time": "9:50 AM",
+    "entry": 18.56,
+    "stop": 18.09,
+    "target": 19.03,
+    "outcome": "close",
+    "R": -0.57
+   },
+   {
+    "date": "2026-11-25",
+    "time": "1:40 PM",
+    "entry": 18.36,
+    "stop": 18.13,
+    "target": 18.59,
+    "outcome": "close",
+    "R": -0.17
+   },
+   {
+    "date": "2026-12-01",
+    "time": "9:50 AM",
+    "entry": 18.13,
+    "stop": 17.99,
+    "target": 18.27,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-12-03",
+    "time": "1:10 PM",
+    "entry": 17.82,
+    "stop": 17.66,
+    "target": 17.98,
+    "outcome": "close",
+    "R": 0.13
+   },
+   {
+    "date": "2026-12-07",
+    "time": "10:25 AM",
+    "entry": 17.91,
+    "stop": 17.8,
+    "target": 18.02,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-12-08",
+    "time": "9:55 AM",
+    "entry": 17.88,
+    "stop": 17.77,
+    "target": 17.99,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-12-09",
+    "time": "10:05 AM",
+    "entry": 18.31,
+    "stop": 18.15,
+    "target": 18.47,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-12-11",
+    "time": "10:15 AM",
+    "entry": 18.15,
+    "stop": 17.98,
+    "target": 18.32,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-12-14",
+    "time": "9:50 AM",
+    "entry": 18.52,
+    "stop": 18.12,
+    "target": 18.92,
+    "outcome": "target",
+    "R": 1.0
+   }
+  ]
+ },
+ "verdict": "Leans toward the stop: target first 18.7 % vs stop first 30.5 %.",
+ "verdict_notes": [
+  "50.8 % of the replays hit neither by 3:55 PM; the price at 3:55 PM decides those."
+ ],
+ "warnings": [],
+ "note": "A simulation built from ACAD's own last 57 full sessions. It is not a prediction: earnings, news and halts can do things those sessions never did. Same seed, same numbers.",
+ "summary": {
+  "id": "20261215-ACAD-e",
+  "p_target": 0.1873,
+  "p_stop": 0.3048,
+  "p_neither": 0.5079,
+  "p_green": 0.4263,
+  "avg_R": -0.135,
+  "median_close": 19.32,
+  "p5_close": 18.47,
+  "p95_close": 19.8,
+  "until": "15:55",
+  "replays": 10000,
+  "pool_sessions": 57,
+  "verdict": "Tendenz zum Stop",
+  "verdict_en": "Leans toward the stop: target first 18.7 % vs stop first 30.5 %.",
+  "history": {
+   "sessions": 57,
+   "triggered": 37,
+   "target": 8,
+   "stop": 20,
+   "close": 9,
+   "avg_R": -0.36
+  }
+ },
+ "kind": "e",
+ "disclaimer": "Regelbasierte Signale aus freien, teils verzögerten Daten. Keine Anlageberatung, es wird nichts gekauft. Daytrading verliert bei den meisten Menschen Geld."
+}

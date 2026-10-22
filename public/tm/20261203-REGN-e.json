@@ -1,0 +1,448 @@
+{
+ "created_by": "trader-timemachine",
+ "created_at": "2026-12-03T20:25:45Z",
+ "source": "yahoo",
+ "data": {
+  "symbol": "REGN",
+  "interval": "5m",
+  "range": "60d",
+  "last_bar": "2026-12-03 15:20 ET",
+  "dropped": {
+   "no_price": 4,
+   "off_grid": 1,
+   "not_complete": 0,
+   "outside_hours": 0
+  },
+  "short_sessions_left_out": [
+   {
+    "date": "2026-09-10",
+    "bars": 77
+   },
+   {
+    "date": "2026-09-18",
+    "bars": 77
+   },
+   {
+    "date": "2026-10-02",
+    "bars": 77
+   },
+   {
+    "date": "2026-11-27",
+    "bars": 43
+   }
+  ]
+ },
+ "plan": {
+  "symbol": "REGN",
+  "side": "buy",
+  "date": "2026-12-03",
+  "setup": "orb",
+  "entry": 1000.34,
+  "entry_time": "3:25 PM",
+  "entry_bar": 70,
+  "stop": 992.0,
+  "target": 1008.68,
+  "risk_per_share": 8.34,
+  "target_r": 1.0,
+  "opening_range": {
+   "minutes": 15
+  },
+  "stop_rule": "or_mid",
+  "interval": "5m",
+  "flat_by": "15:55",
+  "from": "aktien-radar"
+ },
+ "mc": {
+  "replays": 10000,
+  "seed": 19,
+  "window": 2,
+  "bars_left": 6,
+  "p_target": 0.0294,
+  "p_stop": 0.0298,
+  "p_neither": 0.9408,
+  "p_green": 0.471,
+  "median_close": 1000.08,
+  "p5_close": 994.06,
+  "p95_close": 1006.57,
+  "avg_R": -0.022,
+  "r_at_target": 1.0,
+  "band_paths": 2000,
+  "bands": [
+   [
+    1000.34,
+    1000.34,
+    1000.34,
+    1000.34,
+    1000.34
+   ],
+   [
+    998.36,
+    999.68,
+    1000.33,
+    1001.03,
+    1002.35
+   ],
+   [
+    997.34,
+    999.23,
+    1000.22,
+    1001.3,
+    1003.26
+   ],
+   [
+    996.61,
+    998.87,
+    1000.17,
+    1001.67,
+    1004.11
+   ],
+   [
+    995.72,
+    998.41,
+    1000.11,
+    1001.93,
+    1004.79
+   ],
+   [
+    995.07,
+    998.04,
+    1000.19,
+    1002.31,
+    1005.47
+   ],
+   [
+    994.26,
+    997.81,
+    1000.13,
+    1002.52,
+    1006.7
+   ]
+  ],
+  "hist": {
+   "lo": 991.46,
+   "hi": 1009.3,
+   "bins": [
+    109,
+    81,
+    151,
+    188,
+    294,
+    356,
+    440,
+    608,
+    662,
+    749,
+    835,
+    796,
+    823,
+    721,
+    645,
+    538,
+    486,
+    369,
+    310,
+    224,
+    170,
+    121,
+    105,
+    62
+   ]
+  },
+  "until": "15:55",
+  "pool_sessions": 55,
+  "pool_from": "2026-09-11",
+  "pool_to": "2026-12-02",
+  "band_times": [
+   "15:25",
+   "15:30",
+   "15:35",
+   "15:40",
+   "15:45",
+   "15:50",
+   "15:55"
+  ]
+ },
+ "history": {
+  "sessions": 55,
+  "triggered": 26,
+  "target": 9,
+  "stop": 10,
+  "close": 7,
+  "green": 14,
+  "avg_R": -0.018,
+  "rule": {
+   "setup": "orb",
+   "or_minutes": 15,
+   "stop_rule": "or_mid",
+   "target_r": 1.0
+  },
+  "trades": [
+   {
+    "date": "2026-09-14",
+    "time": "12:45 PM",
+    "entry": 793.69,
+    "stop": 786.01,
+    "target": 801.37,
+    "outcome": "close",
+    "R": 0.06
+   },
+   {
+    "date": "2026-09-16",
+    "time": "9:50 AM",
+    "entry": 778.88,
+    "stop": 775.09,
+    "target": 782.67,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-09-17",
+    "time": "10:50 AM",
+    "entry": 782.18,
+    "stop": 779.22,
+    "target": 785.14,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-09-21",
+    "time": "9:55 AM",
+    "entry": 789.99,
+    "stop": 784.35,
+    "target": 795.63,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-09-22",
+    "time": "11:20 AM",
+    "entry": 805.07,
+    "stop": 798.58,
+    "target": 811.56,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-09-29",
+    "time": "1:35 PM",
+    "entry": 751.02,
+    "stop": 747.2,
+    "target": 754.84,
+    "outcome": "close",
+    "R": -0.13
+   },
+   {
+    "date": "2026-09-30",
+    "time": "10:55 AM",
+    "entry": 750.73,
+    "stop": 746.57,
+    "target": 754.89,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-06",
+    "time": "9:50 AM",
+    "entry": 735.71,
+    "stop": 731.26,
+    "target": 740.16,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-07",
+    "time": "9:50 AM",
+    "entry": 742.07,
+    "stop": 737.41,
+    "target": 746.73,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-09",
+    "time": "10:10 AM",
+    "entry": 748.16,
+    "stop": 740.88,
+    "target": 755.44,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-12",
+    "time": "9:55 AM",
+    "entry": 757.97,
+    "stop": 751.28,
+    "target": 764.66,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-14",
+    "time": "9:50 AM",
+    "entry": 766.8,
+    "stop": 759.65,
+    "target": 773.95,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-22",
+    "time": "9:55 AM",
+    "entry": 813.63,
+    "stop": 806.08,
+    "target": 821.18,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-27",
+    "time": "10:00 AM",
+    "entry": 813.17,
+    "stop": 808.16,
+    "target": 818.18,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-28",
+    "time": "9:50 AM",
+    "entry": 817.15,
+    "stop": 809.14,
+    "target": 825.16,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-02",
+    "time": "9:55 AM",
+    "entry": 961.02,
+    "stop": 942.99,
+    "target": 979.05,
+    "outcome": "close",
+    "R": 0.11
+   },
+   {
+    "date": "2026-11-03",
+    "time": "9:55 AM",
+    "entry": 970.0,
+    "stop": 960.62,
+    "target": 979.38,
+    "outcome": "close",
+    "R": 0.03
+   },
+   {
+    "date": "2026-11-05",
+    "time": "10:15 AM",
+    "entry": 947.96,
+    "stop": 942.55,
+    "target": 953.37,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-06",
+    "time": "10:25 AM",
+    "entry": 905.91,
+    "stop": 895.59,
+    "target": 916.23,
+    "outcome": "close",
+    "R": -0.17
+   },
+   {
+    "date": "2026-11-09",
+    "time": "12:55 PM",
+    "entry": 922.52,
+    "stop": 911.7,
+    "target": 933.34,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-11",
+    "time": "9:50 AM",
+    "entry": 908.16,
+    "stop": 903.86,
+    "target": 912.46,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-13",
+    "time": "12:25 PM",
+    "entry": 955.39,
+    "stop": 948.51,
+    "target": 962.27,
+    "outcome": "close",
+    "R": 0.2
+   },
+   {
+    "date": "2026-11-17",
+    "time": "9:50 AM",
+    "entry": 958.79,
+    "stop": 950.91,
+    "target": 966.67,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-23",
+    "time": "9:55 AM",
+    "entry": 932.22,
+    "stop": 924.15,
+    "target": 940.29,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-24",
+    "time": "10:15 AM",
+    "entry": 977.86,
+    "stop": 962.29,
+    "target": 993.43,
+    "outcome": "close",
+    "R": 0.42
+   },
+   {
+    "date": "2026-12-01",
+    "time": "11:25 AM",
+    "entry": 982.99,
+    "stop": 977.57,
+    "target": 988.41,
+    "outcome": "stop",
+    "R": -1.0
+   }
+  ]
+ },
+ "verdict": "Close to a coin flip: target first 2.9 % vs stop first 3.0 %.",
+ "verdict_notes": [
+  "94.1 % of the replays hit neither by 3:55 PM; the price at 3:55 PM decides those."
+ ],
+ "warnings": [],
+ "note": "A simulation built from REGN's own last 55 full sessions. It is not a prediction: earnings, news and halts can do things those sessions never did. Same seed, same numbers.",
+ "summary": {
+  "id": "20261203-REGN-e",
+  "p_target": 0.0294,
+  "p_stop": 0.0298,
+  "p_neither": 0.9408,
+  "p_green": 0.471,
+  "avg_R": -0.022,
+  "median_close": 1000.08,
+  "p5_close": 994.06,
+  "p95_close": 1006.57,
+  "until": "15:55",
+  "replays": 10000,
+  "pool_sessions": 55,
+  "verdict": "Etwa ein Münzwurf",
+  "verdict_en": "Close to a coin flip: target first 2.9 % vs stop first 3.0 %.",
+  "history": {
+   "sessions": 55,
+   "triggered": 26,
+   "target": 9,
+   "stop": 10,
+   "close": 7,
+   "avg_R": -0.018
+  }
+ },
+ "kind": "e",
+ "disclaimer": "Regelbasierte Signale aus freien, teils verzögerten Daten. Keine Anlageberatung, es wird nichts gekauft. Daytrading verliert bei den meisten Menschen Geld."
+}
