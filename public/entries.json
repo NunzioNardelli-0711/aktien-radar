@@ -1,0 +1,1113 @@
+{
+ "date": "2026-12-18",
+ "updated": "2026-12-18T22:19:12.490350+00:00",
+ "items": [
+  {
+   "symbol": "APP",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 475,40 $ über dem Spannen-Hoch 469,30 $",
+   "level": 469.3,
+   "opening_range": {
+    "high": 469.3,
+    "low": 447.73
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 475.4,
+    "vs_level_pct": 1.3
+   },
+   "checked": "2026-12-18T14:50:45.000150+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 475.4,
+    "pct_over": 1.3,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 475.4,
+    "stop": 458.51,
+    "target": 492.29,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 16.89,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-APP-e",
+    "p_target": 0.1929,
+    "p_stop": 0.2033,
+    "p_neither": 0.6038,
+    "p_green": 0.471,
+    "avg_R": -0.036,
+    "median_close": 474.32,
+    "p5_close": 454.01,
+    "p95_close": 495.85,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 19.3 % vs stop first 20.3 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 32,
+     "target": 11,
+     "stop": 15,
+     "close": 6,
+     "avg_R": -0.131
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Applovin Corporation",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "AVGO",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 11:40 schloss bei 390,87 $ über dem Spannen-Hoch 390,65 $",
+   "level": 390.65,
+   "opening_range": {
+    "high": 390.65,
+    "low": 381.96
+   },
+   "last": {
+    "bar_start": "11:40",
+    "close": 390.87,
+    "vs_level_pct": 0.06
+   },
+   "checked": "2026-12-18T16:45:45.000105+00:00",
+   "bars": 27,
+   "trigger": {
+    "time_et": "11:45",
+    "time_berlin": "17:45",
+    "bar_start": "11:40",
+    "price": 390.87,
+    "pct_over": 0.06,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 390.87,
+    "stop": 386.3,
+    "target": 395.44,
+    "entry_time": "11:45 AM",
+    "risk_per_share": 4.57,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-AVGO-e",
+    "p_target": 0.3713,
+    "p_stop": 0.4266,
+    "p_neither": 0.2021,
+    "p_green": 0.4677,
+    "avg_R": -0.06,
+    "median_close": 390.4,
+    "p5_close": 381.15,
+    "p95_close": 400.03,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 37.1 % vs stop first 42.7 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 32,
+     "target": 11,
+     "stop": 12,
+     "close": 9,
+     "avg_R": -0.028
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Broadcom Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CHPT",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 13:00 schloss bei 10,93 $ über dem Spannen-Hoch 10,84 $",
+   "level": 10.84,
+   "opening_range": {
+    "high": 10.84,
+    "low": 10.16
+   },
+   "last": {
+    "bar_start": "13:00",
+    "close": 10.93,
+    "vs_level_pct": 0.83
+   },
+   "checked": "2026-12-18T18:05:45.000150+00:00",
+   "bars": 43,
+   "trigger": {
+    "time_et": "13:05",
+    "time_berlin": "19:05",
+    "bar_start": "13:00",
+    "price": 10.93,
+    "pct_over": 0.83,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 10.93,
+    "stop": 10.5,
+    "target": 11.36,
+    "entry_time": "1:05 PM",
+    "risk_per_share": 0.43,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-CHPT-e",
+    "p_target": 0.0951,
+    "p_stop": 0.0796,
+    "p_neither": 0.8253,
+    "p_green": 0.4925,
+    "avg_R": -0.0,
+    "median_close": 10.92,
+    "p5_close": 10.53,
+    "p95_close": 11.36,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 51,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 9.5 % vs stop first 8.0 %.",
+    "history": {
+     "sessions": 51,
+     "triggered": 27,
+     "target": 14,
+     "stop": 9,
+     "close": 4,
+     "avg_R": 0.192
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "ChargePoint Holdings, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "CSCO",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 129,79 $ über dem Spannen-Hoch 129,46 $",
+   "level": 129.46,
+   "opening_range": {
+    "high": 129.46,
+    "low": 125.68
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 129.79,
+    "vs_level_pct": 0.25
+   },
+   "checked": "2026-12-18T14:50:45.000150+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 129.79,
+    "pct_over": 0.25,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 129.79,
+    "stop": 127.57,
+    "target": 132.01,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 2.22,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-CSCO-e",
+    "p_target": 0.2844,
+    "p_stop": 0.26,
+    "p_neither": 0.4556,
+    "p_green": 0.4995,
+    "avg_R": 0.011,
+    "median_close": 129.77,
+    "p5_close": 126.54,
+    "p95_close": 133.08,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 28.4 % vs stop first 26.0 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 36,
+     "target": 17,
+     "stop": 9,
+     "close": 10,
+     "avg_R": 0.126
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Cisco Systems, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "IBKR",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 10:15 schloss bei 81,31 $ über dem Spannen-Hoch 81,29 $",
+   "level": 81.29,
+   "opening_range": {
+    "high": 81.29,
+    "low": 79.88
+   },
+   "last": {
+    "bar_start": "10:15",
+    "close": 81.31,
+    "vs_level_pct": 0.03
+   },
+   "checked": "2026-12-18T15:20:45.000123+00:00",
+   "bars": 10,
+   "trigger": {
+    "time_et": "10:20",
+    "time_berlin": "16:20",
+    "bar_start": "10:15",
+    "price": 81.31,
+    "pct_over": 0.03,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 81.31,
+    "stop": 80.58,
+    "target": 82.04,
+    "entry_time": "10:20 AM",
+    "risk_per_share": 0.73,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-IBKR-e",
+    "p_target": 0.4389,
+    "p_stop": 0.5397,
+    "p_neither": 0.0214,
+    "p_green": 0.4465,
+    "avg_R": -0.103,
+    "median_close": 80.97,
+    "p5_close": 78.77,
+    "p95_close": 83.14,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Tendenz zum Stop",
+    "verdict_en": "Leans toward the stop: target first 43.9 % vs stop first 54.0 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 34,
+     "target": 14,
+     "stop": 14,
+     "close": 6,
+     "avg_R": 0.006
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Tendenz zum Stop“",
+   "name": "Interactive Brokers Group, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "KMX",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 60,72 $ über dem Spannen-Hoch 60,09 $",
+   "level": 60.09,
+   "opening_range": {
+    "high": 60.09,
+    "low": 58.13
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 60.72,
+    "vs_level_pct": 1.04
+   },
+   "checked": "2026-12-18T14:50:45.000150+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 60.72,
+    "pct_over": 1.04,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 60.72,
+    "stop": 59.11,
+    "target": 62.33,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 1.61,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-KMX-e",
+    "p_target": 0.2511,
+    "p_stop": 0.23,
+    "p_neither": 0.5189,
+    "p_green": 0.4823,
+    "avg_R": -0.006,
+    "median_close": 60.63,
+    "p5_close": 58.43,
+    "p95_close": 63.0,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 25.1 % vs stop first 23.0 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 33,
+     "target": 13,
+     "stop": 14,
+     "close": 6,
+     "avg_R": -0.084
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "CarMax Inc",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "KRMN",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 11:35 schloss bei 37,63 $ über dem Spannen-Hoch 37,43 $",
+   "level": 37.43,
+   "opening_range": {
+    "high": 37.43,
+    "low": 35.51
+   },
+   "last": {
+    "bar_start": "11:35",
+    "close": 37.63,
+    "vs_level_pct": 0.53
+   },
+   "checked": "2026-12-18T16:40:45.000126+00:00",
+   "bars": 26,
+   "trigger": {
+    "time_et": "11:40",
+    "time_berlin": "17:40",
+    "bar_start": "11:35",
+    "price": 37.63,
+    "pct_over": 0.53,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 37.63,
+    "stop": 36.47,
+    "target": 38.79,
+    "entry_time": "11:40 AM",
+    "risk_per_share": 1.16,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-KRMN-e",
+    "p_target": 0.2954,
+    "p_stop": 0.2215,
+    "p_neither": 0.4831,
+    "p_green": 0.5253,
+    "avg_R": 0.061,
+    "median_close": 37.68,
+    "p5_close": 36.04,
+    "p95_close": 39.47,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Tendenz zum Ziel",
+    "verdict_en": "Leans toward the target: target first 29.5 % vs stop first 22.1 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 32,
+     "target": 11,
+     "stop": 16,
+     "close": 5,
+     "avg_R": -0.143
+    }
+   },
+   "pushed": true,
+   "name": "Karman Holdings Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "META",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 10:20 schloss bei 715,55 $ über dem Spannen-Hoch 714,96 $",
+   "level": 714.96,
+   "opening_range": {
+    "high": 714.96,
+    "low": 706.7
+   },
+   "last": {
+    "bar_start": "10:20",
+    "close": 715.55,
+    "vs_level_pct": 0.08
+   },
+   "checked": "2026-12-18T15:25:45.000144+00:00",
+   "bars": 11,
+   "trigger": {
+    "time_et": "10:25",
+    "time_berlin": "16:25",
+    "bar_start": "10:20",
+    "price": 715.55,
+    "pct_over": 0.08,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 715.55,
+    "stop": 710.83,
+    "target": 720.27,
+    "entry_time": "10:25 AM",
+    "risk_per_share": 4.72,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-META-e",
+    "p_target": 0.5304,
+    "p_stop": 0.4662,
+    "p_neither": 0.0034,
+    "p_green": 0.5319,
+    "avg_R": 0.064,
+    "median_close": 714.52,
+    "p5_close": 697.65,
+    "p95_close": 731.91,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 53.0 % vs stop first 46.6 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 26,
+     "target": 8,
+     "stop": 11,
+     "close": 7,
+     "avg_R": -0.13
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Meta Platforms, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MU",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 13:20 schloss bei 807,52 $ über dem Spannen-Hoch 804,00 $",
+   "level": 804.0,
+   "opening_range": {
+    "high": 804.0,
+    "low": 786.44
+   },
+   "last": {
+    "bar_start": "13:20",
+    "close": 807.52,
+    "vs_level_pct": 0.44
+   },
+   "checked": "2026-12-18T18:25:45.000155+00:00",
+   "bars": 47,
+   "trigger": {
+    "time_et": "13:25",
+    "time_berlin": "19:25",
+    "bar_start": "13:20",
+    "price": 807.52,
+    "pct_over": 0.44,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 807.52,
+    "stop": 795.22,
+    "target": 819.82,
+    "entry_time": "1:25 PM",
+    "risk_per_share": 12.3,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-MU-e",
+    "p_target": 0.2732,
+    "p_stop": 0.3156,
+    "p_neither": 0.4112,
+    "p_green": 0.4636,
+    "avg_R": -0.059,
+    "median_close": 806.35,
+    "p5_close": 787.43,
+    "p95_close": 827.02,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 27.3 % vs stop first 31.6 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 32,
+     "target": 11,
+     "stop": 12,
+     "close": 9,
+     "avg_R": 0.014
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Micron Technology, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "OCC",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 12,85 $ über dem Spannen-Hoch 12,75 $",
+   "level": 12.75,
+   "opening_range": {
+    "high": 12.75,
+    "low": 12.24
+   },
+   "last": {
+    "bar_start": "09:50",
+    "close": 12.55,
+    "vs_level_pct": -1.57
+   },
+   "checked": "2026-12-18T14:55:45.000140+00:00",
+   "bars": 5,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 12.85,
+    "pct_over": 0.78,
+    "minutes_since": 5
+   },
+   "plan": {
+    "entry": 12.85,
+    "stop": 12.49,
+    "target": 13.21,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 0.36,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "only 1 full session(s) of OCC before 2026-12-18 in the data; the time machine needs at least 20"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Optical Cable Corporation",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "PLD",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 129,63 $ über dem Spannen-Hoch 129,61 $",
+   "level": 129.61,
+   "opening_range": {
+    "high": 129.61,
+    "low": 128.52
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 129.63,
+    "vs_level_pct": 0.02
+   },
+   "checked": "2026-12-18T14:50:45.000150+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 129.63,
+    "pct_over": 0.02,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 129.63,
+    "stop": 129.06,
+    "target": 130.2,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 0.57,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-PLD-e",
+    "p_target": 0.4807,
+    "p_stop": 0.5169,
+    "p_neither": 0.0024,
+    "p_green": 0.4818,
+    "avg_R": -0.036,
+    "median_close": 129.52,
+    "p5_close": 127.27,
+    "p95_close": 131.63,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 48.1 % vs stop first 51.7 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 34,
+     "target": 13,
+     "stop": 13,
+     "close": 8,
+     "avg_R": -0.013
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Prologis, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "PLTR",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 202,11 $ über dem Spannen-Hoch 201,25 $",
+   "level": 201.25,
+   "opening_range": {
+    "high": 201.25,
+    "low": 194.15
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 202.11,
+    "vs_level_pct": 0.43
+   },
+   "checked": "2026-12-18T14:50:45.000150+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 202.11,
+    "pct_over": 0.43,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 202.11,
+    "stop": 197.7,
+    "target": 206.52,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 4.41,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-PLTR-e",
+    "p_target": 0.2905,
+    "p_stop": 0.3583,
+    "p_neither": 0.3512,
+    "p_green": 0.4499,
+    "avg_R": -0.084,
+    "median_close": 201.48,
+    "p5_close": 194.31,
+    "p95_close": 208.92,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Tendenz zum Stop",
+    "verdict_en": "Leans toward the stop: target first 29.0 % vs stop first 35.8 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 31,
+     "target": 8,
+     "stop": 13,
+     "close": 10,
+     "avg_R": -0.157
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Tendenz zum Stop“",
+   "name": "Palantir Technologies Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TEM",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 10:25 schloss bei 67,04 $ über dem Spannen-Hoch 66,97 $",
+   "level": 66.97,
+   "opening_range": {
+    "high": 66.97,
+    "low": 64.75
+   },
+   "last": {
+    "bar_start": "10:25",
+    "close": 67.04,
+    "vs_level_pct": 0.1
+   },
+   "checked": "2026-12-18T15:30:45.000151+00:00",
+   "bars": 12,
+   "trigger": {
+    "time_et": "10:30",
+    "time_berlin": "16:30",
+    "bar_start": "10:25",
+    "price": 67.04,
+    "pct_over": 0.1,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 67.04,
+    "stop": 65.86,
+    "target": 68.22,
+    "entry_time": "10:30 AM",
+    "risk_per_share": 1.18,
+    "target_r": 1.0
+   },
+   "tm": {
+    "id": "20261218-TEM-e",
+    "p_target": 0.4862,
+    "p_stop": 0.4869,
+    "p_neither": 0.0269,
+    "p_green": 0.4987,
+    "avg_R": -0.002,
+    "median_close": 66.97,
+    "p5_close": 63.55,
+    "p95_close": 70.59,
+    "until": "15:55",
+    "replays": 10000,
+    "pool_sessions": 58,
+    "verdict": "Etwa ein Münzwurf",
+    "verdict_en": "Close to a coin flip: target first 48.6 % vs stop first 48.7 %.",
+    "history": {
+     "sessions": 58,
+     "triggered": 30,
+     "target": 9,
+     "stop": 13,
+     "close": 8,
+     "avg_R": -0.147
+    }
+   },
+   "push_note": "Kein Push: Time Machine „Etwa ein Münzwurf“",
+   "name": "Tempus AI, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "GENB",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 13,40 $ bis 15:30 ET",
+   "level": 13.4,
+   "opening_range": {
+    "high": 13.4,
+    "low": 12.89
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 12.35,
+    "vs_level_pct": -7.84
+   },
+   "checked": "2026-12-18T20:35:45.000126+00:00",
+   "bars": 72,
+   "name": "Generate Biomedicines, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "GTN",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 7,54 $ bis 15:30 ET",
+   "level": 7.54,
+   "opening_range": {
+    "high": 7.54,
+    "low": 7.41
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 7.39,
+    "vs_level_pct": -1.92
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "Gray Media, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "LITE",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 704,49 $ bis 15:30 ET",
+   "level": 704.49,
+   "opening_range": {
+    "high": 704.49,
+    "low": 681.36
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 685.02,
+    "vs_level_pct": -2.76
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "Lumentum Holdings Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MOD",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 253,60 $ bis 15:30 ET",
+   "level": 253.6,
+   "opening_range": {
+    "high": 253.6,
+    "low": 253.35
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 252.88,
+    "vs_level_pct": -0.28
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "Modexus Solutions, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "MRVL",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 176,91 $ bis 15:30 ET",
+   "level": 176.91,
+   "opening_range": {
+    "high": 176.91,
+    "low": 171.99
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 173.31,
+    "vs_level_pct": -2.03
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "Marvell Technology, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ORCL",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 121,47 $ bis 15:30 ET",
+   "level": 121.47,
+   "opening_range": {
+    "high": 121.47,
+    "low": 119.03
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 121.1,
+    "vs_level_pct": -0.31
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "Oracle Corporation",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "RSI",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 13,36 $ bis 15:30 ET",
+   "level": 13.36,
+   "opening_range": {
+    "high": 13.36,
+    "low": 13.01
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 13.09,
+    "vs_level_pct": -2.06
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "Rush Street Interactive, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "RXO",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 29,99 $ bis 15:30 ET",
+   "level": 29.99,
+   "opening_range": {
+    "high": 29.99,
+    "low": 29.63
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 29.49,
+    "vs_level_pct": -1.67
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "RXO, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "SLDB",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 7,47 $ bis 15:30 ET",
+   "level": 7.47,
+   "opening_range": {
+    "high": 7.47,
+    "low": 7.18
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 7.22,
+    "vs_level_pct": -3.22
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "Solid Biosciences Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "SPCX",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 153,30 $ bis 15:30 ET",
+   "level": 153.3,
+   "opening_range": {
+    "high": 153.3,
+    "low": 150.85
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 152.18,
+    "vs_level_pct": -0.73
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "Space Exploration Technologies Corp.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "STX",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 630,84 $ bis 15:30 ET",
+   "level": 630.84,
+   "opening_range": {
+    "high": 630.84,
+    "low": 616.4
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 606.14,
+    "vs_level_pct": -3.92
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "Seagate Technology Holdings PLC",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "WDC",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 380,05 $ bis 15:30 ET",
+   "level": 380.05,
+   "opening_range": {
+    "high": 380.05,
+    "low": 370.14
+   },
+   "last": {
+    "bar_start": "15:25",
+    "close": 360.39,
+    "vs_level_pct": -5.17
+   },
+   "checked": "2026-12-18T20:30:45.000125+00:00",
+   "bars": 72,
+   "name": "Western Digital Corporation",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  }
+ ],
+ "window": [
+  "09:45",
+  "15:30"
+ ],
+ "plan_rule": "Stop = Mitte der Eröffnungsspanne, Ziel = 1R, glatt bis 15:55 ET",
+ "disclaimer": "Regelbasierte Signale aus freien, teils verzögerten Daten. Keine Anlageberatung, es wird nichts gekauft. Daytrading verliert bei den meisten Menschen Geld."
+}
