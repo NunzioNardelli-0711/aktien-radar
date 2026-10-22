@@ -1,0 +1,3070 @@
+{
+ "date": "2026-12-04",
+ "updated": "2026-12-04T08:46:29.452781+00:00",
+ "as_of": "2026-12-03",
+ "universe": 5918,
+ "fetched": 5918,
+ "scanned": 1472,
+ "failed": 0,
+ "filters": {
+  "min_price": 5.0,
+  "min_volume": 1000000
+ },
+ "per_setup": {
+  "Ausbruch über 20-Tage-Hoch": 216,
+  "Bullenflagge": 16,
+  "Zurück über 20-Tage-Linie": 94,
+  "Überverkauft (RSI < 30)": 47,
+  "Erholung aus überverkauft": 14
+ },
+ "hits_total": 371,
+ "hits": [
+  {
+   "symbol": "RSI",
+   "setups": [
+    "breakout_20d",
+    "reclaim_ma20",
+    "oversold_bounce"
+   ],
+   "price": 12.91,
+   "close_date": "2026-12-03",
+   "rsi": 49.4,
+   "volume": 6533281,
+   "name": "Rush Street Interactive, Inc.",
+   "value": 84344658,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie",
+    "Erholung aus überverkauft"
+   ]
+  },
+  {
+   "symbol": "WELL",
+   "setups": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "price": 250.74,
+   "close_date": "2026-12-03",
+   "rsi": 60.5,
+   "volume": 2425988,
+   "name": "Welltower Inc.",
+   "value": 608292231,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "VIK",
+   "setups": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "price": 102.6,
+   "close_date": "2026-12-03",
+   "rsi": 67.5,
+   "volume": 5101764,
+   "name": "Viking Holdings Ltd",
+   "value": 523440986,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "KYMR",
+   "setups": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "price": 178.72,
+   "close_date": "2026-12-03",
+   "rsi": 76.5,
+   "volume": 1761626,
+   "name": "Kymera Therapeutics, Inc.",
+   "value": 314837799,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "CELH",
+   "setups": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "price": 33.58,
+   "close_date": "2026-12-03",
+   "rsi": 60.5,
+   "volume": 8720600,
+   "name": "Celsius Holdings, Inc.",
+   "value": 292837748,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "CCTG",
+   "setups": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "price": 12.31,
+   "close_date": "2026-12-03",
+   "rsi": 72.3,
+   "volume": 20315261,
+   "name": "CCSC Technology International Holdings Limited",
+   "value": 250080863,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "MOD",
+   "setups": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "price": 148.01,
+   "close_date": "2026-12-03",
+   "rsi": 57.4,
+   "volume": 1400691,
+   "name": "Modexus Solutions, Inc.",
+   "value": 207316275,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "MGN",
+   "setups": [
+    "breakout_20d",
+    "oversold_bounce"
+   ],
+   "price": 5.11,
+   "close_date": "2026-12-03",
+   "rsi": 31.4,
+   "volume": 2154302,
+   "name": "Megan Holdings Limited",
+   "value": 11008483,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Erholung aus überverkauft"
+   ]
+  },
+  {
+   "symbol": "TSLA",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 424.76,
+   "close_date": "2026-12-03",
+   "rsi": 62.9,
+   "volume": 24072209,
+   "name": "Tesla, Inc.",
+   "value": 10224911495,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PANW",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 461.91,
+   "close_date": "2026-12-03",
+   "rsi": 74.2,
+   "volume": 19994500,
+   "name": "Palo Alto Networks, Inc.",
+   "value": 9235659495,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "INTC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 63.06,
+   "close_date": "2026-12-03",
+   "rsi": 47.7,
+   "volume": 100480231,
+   "name": "Intel Corporation",
+   "value": 6336283367,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CRWD",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 271.62,
+   "close_date": "2026-12-03",
+   "rsi": 65.5,
+   "volume": 22982907,
+   "name": "CrowdStrike Holdings, Inc.",
+   "value": 6242617199,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NET",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 373.65,
+   "close_date": "2026-12-03",
+   "rsi": 67.7,
+   "volume": 9904817,
+   "name": "Cloudflare, Inc.",
+   "value": 3700934872,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "IBM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 274.67,
+   "close_date": "2026-12-03",
+   "rsi": 72.1,
+   "volume": 13448352,
+   "name": "International Business Machines Corporation",
+   "value": 3693858844,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CSCO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 109.06,
+   "close_date": "2026-12-03",
+   "rsi": 62.1,
+   "volume": 32469697,
+   "name": "Cisco Systems, Inc.",
+   "value": 3541145155,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "DELL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 376.18,
+   "close_date": "2026-12-03",
+   "rsi": 52.1,
+   "volume": 7307346,
+   "name": "Dell Technologies Inc.",
+   "value": 2748877418,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "GEV",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 841.39,
+   "close_date": "2026-12-03",
+   "rsi": 54.9,
+   "volume": 2805177,
+   "name": "GE Vernova Inc.",
+   "value": 2360247876,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ZS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 302.75,
+   "close_date": "2026-12-03",
+   "rsi": 78.2,
+   "volume": 6930768,
+   "name": "Zscaler, Inc.",
+   "value": 2098290012,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BIIB",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 308.25,
+   "close_date": "2026-12-03",
+   "rsi": 76.8,
+   "volume": 5834839,
+   "name": "Biogen Inc.",
+   "value": 1798589122,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "FTNT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 164.58,
+   "close_date": "2026-12-03",
+   "rsi": 67.6,
+   "volume": 10483512,
+   "name": "Fortinet, Inc.",
+   "value": 1725376405,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PG",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 175.15,
+   "close_date": "2026-12-03",
+   "rsi": 68.2,
+   "volume": 9605554,
+   "name": "Procter & Gamble Company (The)",
+   "value": 1682412783,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "LSCC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 143.97,
+   "close_date": "2026-12-03",
+   "rsi": 67.3,
+   "volume": 11126676,
+   "name": "Lattice Semiconductor Corporation",
+   "value": 1601907544,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "COHR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 270.04,
+   "close_date": "2026-12-03",
+   "rsi": 60.6,
+   "volume": 5809476,
+   "name": "Coherent Corp.",
+   "value": 1568790899,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NXPI",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 286.82,
+   "close_date": "2026-12-03",
+   "rsi": 64.1,
+   "volume": 5222170,
+   "name": "NXP Semiconductors N.V.",
+   "value": 1497822799,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "DDOG",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 190.53,
+   "close_date": "2026-12-03",
+   "rsi": 49.4,
+   "volume": 7524833,
+   "name": "Datadog, Inc.",
+   "value": 1433706431,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "OKTA",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 232.17,
+   "close_date": "2026-12-03",
+   "rsi": 63.8,
+   "volume": 6008026,
+   "name": "Okta, Inc.",
+   "value": 1394883396,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PWR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 680.28,
+   "close_date": "2026-12-03",
+   "rsi": 61.7,
+   "volume": 1828457,
+   "name": "Quanta Services, Inc.",
+   "value": 1243862728,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CBRS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 128.03,
+   "close_date": "2026-12-03",
+   "rsi": 60.3,
+   "volume": 9151283,
+   "name": "Cerebras Systems Inc.",
+   "value": 1171638762,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "FFIV",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 391.9,
+   "close_date": "2026-12-03",
+   "rsi": 66.2,
+   "volume": 2850316,
+   "name": "F5, Inc.",
+   "value": 1117038840,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NTSK",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 37.03,
+   "close_date": "2026-12-03",
+   "rsi": 80.7,
+   "volume": 28262661,
+   "name": "Netskope, Inc.",
+   "value": 1046566337,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "WMB",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 73.83,
+   "close_date": "2026-12-03",
+   "rsi": 64.5,
+   "volume": 12341484,
+   "name": "Williams Companies, Inc. (The)",
+   "value": 911171764,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AKAM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 101.44,
+   "close_date": "2026-12-03",
+   "rsi": 63.1,
+   "volume": 8795460,
+   "name": "Akamai Technologies, Inc.",
+   "value": 892211462,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "LMT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 618.28,
+   "close_date": "2026-12-03",
+   "rsi": 60.5,
+   "volume": 1401483,
+   "name": "Lockheed Martin Corporation",
+   "value": 866508909,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ALNY",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 176.94,
+   "close_date": "2026-12-03",
+   "rsi": 53.3,
+   "volume": 4837654,
+   "name": "Alnylam Pharmaceuticals, Inc.",
+   "value": 855974499,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "RTX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 205.49,
+   "close_date": "2026-12-03",
+   "rsi": 63.0,
+   "volume": 3938141,
+   "name": "RTX Corporation",
+   "value": 809248594,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "HON",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 237.32,
+   "close_date": "2026-12-03",
+   "rsi": 66.1,
+   "volume": 3152189,
+   "name": "Honeywell International Inc.",
+   "value": 748077493,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ENTG",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 170.78,
+   "close_date": "2026-12-03",
+   "rsi": 62.7,
+   "volume": 4282805,
+   "name": "Entegris, Inc.",
+   "value": 731417438,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "QNT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 56.15,
+   "close_date": "2026-12-03",
+   "rsi": 74.1,
+   "volume": 12158508,
+   "name": "Quantinuum Inc.",
+   "value": 682700224,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "S",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 26.58,
+   "close_date": "2026-12-03",
+   "rsi": 62.9,
+   "volume": 24614252,
+   "name": "SentinelOne, Inc.",
+   "value": 654246818,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CRS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 321.89,
+   "close_date": "2026-12-03",
+   "rsi": 59.1,
+   "volume": 1942222,
+   "name": "Carpenter Technology Corporation",
+   "value": 625181840,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MLM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 561.14,
+   "close_date": "2026-12-03",
+   "rsi": 66.2,
+   "volume": 1059944,
+   "name": "Martin Marietta Materials, Inc.",
+   "value": 594776976,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "UPS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 119.13,
+   "close_date": "2026-12-03",
+   "rsi": 70.8,
+   "volume": 4954589,
+   "name": "United Parcel Service, Inc.",
+   "value": 590240188,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "XEL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 82.41,
+   "close_date": "2026-12-03",
+   "rsi": 65.7,
+   "volume": 6952498,
+   "name": "Xcel Energy Inc.",
+   "value": 572955360,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 96.15,
+   "close_date": "2026-12-03",
+   "rsi": 63.9,
+   "volume": 5642305,
+   "name": "Southern Company (The)",
+   "value": 542507626,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 433.52,
+   "close_date": "2026-12-03",
+   "rsi": 56.9,
+   "volume": 1233254,
+   "name": "Trane Technologies plc",
+   "value": 534640274,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "JCI",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 147.64,
+   "close_date": "2026-12-03",
+   "rsi": 57.5,
+   "volume": 3609885,
+   "name": "Johnson Controls International plc Ordinary Share",
+   "value": 532963421,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "LOW",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 238.08,
+   "close_date": "2026-12-03",
+   "rsi": 69.5,
+   "volume": 2238474,
+   "name": "Lowe's Companies, Inc.",
+   "value": 532935890,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CSX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 52.68,
+   "close_date": "2026-12-03",
+   "rsi": 60.8,
+   "volume": 9471188,
+   "name": "CSX Corporation",
+   "value": 498942184,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 257.99,
+   "close_date": "2026-12-03",
+   "rsi": 73.8,
+   "volume": 1900392,
+   "name": "SharkNinja, Inc.",
+   "value": 490282132,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "VRNS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 50.02,
+   "close_date": "2026-12-03",
+   "rsi": 62.7,
+   "volume": 9614430,
+   "name": "Varonis Systems, Inc.",
+   "value": 480913789,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "HWM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 231.35,
+   "close_date": "2026-12-03",
+   "rsi": 59.8,
+   "volume": 2062973,
+   "name": "Howmet Aerospace Inc.",
+   "value": 477268804,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CIFR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 7.39,
+   "close_date": "2026-12-03",
+   "rsi": 50.3,
+   "volume": 60435236,
+   "name": "Cipher Digital Inc.",
+   "value": 446616394,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TENB",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 55.97,
+   "close_date": "2026-12-03",
+   "rsi": 71.5,
+   "volume": 7832866,
+   "name": "Tenable Holdings, Inc.",
+   "value": 438405510,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NRG",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 102.9,
+   "close_date": "2026-12-03",
+   "rsi": 58.0,
+   "volume": 4168774,
+   "name": "NRG Energy, Inc.",
+   "value": 428966845,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "HONA",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 172.26,
+   "close_date": "2026-12-03",
+   "rsi": 59.6,
+   "volume": 2452688,
+   "name": "Honeywell Aerospace Inc.",
+   "value": 422500035,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "APO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 124.28,
+   "close_date": "2026-12-03",
+   "rsi": 57.9,
+   "volume": 3374002,
+   "name": "Apollo Global Management, Inc. (New)",
+   "value": 419320969,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SMMT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 28.32,
+   "close_date": "2026-12-03",
+   "rsi": 79.2,
+   "volume": 14680091,
+   "name": "Summit Therapeutics Inc.",
+   "value": 415740177,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CHKP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 176.28,
+   "close_date": "2026-12-03",
+   "rsi": 74.3,
+   "volume": 2266998,
+   "name": "Check Point Software Technologies Ltd.",
+   "value": 399626407,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "P",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 119.32,
+   "close_date": "2026-12-03",
+   "rsi": 57.1,
+   "volume": 3299589,
+   "name": "Everpure, Inc. Class A common stock",
+   "value": 393706959,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TOST",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 35.63,
+   "close_date": "2026-12-03",
+   "rsi": 60.7,
+   "volume": 10971287,
+   "name": "Toast, Inc.",
+   "value": 390906956,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MTZ",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 192.57,
+   "close_date": "2026-12-03",
+   "rsi": 57.8,
+   "volume": 2025429,
+   "name": "MasTec, Inc.",
+   "value": 390036863,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ROIV",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 47.19,
+   "close_date": "2026-12-03",
+   "rsi": 77.3,
+   "volume": 8259686,
+   "name": "Roivant Sciences Ltd.",
+   "value": 389774582,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CMG",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 38.6,
+   "close_date": "2026-12-03",
+   "rsi": 67.9,
+   "volume": 9894532,
+   "name": "Chipotle Mexican Grill, Inc.",
+   "value": 381928935,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PCAR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 113.11,
+   "close_date": "2026-12-03",
+   "rsi": 61.9,
+   "volume": 3371941,
+   "name": "PACCAR Inc.",
+   "value": 381400247,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BAH",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 98.06,
+   "close_date": "2026-12-03",
+   "rsi": 75.3,
+   "volume": 3847748,
+   "name": "Booz Allen Hamilton Holding Corporation",
+   "value": 377310169,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ODFL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 185.43,
+   "close_date": "2026-12-03",
+   "rsi": 61.8,
+   "volume": 1943938,
+   "name": "Old Dominion Freight Line, Inc.",
+   "value": 360464423,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CHRW",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 147.75,
+   "close_date": "2026-12-03",
+   "rsi": 62.2,
+   "volume": 2410604,
+   "name": "C.H. Robinson Worldwide, Inc.",
+   "value": 356166741,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PINS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 21.53,
+   "close_date": "2026-12-03",
+   "rsi": 62.0,
+   "volume": 16447306,
+   "name": "Pinterest, Inc.",
+   "value": 354110498,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CHYM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 35.51,
+   "close_date": "2026-12-03",
+   "rsi": 68.4,
+   "volume": 9786883,
+   "name": "Chime Financial, Inc.",
+   "value": 347532215,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "IR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 88.47,
+   "close_date": "2026-12-03",
+   "rsi": 66.0,
+   "volume": 3833735,
+   "name": "Ingersoll Rand Inc.",
+   "value": 339170535,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PCOR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 81.31,
+   "close_date": "2026-12-03",
+   "rsi": 74.4,
+   "volume": 3907178,
+   "name": "Procore Technologies, Inc.",
+   "value": 317692643,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CARR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 56.44,
+   "close_date": "2026-12-03",
+   "rsi": 59.4,
+   "volume": 5567939,
+   "name": "Carrier Global Corporation",
+   "value": 314254477,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "GTLB",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 54.14,
+   "close_date": "2026-12-03",
+   "rsi": 67.2,
+   "volume": 5703928,
+   "name": "GitLab Inc.",
+   "value": 308810662,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SAIC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 169.18,
+   "close_date": "2026-12-03",
+   "rsi": 75.2,
+   "volume": 1748874,
+   "name": "Science Applications International Corporation",
+   "value": 295874503,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "QLYS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 243.7,
+   "close_date": "2026-12-03",
+   "rsi": 68.0,
+   "volume": 1161818,
+   "name": "Qualys, Inc.",
+   "value": 283135047,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SAIL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 27.46,
+   "close_date": "2026-12-03",
+   "rsi": 75.0,
+   "volume": 10168631,
+   "name": "SailPoint, Inc.",
+   "value": 279230607,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ATI",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 201.75,
+   "close_date": "2026-12-03",
+   "rsi": 62.1,
+   "volume": 1382332,
+   "name": "ATI Inc.",
+   "value": 278885481,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "GMAB",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 59.94,
+   "close_date": "2026-12-03",
+   "rsi": 72.8,
+   "volume": 4567286,
+   "name": "Genmab A/S",
+   "value": 273763123,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "RPRX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 72.3,
+   "close_date": "2026-12-03",
+   "rsi": 68.6,
+   "volume": 3726231,
+   "name": "Royalty Pharma plc",
+   "value": 269406501,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CDW",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 181.21,
+   "close_date": "2026-12-03",
+   "rsi": 61.1,
+   "volume": 1483784,
+   "name": "CDW Corporation",
+   "value": 268876499,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SUNB",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 84.64,
+   "close_date": "2026-12-03",
+   "rsi": 62.1,
+   "volume": 3142134,
+   "name": "Sunbelt Rentals Holdings, Inc.",
+   "value": 265950222,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "QSR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 79.83,
+   "close_date": "2026-12-03",
+   "rsi": 65.3,
+   "volume": 3209006,
+   "name": "Restaurant Brands International Inc.",
+   "value": 256174949,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AEP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 130.3,
+   "close_date": "2026-12-03",
+   "rsi": 60.8,
+   "volume": 1938816,
+   "name": "American Electric Power Company, Inc.",
+   "value": 252627725,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CNP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 41.79,
+   "close_date": "2026-12-03",
+   "rsi": 61.9,
+   "volume": 5996644,
+   "name": "CenterPoint Energy, Inc (Holding Co)",
+   "value": 250599753,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "FROG",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 119.14,
+   "close_date": "2026-12-03",
+   "rsi": 60.7,
+   "volume": 2098970,
+   "name": "JFrog Ltd.",
+   "value": 250071286,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BB",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 10.83,
+   "close_date": "2026-12-03",
+   "rsi": 68.5,
+   "volume": 22758854,
+   "name": "BlackBerry Limited",
+   "value": 246478389,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "DT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 50.18,
+   "close_date": "2026-12-03",
+   "rsi": 53.7,
+   "volume": 4890065,
+   "name": "Dynatrace, Inc.",
+   "value": 245383462,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ELAN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 27.27,
+   "close_date": "2026-12-03",
+   "rsi": 64.7,
+   "volume": 8964599,
+   "name": "Elanco Animal Health Incorporated",
+   "value": 244464615,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "WEC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 119.33,
+   "close_date": "2026-12-03",
+   "rsi": 64.1,
+   "volume": 2014100,
+   "name": "WEC Energy Group, Inc.",
+   "value": 240342553,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AHR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 60.65,
+   "close_date": "2026-12-03",
+   "rsi": 64.7,
+   "volume": 3906303,
+   "name": "American Healthcare REIT, Inc.",
+   "value": 236917277,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 41.82,
+   "close_date": "2026-12-03",
+   "rsi": 60.3,
+   "volume": 5601032,
+   "name": "MP Materials Corp.",
+   "value": 234235158,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ARQQ",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 26.05,
+   "close_date": "2026-12-03",
+   "rsi": 72.8,
+   "volume": 8784078,
+   "name": "Arqit Quantum Inc.",
+   "value": 228825232,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AWK",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 155.28,
+   "close_date": "2026-12-03",
+   "rsi": 64.0,
+   "volume": 1469737,
+   "name": "American Water Works Company, Inc.",
+   "value": 228220761,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CLX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 111.99,
+   "close_date": "2026-12-03",
+   "rsi": 68.2,
+   "volume": 2029708,
+   "name": "Clorox Company (The)",
+   "value": 227306999,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "EXPD",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 207.94,
+   "close_date": "2026-12-03",
+   "rsi": 67.8,
+   "volume": 1083508,
+   "name": "Expeditors International of Washington, Inc.",
+   "value": 225304654,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "INFQ",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 10.1,
+   "close_date": "2026-12-03",
+   "rsi": 62.1,
+   "volume": 22233885,
+   "name": "Infleqtion, Inc.",
+   "value": 224562238,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CVLT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 174.48,
+   "close_date": "2026-12-03",
+   "rsi": 63.2,
+   "volume": 1254495,
+   "name": "Commvault Systems, Inc.",
+   "value": 218884288,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BWXT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 131.97,
+   "close_date": "2026-12-03",
+   "rsi": 59.0,
+   "volume": 1618387,
+   "name": "BWX Technologies, Inc.",
+   "value": 213578532,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AER",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 177.62,
+   "close_date": "2026-12-03",
+   "rsi": 68.2,
+   "volume": 1172838,
+   "name": "AerCap Holdings N.V.",
+   "value": 208319486,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TKO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 203.96,
+   "close_date": "2026-12-03",
+   "rsi": 65.7,
+   "volume": 1007983,
+   "name": "TKO Group Holdings, Inc.",
+   "value": 205588213,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "USFD",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 113.43,
+   "close_date": "2026-12-03",
+   "rsi": 65.1,
+   "volume": 1764892,
+   "name": "US Foods Holding Corp.",
+   "value": 200191700,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BAM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 55.41,
+   "close_date": "2026-12-03",
+   "rsi": 69.1,
+   "volume": 3562119,
+   "name": "Brookfield Asset Management Inc Class A Limited Voting Shares",
+   "value": 197377014,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PEG",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 76.8,
+   "close_date": "2026-12-03",
+   "rsi": 65.3,
+   "volume": 2432238,
+   "name": "Public Service Enterprise Group Incorporated",
+   "value": 186795878,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CCEP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 121.0,
+   "close_date": "2026-12-03",
+   "rsi": 64.4,
+   "volume": 1535591,
+   "name": "Coca-Cola Europacific Partners plc",
+   "value": 185806511,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ARMK",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 60.67,
+   "close_date": "2026-12-03",
+   "rsi": 68.0,
+   "volume": 2942026,
+   "name": "Aramark",
+   "value": 178492717,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "LDOS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 140.83,
+   "close_date": "2026-12-03",
+   "rsi": 65.0,
+   "volume": 1221775,
+   "name": "Leidos Holdings, Inc.",
+   "value": 172062573,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ELF",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 125.23,
+   "close_date": "2026-12-03",
+   "rsi": 65.4,
+   "volume": 1372905,
+   "name": "e.l.f. Beauty, Inc.",
+   "value": 171928893,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "EPAM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 166.57,
+   "close_date": "2026-12-03",
+   "rsi": 66.4,
+   "volume": 1024953,
+   "name": "EPAM Systems, Inc.",
+   "value": 170726421,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ARES",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 140.14,
+   "close_date": "2026-12-03",
+   "rsi": 63.7,
+   "volume": 1208959,
+   "name": "Ares Management Corporation",
+   "value": 169423514,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "LQDA",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 60.91,
+   "close_date": "2026-12-03",
+   "rsi": 66.3,
+   "volume": 2651087,
+   "name": "Liquidia Corporation",
+   "value": 161477709,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "LNT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 73.86,
+   "close_date": "2026-12-03",
+   "rsi": 62.2,
+   "volume": 2151974,
+   "name": "Alliant Energy Corporation",
+   "value": 158944800,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BNTX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 97.03,
+   "close_date": "2026-12-03",
+   "rsi": 66.2,
+   "volume": 1616532,
+   "name": "BioNTech SE",
+   "value": 156852100,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SARO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 29.71,
+   "close_date": "2026-12-03",
+   "rsi": 73.2,
+   "volume": 5205768,
+   "name": "StandardAero, Inc.",
+   "value": 154663367,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "EIX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 64.2,
+   "close_date": "2026-12-03",
+   "rsi": 69.2,
+   "volume": 2386406,
+   "name": "Edison International",
+   "value": 153207265,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SEI",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 74.71,
+   "close_date": "2026-12-03",
+   "rsi": 61.7,
+   "volume": 2048490,
+   "name": "Solaris Energy Infrastructure, Inc.",
+   "value": 153042688,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 43.99,
+   "close_date": "2026-12-03",
+   "rsi": 68.0,
+   "volume": 3206499,
+   "name": "Brookfield Corporation Class A Limited Voting Shares",
+   "value": 141053891,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "FR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 55.99,
+   "close_date": "2026-12-03",
+   "rsi": 53.6,
+   "volume": 2334110,
+   "name": "First Industrial Realty Trust, Inc.",
+   "value": 130686819,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "DCI",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 92.15,
+   "close_date": "2026-12-03",
+   "rsi": 65.6,
+   "volume": 1380334,
+   "name": "Donaldson Company, Inc.",
+   "value": 127197778,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PVH",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 100.11,
+   "close_date": "2026-12-03",
+   "rsi": 61.5,
+   "volume": 1263585,
+   "name": "PVH Corp.",
+   "value": 126497494,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TNGX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 27.09,
+   "close_date": "2026-12-03",
+   "rsi": 62.2,
+   "volume": 4636060,
+   "name": "Tango Therapeutics, Inc.",
+   "value": 125590865,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "DEO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 104.19,
+   "close_date": "2026-12-03",
+   "rsi": 64.9,
+   "volume": 1184506,
+   "name": "Diageo plc",
+   "value": 123413680,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "VIAV",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 33.02,
+   "close_date": "2026-12-03",
+   "rsi": 54.6,
+   "volume": 3729557,
+   "name": "Viavi Solutions Inc.",
+   "value": 123149972,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BWA",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 52.38,
+   "close_date": "2026-12-03",
+   "rsi": 51.5,
+   "volume": 2344094,
+   "name": "BorgWarner Inc.",
+   "value": 122783644,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "FLS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 87.67,
+   "close_date": "2026-12-03",
+   "rsi": 66.1,
+   "volume": 1381567,
+   "name": "Flowserve Corporation",
+   "value": 121121979,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SOLS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 71.64,
+   "close_date": "2026-12-03",
+   "rsi": 65.4,
+   "volume": 1660979,
+   "name": "Solstice Advanced Materials Inc.",
+   "value": 118992536,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AMTM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 24.97,
+   "close_date": "2026-12-03",
+   "rsi": 66.9,
+   "volume": 4764492,
+   "name": "Amentum Holdings, Inc.",
+   "value": 118969365,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "APG",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 48.24,
+   "close_date": "2026-12-03",
+   "rsi": 69.4,
+   "volume": 2457943,
+   "name": "APi Group Corporation",
+   "value": 118571170,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "LTH",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 49.62,
+   "close_date": "2026-12-03",
+   "rsi": 64.0,
+   "volume": 2378310,
+   "name": "Life Time Group Holdings, Inc.",
+   "value": 118011742,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NAVN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 30.18,
+   "close_date": "2026-12-03",
+   "rsi": 69.3,
+   "volume": 3849295,
+   "name": "Navan, Inc.",
+   "value": 116171723,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SVAQ",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 10.61,
+   "close_date": "2026-12-03",
+   "rsi": 86.6,
+   "volume": 10852070,
+   "name": "Silicon Valley Acquisition Corp.",
+   "value": 115140463,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "JAN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 35.0,
+   "close_date": "2026-12-03",
+   "rsi": 71.6,
+   "volume": 3256839,
+   "name": "Janus Living, Inc. Class A-1",
+   "value": 113989365,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "OGE",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 52.09,
+   "close_date": "2026-12-03",
+   "rsi": 66.1,
+   "volume": 2151724,
+   "name": "OGE Energy Corp",
+   "value": 112083303,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "WTRG",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 46.89,
+   "close_date": "2026-12-03",
+   "rsi": 64.4,
+   "volume": 2373311,
+   "name": "Essential Utilities, Inc.",
+   "value": 111284553,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "COGT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 39.08,
+   "close_date": "2026-12-03",
+   "rsi": 71.4,
+   "volume": 2835146,
+   "name": "Cogent Biosciences, Inc.",
+   "value": 110797506,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ATEN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 34.35,
+   "close_date": "2026-12-03",
+   "rsi": 69.1,
+   "volume": 3190515,
+   "name": "A10 Networks, Inc.",
+   "value": 109594190,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "RAL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 76.21,
+   "close_date": "2026-12-03",
+   "rsi": 64.6,
+   "volume": 1430423,
+   "name": "Ralliant Corporation",
+   "value": 109012537,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "GEO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 34.68,
+   "close_date": "2026-12-03",
+   "rsi": 67.8,
+   "volume": 3130552,
+   "name": "Geo Group Inc (The) REIT",
+   "value": 108567543,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "RXO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 29.61,
+   "close_date": "2026-12-03",
+   "rsi": 66.6,
+   "volume": 3470529,
+   "name": "RXO, Inc.",
+   "value": 102762364,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ALGM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 33.57,
+   "close_date": "2026-12-03",
+   "rsi": 58.1,
+   "volume": 2831624,
+   "name": "Allegro MicroSystems, Inc.",
+   "value": 95057618,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "FLR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 52.07,
+   "close_date": "2026-12-03",
+   "rsi": 61.8,
+   "volume": 1788995,
+   "name": "Fluor Corporation",
+   "value": 93152970,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "GXO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 59.83,
+   "close_date": "2026-12-03",
+   "rsi": 69.8,
+   "volume": 1547254,
+   "name": "GXO Logistics, Inc.",
+   "value": 92572207,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AXTA",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 38.43,
+   "close_date": "2026-12-03",
+   "rsi": 64.5,
+   "volume": 2368176,
+   "name": "Axalta Coating Systems Ltd.",
+   "value": 91009004,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MIR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 19.54,
+   "close_date": "2026-12-03",
+   "rsi": 63.3,
+   "volume": 4393814,
+   "name": "Mirion Technologies, Inc.",
+   "value": 85855126,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "KLAR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 14.79,
+   "close_date": "2026-12-03",
+   "rsi": 60.8,
+   "volume": 5714708,
+   "name": "Klarna Group plc",
+   "value": 84520531,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TGTX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 70.48,
+   "close_date": "2026-12-03",
+   "rsi": 66.3,
+   "volume": 1169453,
+   "name": "TG Therapeutics, Inc.",
+   "value": 82423047,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "VOR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 21.64,
+   "close_date": "2026-12-03",
+   "rsi": 61.2,
+   "volume": 3795980,
+   "name": "Vor Biopharma Inc.",
+   "value": 82145007,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AMRX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 23.46,
+   "close_date": "2026-12-03",
+   "rsi": 70.0,
+   "volume": 3386540,
+   "name": "Amneal Pharmaceuticals, Inc.",
+   "value": 79448228,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "FCEL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 11.12,
+   "close_date": "2026-12-03",
+   "rsi": 56.1,
+   "volume": 7128684,
+   "name": "FuelCell Energy, Inc.",
+   "value": 79270966,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TEX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 62.19,
+   "close_date": "2026-12-03",
+   "rsi": 62.8,
+   "volume": 1224404,
+   "name": "Terex Corporation",
+   "value": 76145685,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MWH",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 31.61,
+   "close_date": "2026-12-03",
+   "rsi": 67.6,
+   "volume": 2298990,
+   "name": "SOLV Energy, Inc.",
+   "value": 72671074,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ALKS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 52.65,
+   "close_date": "2026-12-03",
+   "rsi": 71.0,
+   "volume": 1353666,
+   "name": "Alkermes plc",
+   "value": 71270515,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "KD",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 17.28,
+   "close_date": "2026-12-03",
+   "rsi": 63.5,
+   "volume": 4065938,
+   "name": "Kyndryl Holdings, Inc.",
+   "value": 70259409,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "IMVT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 39.04,
+   "close_date": "2026-12-03",
+   "rsi": 70.3,
+   "volume": 1795461,
+   "name": "Immunovant, Inc.",
+   "value": 70094797,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PSN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 58.28,
+   "close_date": "2026-12-03",
+   "rsi": 74.7,
+   "volume": 1185386,
+   "name": "Parsons Corporation",
+   "value": 69084296,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ZWS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 47.05,
+   "close_date": "2026-12-03",
+   "rsi": 58.4,
+   "volume": 1465575,
+   "name": "Zurn Elkay Water Solutions Corporation",
+   "value": 68955304,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "REPL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 25.69,
+   "close_date": "2026-12-03",
+   "rsi": 74.0,
+   "volume": 2588588,
+   "name": "Replimune Group, Inc.",
+   "value": 66500826,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "LBRT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 14.39,
+   "close_date": "2026-12-03",
+   "rsi": 55.2,
+   "volume": 4490131,
+   "name": "Liberty Energy Inc. Class A common stock",
+   "value": 64612985,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BEPC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 34.95,
+   "close_date": "2026-12-03",
+   "rsi": 73.3,
+   "volume": 1847405,
+   "name": "Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares",
+   "value": 64566805,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "EQPT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 18.09,
+   "close_date": "2026-12-03",
+   "rsi": 61.1,
+   "volume": 3527984,
+   "name": "EquipmentShare.com Inc",
+   "value": 63821231,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BEAM",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 28.51,
+   "close_date": "2026-12-03",
+   "rsi": 64.8,
+   "volume": 2199202,
+   "name": "Beam Therapeutics Inc.",
+   "value": 62699249,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "UMAC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 13.86,
+   "close_date": "2026-12-03",
+   "rsi": 56.2,
+   "volume": 4446619,
+   "name": "Unusual Machines, Inc.",
+   "value": 61630139,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TVTX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 57.3,
+   "close_date": "2026-12-03",
+   "rsi": 62.1,
+   "volume": 1032845,
+   "name": "Travere Therapeutics, Inc.",
+   "value": 59182018,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CTRI",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 23.18,
+   "close_date": "2026-12-03",
+   "rsi": 58.6,
+   "volume": 2488139,
+   "name": "Centuri Holdings, Inc.",
+   "value": 57675062,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BRBR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 16.95,
+   "close_date": "2026-12-03",
+   "rsi": 82.3,
+   "volume": 3382864,
+   "name": "BellRing Brands, Inc.",
+   "value": 57339545,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "POR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 46.84,
+   "close_date": "2026-12-03",
+   "rsi": 60.0,
+   "volume": 1179209,
+   "name": "Portland General Electric Co",
+   "value": 55234150,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PRCT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 28.92,
+   "close_date": "2026-12-03",
+   "rsi": 76.0,
+   "volume": 1883798,
+   "name": "PROCEPT BioRobotics Corporation",
+   "value": 54479438,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "WEN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 9.54,
+   "close_date": "2026-12-03",
+   "rsi": 77.0,
+   "volume": 5488854,
+   "name": "Wendy's Company (The)",
+   "value": 52363667,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "GTX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 21.88,
+   "close_date": "2026-12-03",
+   "rsi": 51.8,
+   "volume": 2385284,
+   "name": "Garrett Motion Inc.",
+   "value": 52190014,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AVPT",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 18.66,
+   "close_date": "2026-12-03",
+   "rsi": 70.4,
+   "volume": 2759933,
+   "name": "AvePoint, Inc.",
+   "value": 51500350,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ERAS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 18.71,
+   "close_date": "2026-12-03",
+   "rsi": 68.6,
+   "volume": 2735586,
+   "name": "Erasca, Inc.",
+   "value": 51182814,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NUAI",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 5.38,
+   "close_date": "2026-12-03",
+   "rsi": 67.8,
+   "volume": 9396985,
+   "name": "New Era Energy & Digital, Inc.",
+   "value": 50555779,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "GDYN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 14.72,
+   "close_date": "2026-12-03",
+   "rsi": 69.2,
+   "volume": 3378616,
+   "name": "Grid Dynamics Holdings, Inc.",
+   "value": 49733228,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "INIO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 15.82,
+   "close_date": "2026-12-03",
+   "rsi": 55.0,
+   "volume": 3013368,
+   "name": "INNIO N.V.",
+   "value": 47671482,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NUVB",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 5.24,
+   "close_date": "2026-12-03",
+   "rsi": 68.5,
+   "volume": 8926745,
+   "name": "Nuvation Bio Inc.",
+   "value": 46776144,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SBRA",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 21.56,
+   "close_date": "2026-12-03",
+   "rsi": 64.3,
+   "volume": 2165363,
+   "name": "Sabra Health Care REIT, Inc.",
+   "value": 46685226,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NAMS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 26.09,
+   "close_date": "2026-12-03",
+   "rsi": 70.4,
+   "volume": 1745222,
+   "name": "NewAmsterdam Pharma Company N.V.",
+   "value": 45532842,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SILC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 38.0,
+   "close_date": "2026-12-03",
+   "rsi": 60.6,
+   "volume": 1188934,
+   "name": "Silicom Ltd",
+   "value": 45179492,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "EXTR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 28.25,
+   "close_date": "2026-12-03",
+   "rsi": 63.8,
+   "volume": 1572370,
+   "name": "Extreme Networks, Inc.",
+   "value": 44419452,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "UPBD",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 29.62,
+   "close_date": "2026-12-03",
+   "rsi": 75.0,
+   "volume": 1415316,
+   "name": "Upbound Group, Inc.",
+   "value": 41921660,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ADTN",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 5.83,
+   "close_date": "2026-12-03",
+   "rsi": 60.7,
+   "volume": 7088438,
+   "name": "ADTRAN Holdings, Inc.",
+   "value": 41325594,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "DNLI",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 23.1,
+   "close_date": "2026-12-03",
+   "rsi": 71.8,
+   "volume": 1717681,
+   "name": "Denali Therapeutics Inc.",
+   "value": 39678431,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "RPD",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 18.14,
+   "close_date": "2026-12-03",
+   "rsi": 68.0,
+   "volume": 2163963,
+   "name": "Rapid7, Inc.",
+   "value": 39254289,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BEP",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 34.85,
+   "close_date": "2026-12-03",
+   "rsi": 75.2,
+   "volume": 1093976,
+   "name": "Brookfield Renewable Partners L.P. Limited Partnership Units",
+   "value": 38125064,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SNDX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 10.71,
+   "close_date": "2026-12-03",
+   "rsi": 48.7,
+   "volume": 3480587,
+   "name": "Syndax Pharmaceuticals, Inc.",
+   "value": 37277087,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MAIR",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 24.82,
+   "close_date": "2026-12-03",
+   "rsi": 57.9,
+   "volume": 1500343,
+   "name": "Madison Air Solutions Corporation",
+   "value": 37238513,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SHO",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 13.28,
+   "close_date": "2026-12-03",
+   "rsi": 64.4,
+   "volume": 2783957,
+   "name": "Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc.",
+   "value": 36970949,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "TAC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 14.89,
+   "close_date": "2026-12-03",
+   "rsi": 72.6,
+   "volume": 2462648,
+   "name": "TransAlta Corporation",
+   "value": 36668829,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "HLF",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 18.66,
+   "close_date": "2026-12-03",
+   "rsi": 77.0,
+   "volume": 1910107,
+   "name": "Herbalife Ltd.",
+   "value": 35642597,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ALH",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 26.35,
+   "close_date": "2026-12-03",
+   "rsi": 71.7,
+   "volume": 1352353,
+   "name": "Alliance Laundry Holdings Inc.",
+   "value": 35634502,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ARX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 20.0,
+   "close_date": "2026-12-03",
+   "rsi": 66.1,
+   "volume": 1739012,
+   "name": "Accelerant Holdings",
+   "value": 34780240,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MLTX",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 15.92,
+   "close_date": "2026-12-03",
+   "rsi": 73.5,
+   "volume": 2059438,
+   "name": "MoonLake Immunotherapeutics",
+   "value": 32786253,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "DXC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 15.38,
+   "close_date": "2026-12-03",
+   "rsi": 58.8,
+   "volume": 2099500,
+   "name": "DXC Technology Company",
+   "value": 32290310,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "RARE",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 18.67,
+   "close_date": "2026-12-03",
+   "rsi": 63.7,
+   "volume": 1721340,
+   "name": "Ultragenyx Pharmaceutical Inc.",
+   "value": 32137418,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PRVA",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 26.84,
+   "close_date": "2026-12-03",
+   "rsi": 72.7,
+   "volume": 1192152,
+   "name": "Privia Health Group, Inc.",
+   "value": 31997360,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AMSC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 26.84,
+   "close_date": "2026-12-03",
+   "rsi": 58.5,
+   "volume": 1110992,
+   "name": "American Superconductor Corporation",
+   "value": 29819025,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BHC",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 8.87,
+   "close_date": "2026-12-03",
+   "rsi": 63.7,
+   "volume": 3316438,
+   "name": "Bausch Health Companies Inc.",
+   "value": 29416805,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "WYFI",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 11.19,
+   "close_date": "2026-12-03",
+   "rsi": 58.3,
+   "volume": 2588162,
+   "name": "WhiteFiber, Inc.",
+   "value": 28961533,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CMPS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 9.71,
+   "close_date": "2026-12-03",
+   "rsi": 51.8,
+   "volume": 2878060,
+   "name": "COMPASS Pathways Plc",
+   "value": 27945963,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NABL",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 5.53,
+   "close_date": "2026-12-03",
+   "rsi": 65.7,
+   "volume": 5043508,
+   "name": "N-able, Inc.",
+   "value": 27890599,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "RCUS",
+   "setups": [
+    "breakout_20d"
+   ],
+   "price": 20.13,
+   "close_date": "2026-12-03",
+   "rsi": 59.0,
+   "volume": 1337199,
+   "name": "Arcus Biosciences, Inc.",
+   "value": 26917816,
+   "labels": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  }
+ ],
+ "watch": [
+  "RSI",
+  "WELL",
+  "VIK",
+  "KYMR",
+  "CELH",
+  "CCTG",
+  "MOD",
+  "MGN",
+  "TSLA",
+  "PANW",
+  "INTC",
+  "CRWD",
+  "NET",
+  "IBM",
+  "CSCO",
+  "DELL",
+  "GEV",
+  "ZS",
+  "BIIB",
+  "FTNT",
+  "PG",
+  "LSCC",
+  "COHR",
+  "NXPI",
+  "DDOG"
+ ],
+ "orb_universe": 1475,
+ "hinweis": "Ein Scan ist eine Liste von Charts, die eine Regel erfüllen – keine Kaufliste."
+}
