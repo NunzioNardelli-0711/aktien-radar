@@ -1,0 +1,912 @@
+{
+ "date": "2026-12-24",
+ "updated": "2026-12-24T23:41:45.833834+00:00",
+ "items": [
+  {
+   "symbol": "ANET",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 234,24 $ über dem Spannen-Hoch 233,80 $",
+   "level": 233.8,
+   "opening_range": {
+    "high": 233.8,
+    "low": 231.45
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 234.24,
+    "vs_level_pct": 0.19
+   },
+   "checked": "2026-12-24T14:50:45.000162+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 234.24,
+    "pct_over": 0.19,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 234.24,
+    "stop": 232.62,
+    "target": 235.86,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 1.62,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Arista Networks, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "CPRT",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 10:45 schloss bei 34,03 $ über dem Spannen-Hoch 34,01 $",
+   "level": 34.01,
+   "opening_range": {
+    "high": 34.01,
+    "low": 33.85
+   },
+   "last": {
+    "bar_start": "10:45",
+    "close": 34.03,
+    "vs_level_pct": 0.04
+   },
+   "checked": "2026-12-24T15:50:45.000136+00:00",
+   "bars": 16,
+   "trigger": {
+    "time_et": "10:50",
+    "time_berlin": "16:50",
+    "bar_start": "10:45",
+    "price": 34.03,
+    "pct_over": 0.04,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 34.03,
+    "stop": 33.89,
+    "target": 34.17,
+    "entry_time": "10:50 AM",
+    "risk_per_share": 0.14,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Copart, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "CRWV",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:50 schloss bei 56,84 $ über dem Spannen-Hoch 56,60 $",
+   "level": 56.6,
+   "opening_range": {
+    "high": 56.6,
+    "low": 54.9
+   },
+   "last": {
+    "bar_start": "09:50",
+    "close": 56.84,
+    "vs_level_pct": 0.42
+   },
+   "checked": "2026-12-24T14:55:45.000140+00:00",
+   "bars": 5,
+   "trigger": {
+    "time_et": "09:55",
+    "time_berlin": "15:55",
+    "bar_start": "09:50",
+    "price": 56.84,
+    "pct_over": 0.42,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 56.84,
+    "stop": 55.75,
+    "target": 57.93,
+    "entry_time": "9:55 AM",
+    "risk_per_share": 1.09,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "CoreWeave, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "DIS",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 135,90 $ über dem Spannen-Hoch 135,89 $",
+   "level": 135.89,
+   "opening_range": {
+    "high": 135.89,
+    "low": 135.25
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 135.9,
+    "vs_level_pct": 0.01
+   },
+   "checked": "2026-12-24T14:50:45.000162+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 135.9,
+    "pct_over": 0.01,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 135.9,
+    "stop": 135.35,
+    "target": 136.45,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 0.55,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Walt Disney Company (The)",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "EMBJ",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:45 schloss bei 20,54 $ über dem Spannen-Hoch 20,53 $",
+   "level": 20.53,
+   "opening_range": {
+    "high": 20.53,
+    "low": 20.34
+   },
+   "last": {
+    "bar_start": "09:45",
+    "close": 20.54,
+    "vs_level_pct": 0.02
+   },
+   "checked": "2026-12-24T14:50:45.000162+00:00",
+   "bars": 4,
+   "trigger": {
+    "time_et": "09:50",
+    "time_berlin": "15:50",
+    "bar_start": "09:45",
+    "price": 20.54,
+    "pct_over": 0.02,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 20.54,
+    "stop": 20.43,
+    "target": 20.65,
+    "entry_time": "9:50 AM",
+    "risk_per_share": 0.11,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Embraer S.A.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Überverkauft (RSI < 30)",
+    "Erholung aus überverkauft"
+   ]
+  },
+  {
+   "symbol": "FTNT",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:50 schloss bei 203,51 $ über dem Spannen-Hoch 202,90 $",
+   "level": 202.9,
+   "opening_range": {
+    "high": 202.9,
+    "low": 199.89
+   },
+   "last": {
+    "bar_start": "09:50",
+    "close": 203.51,
+    "vs_level_pct": 0.3
+   },
+   "checked": "2026-12-24T14:55:45.000140+00:00",
+   "bars": 5,
+   "trigger": {
+    "time_et": "09:55",
+    "time_berlin": "15:55",
+    "bar_start": "09:50",
+    "price": 203.51,
+    "pct_over": 0.3,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 203.51,
+    "stop": 201.39,
+    "target": 205.63,
+    "entry_time": "9:55 AM",
+    "risk_per_share": 2.12,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Fortinet, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "GE",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:50 schloss bei 359,26 $ über dem Spannen-Hoch 358,80 $",
+   "level": 358.8,
+   "opening_range": {
+    "high": 358.8,
+    "low": 355.29
+   },
+   "last": {
+    "bar_start": "09:50",
+    "close": 359.26,
+    "vs_level_pct": 0.13
+   },
+   "checked": "2026-12-24T14:55:45.000140+00:00",
+   "bars": 5,
+   "trigger": {
+    "time_et": "09:55",
+    "time_berlin": "15:55",
+    "bar_start": "09:50",
+    "price": 359.26,
+    "pct_over": 0.13,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 359.26,
+    "stop": 357.04,
+    "target": 361.48,
+    "entry_time": "9:55 AM",
+    "risk_per_share": 2.22,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "GE Aerospace",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "HCA",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 10:05 schloss bei 515,86 $ über dem Spannen-Hoch 515,83 $",
+   "level": 515.83,
+   "opening_range": {
+    "high": 515.83,
+    "low": 505.46
+   },
+   "last": {
+    "bar_start": "10:05",
+    "close": 515.86,
+    "vs_level_pct": 0.01
+   },
+   "checked": "2026-12-24T15:10:45.000149+00:00",
+   "bars": 8,
+   "trigger": {
+    "time_et": "10:10",
+    "time_berlin": "16:10",
+    "bar_start": "10:05",
+    "price": 515.86,
+    "pct_over": 0.01,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 515.86,
+    "stop": 510.64,
+    "target": 521.08,
+    "entry_time": "10:10 AM",
+    "risk_per_share": 5.22,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "HCA Healthcare, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "HPE",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 10:00 schloss bei 50,41 $ über dem Spannen-Hoch 50,40 $",
+   "level": 50.4,
+   "opening_range": {
+    "high": 50.4,
+    "low": 49.85
+   },
+   "last": {
+    "bar_start": "10:00",
+    "close": 50.41,
+    "vs_level_pct": 0.02
+   },
+   "checked": "2026-12-24T15:05:45.000130+00:00",
+   "bars": 7,
+   "trigger": {
+    "time_et": "10:05",
+    "time_berlin": "16:05",
+    "bar_start": "10:00",
+    "price": 50.41,
+    "pct_over": 0.02,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 50.41,
+    "stop": 50.12,
+    "target": 50.7,
+    "entry_time": "10:05 AM",
+    "risk_per_share": 0.29,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Hewlett Packard Enterprise Company",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "ISRG",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 10:40 schloss bei 439,65 $ über dem Spannen-Hoch 439,05 $",
+   "level": 439.05,
+   "opening_range": {
+    "high": 439.05,
+    "low": 437.0
+   },
+   "last": {
+    "bar_start": "10:40",
+    "close": 439.65,
+    "vs_level_pct": 0.14
+   },
+   "checked": "2026-12-24T15:45:45.000148+00:00",
+   "bars": 15,
+   "trigger": {
+    "time_et": "10:45",
+    "time_berlin": "16:45",
+    "bar_start": "10:40",
+    "price": 439.65,
+    "pct_over": 0.14,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 439.65,
+    "stop": 437.89,
+    "target": 441.41,
+    "entry_time": "10:45 AM",
+    "risk_per_share": 1.76,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Intuitive Surgical, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "MCHP",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:50 schloss bei 67,11 $ über dem Spannen-Hoch 67,08 $",
+   "level": 67.08,
+   "opening_range": {
+    "high": 67.08,
+    "low": 66.34
+   },
+   "last": {
+    "bar_start": "09:50",
+    "close": 67.11,
+    "vs_level_pct": 0.04
+   },
+   "checked": "2026-12-24T14:55:45.000140+00:00",
+   "bars": 5,
+   "trigger": {
+    "time_et": "09:55",
+    "time_berlin": "15:55",
+    "bar_start": "09:50",
+    "price": 67.11,
+    "pct_over": 0.04,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 67.11,
+    "stop": 66.71,
+    "target": 67.51,
+    "entry_time": "9:55 AM",
+    "risk_per_share": 0.4,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Microchip Technology Incorporated",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "NFLX",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 11:05 schloss bei 65,64 $ über dem Spannen-Hoch 65,60 $",
+   "level": 65.6,
+   "opening_range": {
+    "high": 65.6,
+    "low": 64.82
+   },
+   "last": {
+    "bar_start": "11:05",
+    "close": 65.64,
+    "vs_level_pct": 0.05
+   },
+   "checked": "2026-12-24T16:10:45.000129+00:00",
+   "bars": 20,
+   "trigger": {
+    "time_et": "11:10",
+    "time_berlin": "17:10",
+    "bar_start": "11:05",
+    "price": 65.64,
+    "pct_over": 0.05,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 65.64,
+    "stop": 65.21,
+    "target": 66.07,
+    "entry_time": "11:10 AM",
+    "risk_per_share": 0.43,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Netflix, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PANW",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:50 schloss bei 505,42 $ über dem Spannen-Hoch 504,84 $",
+   "level": 504.84,
+   "opening_range": {
+    "high": 504.84,
+    "low": 496.8
+   },
+   "last": {
+    "bar_start": "09:50",
+    "close": 505.42,
+    "vs_level_pct": 0.12
+   },
+   "checked": "2026-12-24T14:55:45.000140+00:00",
+   "bars": 5,
+   "trigger": {
+    "time_et": "09:55",
+    "time_berlin": "15:55",
+    "bar_start": "09:50",
+    "price": 505.42,
+    "pct_over": 0.12,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 505.42,
+    "stop": 500.82,
+    "target": 510.02,
+    "entry_time": "9:55 AM",
+    "risk_per_share": 4.6,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Palo Alto Networks, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "PLTR",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 09:50 schloss bei 209,36 $ über dem Spannen-Hoch 209,35 $",
+   "level": 209.35,
+   "opening_range": {
+    "high": 209.35,
+    "low": 206.94
+   },
+   "last": {
+    "bar_start": "09:50",
+    "close": 209.36,
+    "vs_level_pct": 0.01
+   },
+   "checked": "2026-12-24T14:55:45.000140+00:00",
+   "bars": 5,
+   "trigger": {
+    "time_et": "09:55",
+    "time_berlin": "15:55",
+    "bar_start": "09:50",
+    "price": 209.36,
+    "pct_over": 0.01,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 209.36,
+    "stop": 208.14,
+    "target": 210.58,
+    "entry_time": "9:55 AM",
+    "risk_per_share": 1.22,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Palantir Technologies Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "T",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 10:00 schloss bei 24,38 $ über dem Spannen-Hoch 24,36 $",
+   "level": 24.36,
+   "opening_range": {
+    "high": 24.36,
+    "low": 24.13
+   },
+   "last": {
+    "bar_start": "10:00",
+    "close": 24.38,
+    "vs_level_pct": 0.06
+   },
+   "checked": "2026-12-24T15:05:45.000130+00:00",
+   "bars": 7,
+   "trigger": {
+    "time_et": "10:05",
+    "time_berlin": "16:05",
+    "bar_start": "10:00",
+    "price": 24.38,
+    "pct_over": 0.06,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 24.38,
+    "stop": 24.24,
+    "target": 24.52,
+    "entry_time": "10:05 AM",
+    "risk_per_share": 0.14,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "AT&T Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "V",
+   "status": "triggered",
+   "status_de": "Einstieg ausgelöst",
+   "reason": "Kerze 10:00 schloss bei 446,38 $ über dem Spannen-Hoch 446,25 $",
+   "level": 446.25,
+   "opening_range": {
+    "high": 446.25,
+    "low": 442.02
+   },
+   "last": {
+    "bar_start": "10:00",
+    "close": 446.38,
+    "vs_level_pct": 0.03
+   },
+   "checked": "2026-12-24T15:05:45.000130+00:00",
+   "bars": 7,
+   "trigger": {
+    "time_et": "10:05",
+    "time_berlin": "16:05",
+    "bar_start": "10:00",
+    "price": 446.38,
+    "pct_over": 0.03,
+    "minutes_since": 0
+   },
+   "plan": {
+    "entry": 446.38,
+    "stop": 444.13,
+    "target": 448.63,
+    "entry_time": "10:05 AM",
+    "risk_per_share": 2.25,
+    "target_r": 1.0
+   },
+   "tm": {
+    "error": "--until must be on the 5-minute grid and no later than 1:00 PM (an early close)"
+   },
+   "push_note": "Kein Push: Time Machine „nicht verfügbar“",
+   "name": "Visa Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "AMZN",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 275,58 $ bis 12:30 ET",
+   "level": 275.58,
+   "opening_range": {
+    "high": 275.58,
+    "low": 274.15
+   },
+   "last": {
+    "bar_start": "12:25",
+    "close": 273.34,
+    "vs_level_pct": -0.81
+   },
+   "checked": "2026-12-24T17:30:45.000138+00:00",
+   "bars": 36,
+   "name": "Amazon.com, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "BRK.B",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 588,30 $ bis 12:30 ET",
+   "level": 588.3,
+   "opening_range": {
+    "high": 588.3,
+    "low": 586.4
+   },
+   "last": {
+    "bar_start": "12:25",
+    "close": 587.81,
+    "vs_level_pct": -0.08
+   },
+   "checked": "2026-12-24T17:30:45.000138+00:00",
+   "bars": 36,
+   "name": "Berkshire Hathaway Inc. New",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "HOOD",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 79,26 $ bis 12:30 ET",
+   "level": 79.26,
+   "opening_range": {
+    "high": 79.26,
+    "low": 75.68
+   },
+   "last": {
+    "bar_start": "12:25",
+    "close": 76.53,
+    "vs_level_pct": -3.45
+   },
+   "checked": "2026-12-24T17:30:45.000138+00:00",
+   "bars": 36,
+   "name": "Robinhood Markets, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "QFIN",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 7,34 $ bis 12:30 ET",
+   "level": 7.34,
+   "opening_range": {
+    "high": 7.34,
+    "low": 7.09
+   },
+   "last": {
+    "bar_start": "12:25",
+    "close": 7.24,
+    "vs_level_pct": -1.29
+   },
+   "checked": "2026-12-24T17:30:45.000138+00:00",
+   "bars": 36,
+   "name": "Qfin Holdings, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Bullenflagge"
+   ]
+  },
+  {
+   "symbol": "SA",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 25,25 $ bis 12:30 ET",
+   "level": 25.25,
+   "opening_range": {
+    "high": 25.25,
+    "low": 24.54
+   },
+   "last": {
+    "bar_start": "12:25",
+    "close": 23.98,
+    "vs_level_pct": -5.03
+   },
+   "checked": "2026-12-24T17:30:45.000138+00:00",
+   "bars": 36,
+   "name": "Seabridge Gold, Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch",
+    "Zurück über 20-Tage-Linie"
+   ]
+  },
+  {
+   "symbol": "SCHW",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 96,14 $ bis 12:30 ET",
+   "level": 96.14,
+   "opening_range": {
+    "high": 96.14,
+    "low": 95.31
+   },
+   "last": {
+    "bar_start": "12:25",
+    "close": 95.57,
+    "vs_level_pct": -0.59
+   },
+   "checked": "2026-12-24T17:30:45.000138+00:00",
+   "bars": 36,
+   "name": "Charles Schwab Corporation (The)",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SHOP",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 184,48 $ bis 12:30 ET",
+   "level": 184.48,
+   "opening_range": {
+    "high": 184.48,
+    "low": 178.51
+   },
+   "last": {
+    "bar_start": "12:25",
+    "close": 180.87,
+    "vs_level_pct": -1.96
+   },
+   "checked": "2026-12-24T17:30:45.000138+00:00",
+   "bars": 36,
+   "name": "Shopify Inc.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "SPCX",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 157,20 $ bis 12:30 ET",
+   "level": 157.2,
+   "opening_range": {
+    "high": 157.2,
+    "low": 155.1
+   },
+   "last": {
+    "bar_start": "12:25",
+    "close": 155.6,
+    "vs_level_pct": -1.02
+   },
+   "checked": "2026-12-24T17:30:45.000138+00:00",
+   "bars": 36,
+   "name": "Space Exploration Technologies Corp.",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  },
+  {
+   "symbol": "VLO",
+   "status": "expired",
+   "status_de": "verfallen",
+   "reason": "Kein Schluss über 374,69 $ bis 12:30 ET",
+   "level": 374.69,
+   "opening_range": {
+    "high": 374.69,
+    "low": 365.0
+   },
+   "last": {
+    "bar_start": "12:25",
+    "close": 367.1,
+    "vs_level_pct": -2.03
+   },
+   "checked": "2026-12-24T17:30:45.000138+00:00",
+   "bars": 36,
+   "name": "Valero Energy Corporation",
+   "source": "Setup-Scanner",
+   "setups": [
+    "Ausbruch über 20-Tage-Hoch"
+   ]
+  }
+ ],
+ "window": [
+  "09:45",
+  "15:30"
+ ],
+ "plan_rule": "Stop = Mitte der Eröffnungsspanne, Ziel = 1R, glatt bis 15:55 ET",
+ "disclaimer": "Regelbasierte Signale aus freien, teils verzögerten Daten. Keine Anlageberatung, es wird nichts gekauft. Daytrading verliert bei den meisten Menschen Geld."
+}

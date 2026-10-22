@@ -1,0 +1,720 @@
+{
+ "created_by": "trader-timemachine",
+ "created_at": "2026-12-09T18:35:45Z",
+ "source": "yahoo",
+ "data": {
+  "symbol": "ATI",
+  "interval": "5m",
+  "range": "60d",
+  "last_bar": "2026-12-09 13:30 ET",
+  "dropped": {
+   "no_price": 3,
+   "off_grid": 1,
+   "not_complete": 0,
+   "outside_hours": 0
+  },
+  "short_sessions_left_out": [
+   {
+    "date": "2026-11-27",
+    "bars": 41
+   }
+  ]
+ },
+ "plan": {
+  "symbol": "ATI",
+  "side": "buy",
+  "date": "2026-12-09",
+  "setup": "orb",
+  "entry": 208.71,
+  "entry_time": "1:35 PM",
+  "entry_bar": 48,
+  "stop": 206.16,
+  "target": 211.26,
+  "risk_per_share": 2.55,
+  "target_r": 1.0,
+  "opening_range": {
+   "minutes": 15
+  },
+  "stop_rule": "or_mid",
+  "interval": "5m",
+  "flat_by": "15:55",
+  "from": "aktien-radar"
+ },
+ "mc": {
+  "replays": 10000,
+  "seed": 19,
+  "window": 2,
+  "bars_left": 28,
+  "p_target": 0.2942,
+  "p_stop": 0.2958,
+  "p_neither": 0.41,
+  "p_green": 0.5063,
+  "median_close": 208.8,
+  "p5_close": 204.77,
+  "p95_close": 212.91,
+  "avg_R": 0.006,
+  "r_at_target": 1.0,
+  "band_paths": 2000,
+  "bands": [
+   [
+    208.71,
+    208.71,
+    208.71,
+    208.71,
+    208.71
+   ],
+   [
+    208.03,
+    208.42,
+    208.68,
+    208.95,
+    209.44
+   ],
+   [
+    207.7,
+    208.24,
+    208.62,
+    209.01,
+    209.68
+   ],
+   [
+    207.43,
+    208.11,
+    208.58,
+    209.05,
+    209.83
+   ],
+   [
+    207.21,
+    208.02,
+    208.56,
+    209.1,
+    210.01
+   ],
+   [
+    207.11,
+    207.92,
+    208.54,
+    209.16,
+    210.11
+   ],
+   [
+    206.94,
+    207.85,
+    208.55,
+    209.27,
+    210.3
+   ],
+   [
+    206.86,
+    207.81,
+    208.55,
+    209.34,
+    210.48
+   ],
+   [
+    206.69,
+    207.76,
+    208.56,
+    209.39,
+    210.65
+   ],
+   [
+    206.6,
+    207.75,
+    208.6,
+    209.48,
+    210.75
+   ],
+   [
+    206.48,
+    207.7,
+    208.63,
+    209.57,
+    210.96
+   ],
+   [
+    206.39,
+    207.66,
+    208.62,
+    209.61,
+    211.03
+   ],
+   [
+    206.27,
+    207.63,
+    208.62,
+    209.67,
+    211.23
+   ],
+   [
+    206.16,
+    207.62,
+    208.63,
+    209.76,
+    211.25
+   ],
+   [
+    206.1,
+    207.53,
+    208.7,
+    209.8,
+    211.38
+   ],
+   [
+    206.02,
+    207.52,
+    208.69,
+    209.88,
+    211.6
+   ],
+   [
+    205.9,
+    207.53,
+    208.71,
+    209.9,
+    211.71
+   ],
+   [
+    205.72,
+    207.45,
+    208.66,
+    209.89,
+    211.77
+   ],
+   [
+    205.57,
+    207.43,
+    208.66,
+    210.0,
+    211.86
+   ],
+   [
+    205.44,
+    207.37,
+    208.67,
+    210.03,
+    211.94
+   ],
+   [
+    205.39,
+    207.28,
+    208.68,
+    210.11,
+    212.02
+   ],
+   [
+    205.32,
+    207.25,
+    208.67,
+    210.14,
+    212.09
+   ],
+   [
+    205.14,
+    207.27,
+    208.67,
+    210.11,
+    212.07
+   ],
+   [
+    205.15,
+    207.22,
+    208.73,
+    210.14,
+    212.18
+   ],
+   [
+    205.1,
+    207.17,
+    208.75,
+    210.22,
+    212.24
+   ],
+   [
+    205.05,
+    207.21,
+    208.78,
+    210.29,
+    212.31
+   ],
+   [
+    204.95,
+    207.18,
+    208.84,
+    210.33,
+    212.51
+   ],
+   [
+    204.8,
+    207.17,
+    208.83,
+    210.36,
+    212.71
+   ],
+   [
+    204.71,
+    207.05,
+    208.78,
+    210.4,
+    213.05
+   ]
+  ],
+  "hist": {
+   "lo": 203.08,
+   "hi": 214.62,
+   "bins": [
+    102,
+    105,
+    145,
+    217,
+    285,
+    351,
+    418,
+    543,
+    628,
+    677,
+    786,
+    796,
+    773,
+    733,
+    690,
+    594,
+    536,
+    414,
+    305,
+    262,
+    202,
+    121,
+    111,
+    53
+   ]
+  },
+  "until": "15:55",
+  "pool_sessions": 58,
+  "pool_from": "2026-09-16",
+  "pool_to": "2026-12-08",
+  "band_times": [
+   "13:35",
+   "13:40",
+   "13:45",
+   "13:50",
+   "13:55",
+   "14:00",
+   "14:05",
+   "14:10",
+   "14:15",
+   "14:20",
+   "14:25",
+   "14:30",
+   "14:35",
+   "14:40",
+   "14:45",
+   "14:50",
+   "14:55",
+   "15:00",
+   "15:05",
+   "15:10",
+   "15:15",
+   "15:20",
+   "15:25",
+   "15:30",
+   "15:35",
+   "15:40",
+   "15:45",
+   "15:50",
+   "15:55"
+  ]
+ },
+ "history": {
+  "sessions": 58,
+  "triggered": 38,
+  "target": 20,
+  "stop": 11,
+  "close": 7,
+  "green": 23,
+  "avg_R": 0.244,
+  "rule": {
+   "setup": "orb",
+   "or_minutes": 15,
+   "stop_rule": "or_mid",
+   "target_r": 1.0
+  },
+  "trades": [
+   {
+    "date": "2026-09-16",
+    "time": "9:50 AM",
+    "entry": 190.15,
+    "stop": 188.39,
+    "target": 191.91,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-09-18",
+    "time": "3:40 PM",
+    "entry": 189.82,
+    "stop": 186.28,
+    "target": 193.36,
+    "outcome": "close",
+    "R": 0.41
+   },
+   {
+    "date": "2026-09-22",
+    "time": "10:05 AM",
+    "entry": 190.08,
+    "stop": 188.79,
+    "target": 191.37,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-09-23",
+    "time": "9:55 AM",
+    "entry": 186.62,
+    "stop": 184.9,
+    "target": 188.34,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-09-24",
+    "time": "10:00 AM",
+    "entry": 183.89,
+    "stop": 182.32,
+    "target": 185.46,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-09-29",
+    "time": "10:10 AM",
+    "entry": 186.38,
+    "stop": 184.2,
+    "target": 188.56,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-09-30",
+    "time": "2:55 PM",
+    "entry": 189.52,
+    "stop": 186.34,
+    "target": 192.7,
+    "outcome": "close",
+    "R": -0.06
+   },
+   {
+    "date": "2026-10-01",
+    "time": "1:35 PM",
+    "entry": 189.66,
+    "stop": 188.28,
+    "target": 191.04,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-05",
+    "time": "10:05 AM",
+    "entry": 192.33,
+    "stop": 190.91,
+    "target": 193.75,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-06",
+    "time": "12:15 PM",
+    "entry": 195.37,
+    "stop": 193.73,
+    "target": 197.01,
+    "outcome": "close",
+    "R": -0.43
+   },
+   {
+    "date": "2026-10-08",
+    "time": "9:50 AM",
+    "entry": 188.27,
+    "stop": 186.69,
+    "target": 189.85,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-09",
+    "time": "10:15 AM",
+    "entry": 191.67,
+    "stop": 189.8,
+    "target": 193.54,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-13",
+    "time": "9:55 AM",
+    "entry": 188.68,
+    "stop": 187.44,
+    "target": 189.92,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-14",
+    "time": "9:55 AM",
+    "entry": 190.46,
+    "stop": 188.48,
+    "target": 192.44,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-15",
+    "time": "11:20 AM",
+    "entry": 186.99,
+    "stop": 183.62,
+    "target": 190.36,
+    "outcome": "close",
+    "R": 0.84
+   },
+   {
+    "date": "2026-10-16",
+    "time": "9:55 AM",
+    "entry": 190.91,
+    "stop": 189.28,
+    "target": 192.54,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-19",
+    "time": "11:40 AM",
+    "entry": 189.97,
+    "stop": 188.71,
+    "target": 191.23,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-20",
+    "time": "10:30 AM",
+    "entry": 187.51,
+    "stop": 184.15,
+    "target": 190.87,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-26",
+    "time": "9:50 AM",
+    "entry": 159.73,
+    "stop": 157.34,
+    "target": 162.12,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-10-27",
+    "time": "9:50 AM",
+    "entry": 166.57,
+    "stop": 165.63,
+    "target": 167.51,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-10-29",
+    "time": "9:55 AM",
+    "entry": 164.75,
+    "stop": 158.47,
+    "target": 171.03,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-02",
+    "time": "10:05 AM",
+    "entry": 174.5,
+    "stop": 171.62,
+    "target": 177.38,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-03",
+    "time": "9:55 AM",
+    "entry": 181.62,
+    "stop": 179.45,
+    "target": 183.79,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-06",
+    "time": "12:30 PM",
+    "entry": 173.06,
+    "stop": 169.94,
+    "target": 176.18,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-09",
+    "time": "10:20 AM",
+    "entry": 187.18,
+    "stop": 184.19,
+    "target": 190.17,
+    "outcome": "close",
+    "R": -0.67
+   },
+   {
+    "date": "2026-11-11",
+    "time": "11:45 AM",
+    "entry": 187.23,
+    "stop": 183.57,
+    "target": 190.89,
+    "outcome": "close",
+    "R": -0.07
+   },
+   {
+    "date": "2026-11-12",
+    "time": "10:50 AM",
+    "entry": 187.11,
+    "stop": 184.95,
+    "target": 189.27,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-16",
+    "time": "9:50 AM",
+    "entry": 181.93,
+    "stop": 179.65,
+    "target": 184.21,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-18",
+    "time": "9:55 AM",
+    "entry": 175.92,
+    "stop": 174.23,
+    "target": 177.61,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-20",
+    "time": "9:50 AM",
+    "entry": 173.63,
+    "stop": 171.66,
+    "target": 175.6,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-11-25",
+    "time": "9:55 AM",
+    "entry": 165.71,
+    "stop": 163.51,
+    "target": 167.91,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-11-30",
+    "time": "12:10 PM",
+    "entry": 185.78,
+    "stop": 184.21,
+    "target": 187.35,
+    "outcome": "close",
+    "R": 0.25
+   },
+   {
+    "date": "2026-12-01",
+    "time": "10:40 AM",
+    "entry": 189.4,
+    "stop": 188.44,
+    "target": 190.36,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-12-02",
+    "time": "9:50 AM",
+    "entry": 195.45,
+    "stop": 194.32,
+    "target": 196.58,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-12-03",
+    "time": "9:55 AM",
+    "entry": 201.36,
+    "stop": 199.34,
+    "target": 203.38,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-12-04",
+    "time": "10:45 AM",
+    "entry": 200.67,
+    "stop": 199.58,
+    "target": 201.76,
+    "outcome": "target",
+    "R": 1.0
+   },
+   {
+    "date": "2026-12-07",
+    "time": "12:00 PM",
+    "entry": 198.19,
+    "stop": 196.48,
+    "target": 199.9,
+    "outcome": "stop",
+    "R": -1.0
+   },
+   {
+    "date": "2026-12-08",
+    "time": "11:50 AM",
+    "entry": 202.03,
+    "stop": 199.56,
+    "target": 204.5,
+    "outcome": "target",
+    "R": 1.0
+   }
+  ]
+ },
+ "verdict": "Close to a coin flip: target first 29.4 % vs stop first 29.6 %.",
+ "verdict_notes": [
+  "41.0 % of the replays hit neither by 3:55 PM; the price at 3:55 PM decides those."
+ ],
+ "warnings": [],
+ "note": "A simulation built from ATI's own last 58 full sessions. It is not a prediction: earnings, news and halts can do things those sessions never did. Same seed, same numbers.",
+ "summary": {
+  "id": "20261209-ATI-e",
+  "p_target": 0.2942,
+  "p_stop": 0.2958,
+  "p_neither": 0.41,
+  "p_green": 0.5063,
+  "avg_R": 0.006,
+  "median_close": 208.8,
+  "p5_close": 204.77,
+  "p95_close": 212.91,
+  "until": "15:55",
+  "replays": 10000,
+  "pool_sessions": 58,
+  "verdict": "Etwa ein Münzwurf",
+  "verdict_en": "Close to a coin flip: target first 29.4 % vs stop first 29.6 %.",
+  "history": {
+   "sessions": 58,
+   "triggered": 38,
+   "target": 20,
+   "stop": 11,
+   "close": 7,
+   "avg_R": 0.244
+  }
+ },
+ "kind": "e",
+ "disclaimer": "Regelbasierte Signale aus freien, teils verzögerten Daten. Keine Anlageberatung, es wird nichts gekauft. Daytrading verliert bei den meisten Menschen Geld."
+}
