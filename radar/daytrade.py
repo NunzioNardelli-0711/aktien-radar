@@ -553,8 +553,19 @@ def next_wake(now) -> datetime:
     return now + (nxt - et)
 
 
-def session(net, max_minutes: float = 330, now_fn=utcnow, sleep_fn=time.sleep, publish_fn=gitstore.publish) -> dict:
-    """Schleife über die US-Sitzung bis kurz nach Ende des Einstiegsfensters (oder max_minutes)."""
+def _dispatch_successor() -> bool:
+    from . import scanloop          # spät importieren (scanloop importiert jobs)
+    return scanloop.dispatch("daytrade.yml")
+
+
+def session(net, max_minutes: float = 330, now_fn=utcnow, sleep_fn=time.sleep, publish_fn=gitstore.publish,
+            dispatch_fn=None) -> dict:
+    """Schleife über die US-Sitzung bis kurz nach Ende des Einstiegsfensters (oder max_minutes).
+
+    Erreicht ein Lauf die Laufzeit-Grenze, solange die Sitzung noch läuft, startet er selbst den
+    Nachfolger (workflow_dispatch): GitHub hat die stündlichen Cron-Starts teils ganz ausgelassen
+    (02.12.: Lauf ab 11:05 UTC endete 16:35 UTC, danach kein Takt mehr bis Börsenschluss)."""
+    dispatch_fn = dispatch_fn or _dispatch_successor
     start = now_fn()
     errors_in_row, cycles = 0, 0
     while True:
@@ -581,7 +592,10 @@ def session(net, max_minutes: float = 330, now_fn=utcnow, sleep_fn=time.sleep, p
             first = datetime.combine(et.date(), S.OPEN) + timedelta(minutes=config.DT_ORB_MINUTES + 5, seconds=45)
             wake = now + (first - et)        # vor der ersten Einstiegskerze nichts zu tun
         if (wake - start) > timedelta(minutes=max_minutes):
-            return {"cycles": cycles, "reason": "Laufzeit-Grenze erreicht, nächster Lauf übernimmt"}
+            started = dispatch_fn()
+            return {"cycles": cycles, "successor": bool(started),
+                    "reason": "Laufzeit-Grenze erreicht, Nachfolger gestartet" if started
+                    else "Laufzeit-Grenze erreicht, Nachfolger konnte nicht gestartet werden"}
         while True:
             left = (wake - now_fn()).total_seconds()
             if left <= 0:

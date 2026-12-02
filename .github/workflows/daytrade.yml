@@ -2,8 +2,8 @@ name: Daytrading (Setups, Entry-Timer, Time Machine)
 
 # Ein Lauf deckt die US-Sitzung ab: vor Börsenstart Setup-Scan über ~5.900 US-Aktien,
 # ab 9:50 New York alle 5 Minuten Entry-Timer + ORB-Scan, Time Machine bei jedem Einstieg.
-# Die stündlichen Starts sind ein Sicherheitsnetz: Läuft schon ein Lauf, wartet der nächste
-# und übernimmt nahtlos, sobald der erste seine Laufzeit-Grenze erreicht.
+# Erreicht ein Lauf seine Laufzeit-Grenze vor Sitzungsende, startet er selbst den Nachfolger
+# (radar/daytrade.py). Die stündlichen Crons sind nur ein Sicherheitsnetz – GitHub lässt sie oft aus.
 on:
   schedule:
     - cron: "31 12-19 * * 1-5"
@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: write     # Nachfolger starten, wenn die Laufzeit-Grenze vor Sitzungsende erreicht ist
 
 concurrency:
   group: radar-daytrade

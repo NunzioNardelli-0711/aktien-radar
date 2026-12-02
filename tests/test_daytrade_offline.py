@@ -209,7 +209,8 @@ def test_session_loop():
     try:
         res = daytrade.session(None, max_minutes=600, now_fn=lambda: clock["t"],
                                sleep_fn=lambda s: clock.__setitem__("t", clock["t"] + timedelta(seconds=s)),
-                               publish_fn=lambda label: True)
+                               publish_fn=lambda label: True,
+                               dispatch_fn=lambda: (_ for _ in ()).throw(AssertionError("kein Nachfolger nötig")))
     finally:
         daytrade.cycle = orig
     times = [c.strftime("%H:%M:%S") for c in calls]
@@ -218,16 +219,18 @@ def test_session_loop():
     assert all((b - a) == timedelta(minutes=5) for a, b in zip(calls[1:-1], calls[2:-1]))
     print(f"Schleife: {len(calls)} Takte von {times[1]} bis {times[-1]} New York – {res['reason']}")
 
-    # Laufzeit-Grenze: übergibt an den nächsten Lauf
+    # Laufzeit-Grenze: startet selbst den Nachfolger
     clock["t"] = ny("2026-10-21 08:31")
     daytrade.cycle = fake_cycle
+    dispatched = []
     try:
         res = daytrade.session(None, max_minutes=120, now_fn=lambda: clock["t"],
                                sleep_fn=lambda s: clock.__setitem__("t", clock["t"] + timedelta(seconds=s)),
-                               publish_fn=lambda label: True)
+                               publish_fn=lambda label: True,
+                               dispatch_fn=lambda: dispatched.append(1) or True)
     finally:
         daytrade.cycle = orig
-    assert "Laufzeit" in res["reason"], res
+    assert "Laufzeit" in res["reason"] and res["successor"] and dispatched == [1], res
 
     # Fehler im Takt: protokolliert, nach 6 in Folge Abbruch
     def broken(net, now):
