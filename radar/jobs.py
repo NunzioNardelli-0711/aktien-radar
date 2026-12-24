@@ -245,6 +245,14 @@ def _branch_status(branch: str) -> dict | None:
         return None
 
 
+def _daytrade_loop_end(day) -> datetime:
+    """Ende der Daytrading-Schleife (wie daytrade.session): Einstiegsfenster-Ende + 6 Min.
+    An verkürzten Handelstagen (z. B. 24.12.) endet sie früher – kein Fehlalarm danach."""
+    from .daytrade import entry_window
+    return min(entry_window(day)[1] + timedelta(minutes=6),
+               datetime.combine(day, datetime.strptime("15:30", "%H:%M").time()))
+
+
 def _check_daytrading(now, branch_status) -> list[str]:
     from .vendor.daytrader import scan as S
     problems = []
@@ -257,7 +265,7 @@ def _check_daytrading(now, branch_status) -> list[str]:
     if sess and dt is not None and et.time() >= datetime.strptime("10:05", "%H:%M").time():
         if dt.get("date") != et.date().isoformat():
             problems.append("Daytrading: heute noch kein Lauf (Setup-Scanner/Entry-Timer) – Workflow prüfen")
-        elif et.time() <= datetime.strptime("15:30", "%H:%M").time() and dt.get("last_cycle"):
+        elif et.time() <= _daytrade_loop_end(et.date()).time() and dt.get("last_cycle"):
             a = now - datetime.fromisoformat(dt["last_cycle"])
             if a > timedelta(minutes=25):
                 problems.append(f"Daytrading: letzter Takt vor {int(a.total_seconds() // 60)} Min. – Schleife läuft nicht")
