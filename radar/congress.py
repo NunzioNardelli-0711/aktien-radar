@@ -100,12 +100,19 @@ def run(net=None, now=None, push: bool = True) -> dict:
     net = net or Net()
     now = now or datetime.now().astimezone()
     today = now.date()
-    rows = net.index(today.year)
     if today.month == 1:
-        try:
-            rows += net.index(today.year - 1)
-        except P.PtrError:
-            pass
+        # Zum Jahreswechsel veröffentlicht der House Clerk den neuen Jahresindex erst nach
+        # einigen Tagen (bis dahin HTTP 404). Fehlt eines der beiden Jahre, reicht das andere.
+        rows, fails = [], []
+        for y in (today.year, today.year - 1):
+            try:
+                rows += net.index(y)
+            except P.PtrError as exc:
+                fails.append(exc)
+        if len(fails) == 2:
+            raise fails[0]
+    else:
+        rows = net.index(today.year)
     ptrs = P.select(rows, None, "P")
 
     state = store.load("state", "congress", {"seen": [], "last_check": None}) or {"seen": [], "last_check": None}

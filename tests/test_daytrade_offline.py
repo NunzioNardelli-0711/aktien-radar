@@ -284,6 +284,9 @@ def test_congress(sent):
     assert top and top[0]["ticker"], top
     assert congress.amount_de({"amount_low": 1000001, "amount_high": 5000000}) == "1 Mio. – 5 Mio. $"
     assert congress.amount_de({"amount_low": 15001, "amount_high": 50000}) == "15 Tsd. – 50 Tsd. $"
+    # Jahreswechsel: Index 2027 gibt es noch nicht (HTTP 404) -> Vorjahr reicht, kein Absturz
+    r = congress.run(net, now=datetime(2027, 1, 1, 21, 0, tzinfo=timezone.utc), push=False)
+    assert r["new"] == 0, r
 
 
 def test_selfcheck():
